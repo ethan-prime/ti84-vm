@@ -1,0 +1,84 @@
+{
+  "ok": true,
+  "steps": 6,
+  "steps_reported": 6,
+  "prompt": "one two one two one two one two",
+  "gen": 5,
+  "weights": "models/tiny/weights.npz",
+  "cfg": "w8g64",
+  "sec_per_step": [
+    52,
+    50,
+    49,
+    49,
+    49,
+    50
+  ],
+  "wall_s": 301,
+  "pagerd_rc": 0,
+  "vm": [
+    "vm frames 5 faults 1906 wb 64 in 48208 KB out 256 KB stall 50 s",
+    "vm prefetch 10147 hits 863 waits 1096; start: drain 0 s, send 1 s; link send 5 s reply 259 s check 1 s"
+  ],
+  "passes": [
+    [
+      "1",
+      "8",
+      "0",
+      "0",
+      "50"
+    ],
+    [
+      "2",
+      "9",
+      "0",
+      "0",
+      "49"
+    ],
+    [
+      "3",
+      "10",
+      "0",
+      "0",
+      "49"
+    ],
+    [
+      "4",
+      "11",
+      "0",
+      "0",
+      "49"
+    ],
+    [
+      "5",
+      "12",
+      "0",
+      "0",
+      "50"
+    ]
+  ],
+  "generated": [
+    "generated 6 tokens in 5 passes, 321 s"
+  ],
+  "batches": [
+    [
+      "0",
+      "2",
+      "8"
+    ],
+    [
+      "3",
+      "5",
+      "10"
+    ],
+    [
+      "6",
+      "7",
+      "52"
+    ]
+  ],
+  "layout": [
+    "layout batch 3 frames D65800+0 D3A064+23363 (free RAM 32303)"
+  ],
+  "text": " or whom might have been brought"
+}

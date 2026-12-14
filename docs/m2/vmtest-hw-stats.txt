@@ -1,0 +1,15 @@
+image 4096 pages, 34 frames
+crc8      38 ms st      0 f    0 w    0
+crcv8     38 ms st      0 f    0 w    0
+hit      266 ms st     11 f    1 w    0
+seq     4273 ms st   3179 f  255 w    0
+rand   12795 ms st  12381 f  988 w    0
+write  33892 ms st  26546 f 1092 w 1058
+check  14818 ms st  14314 f 1102 w   34
+flush      0 ms st      0 f    0 w    0
+frames 34  faults 3438  evict 3404  wb 1092
+in 13752 KB out 4368 KB stall 56432 ms
+cells written 1370  errors 0 OK
+req 4531: send 1580 rep 5670 crc 3815 us
+retx 0 crcerr 0 stale 0 reconn 1
+window_base=8388608 window_pages=128 cell=64 cells_written=1370 errors=0

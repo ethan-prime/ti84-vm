@@ -1,0 +1,5 @@
+# TI-84 Plus CE (TI-OS linking, tilp) and the ti84-vm bench/pager device
+# (pid.codes test VID:PID used by calc/usbbench). Install:
+#   sudo cp host/99-ti84-vm.rules /etc/udev/rules.d/ && sudo udevadm control --reload && sudo udevadm trigger
+SUBSYSTEM=="usb", ATTR{idVendor}=="0451", ATTR{idProduct}=="e008", MODE="0664", GROUP="plugdev"
+SUBSYSTEM=="usb", ATTR{idVendor}=="1209", ATTR{idProduct}=="0001", MODE="0664", GROUP="plugdev"

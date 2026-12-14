@@ -1,0 +1,79 @@
+{
+  "ok": true,
+  "steps": 6,
+  "steps_reported": 6,
+  "prompt": "It is a truth universally",
+  "gen": 5,
+  "weights": "models/tiny/weights.npz",
+  "cfg": "w8g64",
+  "sec_per_step": [
+    59,
+    56,
+    57,
+    57,
+    56,
+    56
+  ],
+  "wall_s": 330,
+  "pagerd_rc": 0,
+  "vm": [
+    "vm frames 5 faults 1895 wb 56 in 47800 KB out 224 KB stall 47 s",
+    "vm prefetch 10056 hits 6 waits 2; in poll 42 s, prefetch 55 s (drain 0 s, send 1 s); link send 5 s reply 217 s check 1 s"
+  ],
+  "passes": [
+    [
+      "1",
+      "5",
+      "0",
+      "0",
+      "56"
+    ],
+    [
+      "2",
+      "6",
+      "0",
+      "0",
+      "57"
+    ],
+    [
+      "3",
+      "7",
+      "0",
+      "0",
+      "57"
+    ],
+    [
+      "4",
+      "8",
+      "0",
+      "0",
+      "56"
+    ],
+    [
+      "5",
+      "9",
+      "0",
+      "0",
+      "56"
+    ]
+  ],
+  "generated": [
+    "generated 6 tokens in 5 passes, 352 s"
+  ],
+  "batches": [
+    [
+      "0",
+      "2",
+      "9"
+    ],
+    [
+      "3",
+      "4",
+      "59"
+    ]
+  ],
+  "layout": [
+    "layout batch 3 frames D65800+0 D3A084+23331 (free RAM 32273)"
+  ],
+  "text": " news.\u201d\n\n"
+}

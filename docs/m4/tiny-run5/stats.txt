@@ -1,0 +1,18 @@
+model L2 d128 ff512 vocab 50257 kv 256 w8 g64 a64
+layout ws D52C00+56368 frames D60830+20432 D3EFBE+2992
+step 0 tok 1026 next 373 hash 146DA8F8 sec 61
+step 1 tok 318 next 257 hash F318C515 sec 62
+step 2 tok 257 next 22427 hash 789D2787 sec 61
+step 3 tok 3872 next 13 hash 9878C817 sec 62
+step 4 tok 26208 next 1705 hash BF667EA3 sec 62
+step 5 tok 1705 next 13 hash 839EE07A sec 62
+step 6 tok 13 next 447 hash 9FCCF7BE sec 62
+step 7 tok 447 next 251 hash 4A549F9C sec 78
+step 8 tok 251 next 198 hash 4A2E65D6 sec 62
+step 9 tok 198 next 198 hash 1071C01A sec 62
+step 10 tok 198 next 447 hash 8046E0F2 sec 62
+step 11 tok 447 next 250 hash D5B99A24 sec 65
+step 12 tok 250 next 1532 hash 5F218FB8 sec 64
+link requests 24072 retx 52 crcerr 0 stale 0 reconn 5 usb_restarts 4
+link diag schedfail tx 0 rx 0 err 0 badstat tx 0/0 rx 0/0 gaveup 1 stuck op S vpn 0 rx D060E0 cap 48
+vm frames 4 faults 23952 wb 104 in 95808 KB out 416 KB stall 488 s

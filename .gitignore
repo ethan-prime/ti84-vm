@@ -1,0 +1,12 @@
+calc/*/bin/
+calc/*/obj/
+__pycache__/
+*.pyc
+docs/m1/*/image.img
+.venv/
+models/
+tests/native/run_bpe
+tests/native/run_gpt2
+tests/native/*.img
+# benchmark still running; commit its results once it finishes
+docs/m5/gpt2-bench1/

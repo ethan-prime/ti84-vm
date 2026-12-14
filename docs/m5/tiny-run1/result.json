@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "steps": 9,
+  "steps_reported": 9,
+  "prompt": "It is a truth universally",
+  "gen": 8,
+  "weights": "models/tiny/weights.npz",
+  "cfg": "w8g64",
+  "sec_per_step": [
+    51,
+    47,
+    48,
+    48,
+    48,
+    49,
+    48,
+    48,
+    48
+  ],
+  "wall_s": 416,
+  "pagerd_rc": 0,
+  "vm": [
+    "vm frames 6 faults 1629 wb 80 in 66672 KB out 320 KB stall 58 s"
+  ],
+  "batches": [
+    [
+      "0",
+      "2",
+      "8"
+    ],
+    [
+      "3",
+      "4",
+      "51"
+    ]
+  ],
+  "layout": [
+    "layout batch 3 frames D65800+0 D38CA4+28419 (free RAM 37360)"
+  ],
+  "text": " news.\u201d\n\n\u201cIf"
+}

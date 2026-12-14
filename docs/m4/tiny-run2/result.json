@@ -1,0 +1,22 @@
+{
+  "ok": false,
+  "steps": 13,
+  "steps_reported": 5,
+  "prompt": "It is a truth universally",
+  "gen": 8,
+  "weights": "models/tiny/weights.npz",
+  "cfg": "w8g64",
+  "sec_per_step": [
+    85,
+    85,
+    85,
+    85,
+    85
+  ],
+  "wall_s": 2680,
+  "pagerd_rc": 0,
+  "vm": [
+    "vm frames 7 faults 8975 wb 40 in 35900 KB out 160 KB stall 178 s"
+  ],
+  "text": " word.\u201d\n\n\u201cIf"
+}

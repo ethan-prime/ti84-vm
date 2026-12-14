@@ -1,0 +1,14 @@
+{
+  "float": {
+    "ppl": 38.257,
+    "top1_agree_float": 1.0,
+    "kl_from_float": 0.0,
+    "sec_per_token_pc": 0.185
+  },
+  "w8g64-a64": {
+    "ppl": 39.292,
+    "top1_agree_float": 0.7943,
+    "kl_from_float": 0.10324,
+    "sec_per_token_pc": 0.168
+  }
+}

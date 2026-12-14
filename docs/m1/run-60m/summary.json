@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "bad_image_pages": [],
+  "n_bad_image_pages": 0,
+  "pages_written_at_least_once": 256,
+  "calc": {
+    "t": "3905",
+    "ops": "77648",
+    "reads": "46578",
+    "writes": "31070",
+    "kb": "310592",
+    "bad_pages": "0",
+    "failed_ops": "0",
+    "first_bad": "16777215:0",
+    "requests": "77714",
+    "retx": "1299",
+    "crcerr": "235",
+    "hostcrc": "390",
+    "stale": "272",
+    "reconn": "6"
+  },
+  "minutes": 60,
+  "pagerd_counters": [
+    "stopping: H=2 R=9859 S=13 W=6503 errors=0 inj_drop=79 inj_corrupt=72 inj_delay=11 inj_dup=81 inj_nak=75",
+    "stopping: R=12986 S=18 W=8855 errors=0 inj_drop=111 inj_corrupt=119 inj_delay=21 inj_dup=118 inj_nak=113",
+    "stopping: R=12568 S=17 W=8332 errors=0 inj_drop=101 inj_corrupt=112 inj_delay=21 inj_dup=130 inj_nak=104",
+    "bye: B=1 R=11689 S=18 W=7734 errors=0 inj_drop=96 inj_corrupt=103 inj_delay=25 inj_dup=103 inj_nak=101"
+  ],
+  "events_log": [
+    "17:21:56 deploy: sent: LNKSTRES / running",
+    "17:21:56 pagerd started (pid 4556), running 120.0 min",
+    "17:35:25 restart: pagerd stopped (rc 0); down for 9.6 s",
+    "17:42:04 detach: rc 0 ",
+    "17:53:31 restart: pagerd stopped (rc 0); down for 8.4 s",
+    "18:08:37 detach: rc 0 ",
+    "18:10:57 restart: pagerd stopped (rc 0); down for 3.0 s",
+    "18:26:18 stopped stress.py 4429; pagerd is 5990",
+    "18:26:18 STOP touched (60 min early stop)"
+  ]
+}

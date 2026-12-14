@@ -1,0 +1,932 @@
+=== start /home/ethan/code/ti84-vm/host/pagerd.py --create-test 16 --save docs/m1/run-2h/image.img --stats-log docs/m1/run-2h/stats.txt --stop-file docs/m1/run-2h/STOP --exit-on-bye --inject drop=0.005,corrupt=0.005,delay=0.001,dup=0.005,nak=0.005
+image: 16777216 bytes, 4096 pages
+calculator connected
+[    5.1 s] H=2 R=79 W=55 errors=0 inj_drop=0 inj_corrupt=0 inj_delay=0 inj_dup=3 inj_nak=2
+[   10.3 s] H=2 R=151 W=103 errors=0 inj_drop=1 inj_corrupt=0 inj_delay=0 inj_dup=5 inj_nak=4
+[   15.4 s] H=2 R=229 W=163 errors=0 inj_drop=1 inj_corrupt=0 inj_delay=0 inj_dup=5 inj_nak=4
+[   20.4 s] H=2 R=310 W=216 errors=0 inj_drop=1 inj_corrupt=0 inj_delay=0 inj_dup=6 inj_nak=4
+[   25.7 s] H=2 R=377 W=254 errors=0 inj_drop=2 inj_corrupt=2 inj_delay=0 inj_dup=6 inj_nak=5
+[   30.8 s] H=2 R=447 W=302 errors=0 inj_drop=2 inj_corrupt=2 inj_delay=0 inj_dup=7 inj_nak=5
+[   35.8 s] H=2 R=522 W=370 errors=0 inj_drop=2 inj_corrupt=3 inj_delay=0 inj_dup=8 inj_nak=6
+[   40.8 s] H=2 R=568 W=414 errors=0 inj_drop=3 inj_corrupt=4 inj_delay=0 inj_dup=9 inj_nak=7
+[   47.1 s] H=2 R=625 W=466 errors=0 inj_drop=3 inj_corrupt=5 inj_delay=1 inj_dup=9 inj_nak=7
+[   52.1 s] H=2 R=699 W=531 errors=0 inj_drop=3 inj_corrupt=5 inj_delay=1 inj_dup=9 inj_nak=7
+--- calculator stats ---
+t=60 ops=1295 reads=742 writes=553 kb=5180 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=1296 retx=18 crcerr=3 hostcrc=7 stale=6 reconn=1
+------------------------
+[   57.1 s] H=2 R=767 S=1 W=568 errors=0 inj_drop=4 inj_corrupt=6 inj_delay=1 inj_dup=10 inj_nak=7
+[   62.1 s] H=2 R=828 S=1 W=613 errors=0 inj_drop=5 inj_corrupt=6 inj_delay=1 inj_dup=11 inj_nak=7
+[   67.2 s] H=2 R=895 S=1 W=658 errors=0 inj_drop=6 inj_corrupt=6 inj_delay=1 inj_dup=11 inj_nak=9
+[   72.2 s] H=2 R=955 S=1 W=695 errors=0 inj_drop=6 inj_corrupt=7 inj_delay=2 inj_dup=12 inj_nak=11
+[   77.2 s] H=2 R=1034 S=1 W=757 errors=0 inj_drop=6 inj_corrupt=7 inj_delay=2 inj_dup=12 inj_nak=12
+[   82.2 s] H=2 R=1106 S=1 W=793 errors=0 inj_drop=7 inj_corrupt=8 inj_delay=2 inj_dup=12 inj_nak=12
+[   87.3 s] H=2 R=1178 S=1 W=830 errors=0 inj_drop=8 inj_corrupt=8 inj_delay=2 inj_dup=12 inj_nak=12
+[   93.8 s] H=2 R=1246 S=1 W=867 errors=0 inj_drop=9 inj_corrupt=10 inj_delay=3 inj_dup=12 inj_nak=12
+[   98.8 s] H=2 R=1304 S=1 W=898 errors=0 inj_drop=9 inj_corrupt=10 inj_delay=4 inj_dup=12 inj_nak=12
+[  103.8 s] H=2 R=1392 S=1 W=942 errors=0 inj_drop=9 inj_corrupt=10 inj_delay=4 inj_dup=13 inj_nak=13
+[  108.8 s] H=2 R=1462 S=1 W=979 errors=0 inj_drop=10 inj_corrupt=10 inj_delay=4 inj_dup=14 inj_nak=14
+--- calculator stats ---
+t=120 ops=2469 reads=1470 writes=999 kb=9876 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=2471 retx=39 crcerr=7 hostcrc=14 stale=9 reconn=1
+------------------------
+[  113.9 s] H=2 R=1526 S=2 W=1030 errors=0 inj_drop=11 inj_corrupt=10 inj_delay=4 inj_dup=14 inj_nak=15
+[  119.0 s] H=2 R=1597 S=2 W=1070 errors=0 inj_drop=11 inj_corrupt=12 inj_delay=4 inj_dup=14 inj_nak=15
+[  124.0 s] H=2 R=1674 S=2 W=1128 errors=0 inj_drop=11 inj_corrupt=13 inj_delay=4 inj_dup=14 inj_nak=16
+[  129.0 s] H=2 R=1749 S=2 W=1184 errors=0 inj_drop=11 inj_corrupt=13 inj_delay=4 inj_dup=15 inj_nak=16
+[  134.0 s] H=2 R=1818 S=2 W=1225 errors=0 inj_drop=12 inj_corrupt=14 inj_delay=4 inj_dup=15 inj_nak=16
+[  139.0 s] H=2 R=1895 S=2 W=1286 errors=0 inj_drop=12 inj_corrupt=14 inj_delay=4 inj_dup=15 inj_nak=16
+[  144.3 s] H=2 R=1963 S=2 W=1320 errors=0 inj_drop=12 inj_corrupt=14 inj_delay=5 inj_dup=15 inj_nak=17
+[  149.3 s] H=2 R=2030 S=2 W=1364 errors=0 inj_drop=13 inj_corrupt=14 inj_delay=5 inj_dup=16 inj_nak=18
+[  154.4 s] H=2 R=2111 S=2 W=1420 errors=0 inj_drop=13 inj_corrupt=14 inj_delay=5 inj_dup=16 inj_nak=18
+[  159.4 s] H=2 R=2189 S=2 W=1466 errors=0 inj_drop=13 inj_corrupt=14 inj_delay=5 inj_dup=16 inj_nak=18
+[  164.4 s] H=2 R=2270 S=2 W=1522 errors=0 inj_drop=13 inj_corrupt=14 inj_delay=5 inj_dup=16 inj_nak=19
+--- calculator stats ---
+t=180 ops=3815 reads=2284 writes=1531 kb=15260 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=3818 retx=52 crcerr=10 hostcrc=19 stale=11 reconn=1
+------------------------
+[  169.4 s] H=2 R=2334 S=3 W=1570 errors=0 inj_drop=13 inj_corrupt=15 inj_delay=5 inj_dup=17 inj_nak=19
+[  174.4 s] H=2 R=2389 S=3 W=1596 errors=0 inj_drop=15 inj_corrupt=15 inj_delay=5 inj_dup=17 inj_nak=19
+[  179.5 s] H=2 R=2448 S=3 W=1634 errors=0 inj_drop=15 inj_corrupt=17 inj_delay=6 inj_dup=18 inj_nak=19
+[  184.5 s] H=2 R=2511 S=3 W=1686 errors=0 inj_drop=16 inj_corrupt=17 inj_delay=6 inj_dup=18 inj_nak=20
+[  189.5 s] H=2 R=2577 S=3 W=1724 errors=0 inj_drop=17 inj_corrupt=17 inj_delay=6 inj_dup=18 inj_nak=22
+[  194.7 s] H=2 R=2627 S=3 W=1759 errors=0 inj_drop=19 inj_corrupt=17 inj_delay=6 inj_dup=18 inj_nak=22
+[  199.7 s] H=2 R=2695 S=3 W=1800 errors=0 inj_drop=20 inj_corrupt=17 inj_delay=6 inj_dup=19 inj_nak=22
+[  204.7 s] H=2 R=2746 S=3 W=1840 errors=0 inj_drop=21 inj_corrupt=19 inj_delay=6 inj_dup=19 inj_nak=23
+[  209.8 s] H=2 R=2815 S=3 W=1882 errors=0 inj_drop=22 inj_corrupt=21 inj_delay=6 inj_dup=20 inj_nak=25
+[  214.8 s] H=2 R=2880 S=3 W=1928 errors=0 inj_drop=23 inj_corrupt=21 inj_delay=6 inj_dup=20 inj_nak=26
+[  220.1 s] H=2 R=2939 S=3 W=1971 errors=0 inj_drop=25 inj_corrupt=21 inj_delay=6 inj_dup=21 inj_nak=26
+--- calculator stats ---
+t=240 ops=4893 reads=2929 writes=1964 kb=19572 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=4897 retx=81 crcerr=15 hostcrc=27 stale=15 reconn=1
+------------------------
+[  225.2 s] H=2 R=2993 S=4 W=2011 errors=0 inj_drop=25 inj_corrupt=22 inj_delay=6 inj_dup=21 inj_nak=27
+[  230.2 s] H=2 R=3068 S=4 W=2079 errors=0 inj_drop=25 inj_corrupt=22 inj_delay=6 inj_dup=21 inj_nak=27
+[  235.3 s] H=2 R=3134 S=4 W=2124 errors=0 inj_drop=26 inj_corrupt=22 inj_delay=6 inj_dup=23 inj_nak=27
+[  240.8 s] H=2 R=3216 S=4 W=2179 errors=0 inj_drop=27 inj_corrupt=22 inj_delay=6 inj_dup=25 inj_nak=29
+[  245.8 s] H=2 R=3279 S=4 W=2213 errors=0 inj_drop=27 inj_corrupt=23 inj_delay=6 inj_dup=26 inj_nak=29
+[  250.8 s] H=2 R=3325 S=4 W=2235 errors=0 inj_drop=28 inj_corrupt=23 inj_delay=7 inj_dup=26 inj_nak=29
+[  255.8 s] H=2 R=3395 S=4 W=2298 errors=0 inj_drop=28 inj_corrupt=23 inj_delay=7 inj_dup=27 inj_nak=30
+[  260.9 s] H=2 R=3482 S=4 W=2345 errors=0 inj_drop=28 inj_corrupt=24 inj_delay=7 inj_dup=28 inj_nak=30
+[  265.9 s] H=2 R=3565 S=4 W=2397 errors=0 inj_drop=28 inj_corrupt=24 inj_delay=7 inj_dup=28 inj_nak=30
+[  271.2 s] H=2 R=3615 S=4 W=2425 errors=0 inj_drop=28 inj_corrupt=25 inj_delay=8 inj_dup=29 inj_nak=30
+[  276.4 s] H=2 R=3673 S=4 W=2470 errors=0 inj_drop=30 inj_corrupt=25 inj_delay=8 inj_dup=29 inj_nak=31
+--- calculator stats ---
+t=300 ops=6107 reads=3646 writes=2461 kb=24428 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=6112 retx=96 crcerr=16 hostcrc=32 stale=20 reconn=1
+------------------------
+[  281.4 s] H=2 R=3740 S=5 W=2535 errors=0 inj_drop=30 inj_corrupt=25 inj_delay=8 inj_dup=30 inj_nak=32
+[  286.5 s] H=2 R=3819 S=5 W=2580 errors=0 inj_drop=30 inj_corrupt=25 inj_delay=8 inj_dup=31 inj_nak=32
+[  291.5 s] H=2 R=3903 S=5 W=2629 errors=0 inj_drop=30 inj_corrupt=26 inj_delay=8 inj_dup=33 inj_nak=32
+[  296.5 s] H=2 R=3975 S=5 W=2667 errors=0 inj_drop=31 inj_corrupt=26 inj_delay=8 inj_dup=33 inj_nak=34
+[  301.5 s] H=2 R=4033 S=5 W=2727 errors=0 inj_drop=32 inj_corrupt=26 inj_delay=8 inj_dup=34 inj_nak=35
+[  306.6 s] H=2 R=4109 S=5 W=2792 errors=0 inj_drop=32 inj_corrupt=26 inj_delay=8 inj_dup=34 inj_nak=35
+[  311.6 s] H=2 R=4186 S=5 W=2854 errors=0 inj_drop=32 inj_corrupt=26 inj_delay=8 inj_dup=34 inj_nak=35
+[  316.6 s] H=2 R=4232 S=5 W=2885 errors=0 inj_drop=34 inj_corrupt=26 inj_delay=8 inj_dup=34 inj_nak=35
+[  321.7 s] H=2 R=4313 S=5 W=2932 errors=0 inj_drop=34 inj_corrupt=26 inj_delay=8 inj_dup=35 inj_nak=35
+[  326.7 s] H=2 R=4389 S=5 W=2976 errors=0 inj_drop=35 inj_corrupt=27 inj_delay=8 inj_dup=35 inj_nak=37
+[  331.7 s] H=2 R=4468 S=5 W=3014 errors=0 inj_drop=35 inj_corrupt=27 inj_delay=8 inj_dup=35 inj_nak=37
+--- calculator stats ---
+t=360 ops=7471 reads=4460 writes=3011 kb=29884 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=7477 retx=108 crcerr=18 hostcrc=37 stale=24 reconn=1
+------------------------
+[  336.8 s] H=2 R=4549 S=6 W=3070 errors=0 inj_drop=35 inj_corrupt=27 inj_delay=8 inj_dup=35 inj_nak=38
+[  341.8 s] H=2 R=4628 S=6 W=3126 errors=0 inj_drop=35 inj_corrupt=27 inj_delay=8 inj_dup=35 inj_nak=39
+[  346.9 s] H=2 R=4708 S=6 W=3185 errors=0 inj_drop=35 inj_corrupt=27 inj_delay=8 inj_dup=36 inj_nak=40
+[  351.9 s] H=2 R=4770 S=6 W=3234 errors=0 inj_drop=36 inj_corrupt=28 inj_delay=8 inj_dup=38 inj_nak=40
+[  357.3 s] H=2 R=4841 S=6 W=3279 errors=0 inj_drop=36 inj_corrupt=29 inj_delay=8 inj_dup=38 inj_nak=40
+[  362.3 s] H=2 R=4906 S=6 W=3321 errors=0 inj_drop=37 inj_corrupt=30 inj_delay=8 inj_dup=40 inj_nak=40
+[  367.3 s] H=2 R=4963 S=6 W=3349 errors=0 inj_drop=38 inj_corrupt=32 inj_delay=8 inj_dup=40 inj_nak=41
+[  372.5 s] H=2 R=5035 S=6 W=3388 errors=0 inj_drop=39 inj_corrupt=32 inj_delay=8 inj_dup=40 inj_nak=41
+[  377.6 s] H=2 R=5105 S=6 W=3424 errors=0 inj_drop=40 inj_corrupt=32 inj_delay=8 inj_dup=40 inj_nak=42
+[  382.6 s] H=2 R=5172 S=6 W=3462 errors=0 inj_drop=41 inj_corrupt=32 inj_delay=8 inj_dup=42 inj_nak=42
+[  387.6 s] H=2 R=5240 S=6 W=3498 errors=0 inj_drop=42 inj_corrupt=32 inj_delay=8 inj_dup=42 inj_nak=42
+--- calculator stats ---
+t=420 ops=8711 reads=5218 writes=3493 kb=34844 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=8718 retx=127 crcerr=22 hostcrc=42 stale=28 reconn=1
+------------------------
+[  392.6 s] H=2 R=5290 S=7 W=3532 errors=0 inj_drop=43 inj_corrupt=34 inj_delay=8 inj_dup=42 inj_nak=44
+[  397.6 s] H=2 R=5366 S=7 W=3599 errors=0 inj_drop=43 inj_corrupt=34 inj_delay=8 inj_dup=45 inj_nak=46
+[  402.7 s] H=2 R=5451 S=7 W=3649 errors=0 inj_drop=43 inj_corrupt=34 inj_delay=8 inj_dup=45 inj_nak=46
+[  407.7 s] H=2 R=5538 S=7 W=3694 errors=0 inj_drop=43 inj_corrupt=34 inj_delay=8 inj_dup=45 inj_nak=47
+[  412.8 s] H=2 R=5606 S=7 W=3735 errors=0 inj_drop=43 inj_corrupt=35 inj_delay=8 inj_dup=45 inj_nak=47
+[  417.8 s] H=2 R=5664 S=7 W=3769 errors=0 inj_drop=43 inj_corrupt=36 inj_delay=9 inj_dup=45 inj_nak=47
+[  422.8 s] H=2 R=5728 S=7 W=3812 errors=0 inj_drop=44 inj_corrupt=37 inj_delay=9 inj_dup=45 inj_nak=47
+[  428.2 s] H=2 R=5811 S=7 W=3859 errors=0 inj_drop=45 inj_corrupt=37 inj_delay=9 inj_dup=46 inj_nak=47
+[  433.3 s] H=2 R=5887 S=7 W=3909 errors=0 inj_drop=45 inj_corrupt=37 inj_delay=9 inj_dup=46 inj_nak=50
+[  438.3 s] H=2 R=5967 S=7 W=3968 errors=0 inj_drop=45 inj_corrupt=39 inj_delay=9 inj_dup=46 inj_nak=50
+[  443.3 s] H=2 R=6042 S=7 W=4031 errors=0 inj_drop=45 inj_corrupt=39 inj_delay=9 inj_dup=46 inj_nak=50
+--- calculator stats ---
+t=481 ops=10014 reads=6004 writes=4010 kb=40056 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=10022 retx=147 crcerr=27 hostcrc=50 stale=30 reconn=1
+------------------------
+[  448.3 s] H=2 R=6087 S=8 W=4055 errors=0 inj_drop=45 inj_corrupt=42 inj_delay=10 inj_dup=46 inj_nak=50
+[  453.3 s] H=2 R=6155 S=8 W=4090 errors=0 inj_drop=45 inj_corrupt=43 inj_delay=10 inj_dup=46 inj_nak=50
+[  458.4 s] H=2 R=6221 S=8 W=4135 errors=0 inj_drop=46 inj_corrupt=43 inj_delay=10 inj_dup=47 inj_nak=52
+[  463.4 s] H=2 R=6305 S=8 W=4188 errors=0 inj_drop=46 inj_corrupt=44 inj_delay=10 inj_dup=48 inj_nak=52
+[  468.4 s] H=2 R=6381 S=8 W=4250 errors=0 inj_drop=46 inj_corrupt=44 inj_delay=10 inj_dup=48 inj_nak=53
+[  473.7 s] H=2 R=6447 S=8 W=4286 errors=0 inj_drop=46 inj_corrupt=46 inj_delay=10 inj_dup=48 inj_nak=53
+[  478.7 s] H=2 R=6526 S=8 W=4328 errors=0 inj_drop=46 inj_corrupt=47 inj_delay=10 inj_dup=48 inj_nak=53
+[  483.8 s] H=2 R=6604 S=8 W=4384 errors=0 inj_drop=46 inj_corrupt=47 inj_delay=10 inj_dup=48 inj_nak=54
+[  488.8 s] H=2 R=6665 S=8 W=4433 errors=0 inj_drop=47 inj_corrupt=47 inj_delay=10 inj_dup=49 inj_nak=54
+[  493.8 s] H=2 R=6732 S=8 W=4480 errors=0 inj_drop=47 inj_corrupt=48 inj_delay=10 inj_dup=49 inj_nak=55
+[  498.8 s] H=2 R=6817 S=8 W=4528 errors=0 inj_drop=47 inj_corrupt=48 inj_delay=10 inj_dup=50 inj_nak=56
+--- calculator stats ---
+t=541 ops=11331 reads=6804 writes=4527 kb=45324 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=11340 retx=163 crcerr=30 hostcrc=57 stale=33 reconn=1
+------------------------
+[  503.8 s] H=2 R=6881 S=9 W=4575 errors=0 inj_drop=48 inj_corrupt=48 inj_delay=10 inj_dup=50 inj_nak=57
+[  508.9 s] H=2 R=6926 S=9 W=4617 errors=0 inj_drop=50 inj_corrupt=48 inj_delay=10 inj_dup=53 inj_nak=57
+[  513.9 s] H=2 R=7008 S=9 W=4667 errors=0 inj_drop=50 inj_corrupt=48 inj_delay=10 inj_dup=53 inj_nak=58
+[  518.9 s] H=2 R=7092 S=9 W=4713 errors=0 inj_drop=50 inj_corrupt=48 inj_delay=10 inj_dup=53 inj_nak=58
+[  524.0 s] H=2 R=7145 S=9 W=4742 errors=0 inj_drop=51 inj_corrupt=49 inj_delay=10 inj_dup=53 inj_nak=58
+[  529.0 s] H=2 R=7225 S=9 W=4800 errors=0 inj_drop=51 inj_corrupt=49 inj_delay=10 inj_dup=55 inj_nak=58
+[  534.0 s] H=2 R=7291 S=9 W=4844 errors=0 inj_drop=52 inj_corrupt=49 inj_delay=10 inj_dup=55 inj_nak=59
+[  539.0 s] H=2 R=7362 S=9 W=4879 errors=0 inj_drop=52 inj_corrupt=50 inj_delay=10 inj_dup=56 inj_nak=59
+[  544.1 s] H=2 R=7432 S=9 W=4915 errors=0 inj_drop=53 inj_corrupt=51 inj_delay=10 inj_dup=56 inj_nak=59
+[  549.1 s] H=2 R=7497 S=9 W=4963 errors=0 inj_drop=54 inj_corrupt=52 inj_delay=10 inj_dup=56 inj_nak=59
+[  554.1 s] H=2 R=7573 S=9 W=5024 errors=0 inj_drop=54 inj_corrupt=52 inj_delay=10 inj_dup=57 inj_nak=59
+--- calculator stats ---
+t=601 ops=12580 reads=7568 writes=5012 kb=50320 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=12590 retx=177 crcerr=33 hostcrc=59 stale=37 reconn=1
+------------------------
+[  559.2 s] H=2 R=7654 S=10 W=5075 errors=0 inj_drop=54 inj_corrupt=53 inj_delay=10 inj_dup=59 inj_nak=59
+[  564.2 s] H=2 R=7720 S=10 W=5120 errors=0 inj_drop=54 inj_corrupt=54 inj_delay=10 inj_dup=60 inj_nak=59
+[  569.2 s] H=2 R=7787 S=10 W=5161 errors=0 inj_drop=54 inj_corrupt=55 inj_delay=10 inj_dup=61 inj_nak=60
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  574.4 s] H=2 R=7844 S=10 W=5202 errors=0 inj_drop=55 inj_corrupt=55 inj_delay=10 inj_dup=63 inj_nak=60
+[  579.4 s] H=2 R=7844 S=10 W=5202 errors=0 inj_drop=55 inj_corrupt=55 inj_delay=10 inj_dup=63 inj_nak=60
+calculator connected
+[  584.6 s] H=2 R=7854 S=10 W=5214 errors=0 inj_drop=56 inj_corrupt=55 inj_delay=10 inj_dup=63 inj_nak=60
+[  590.0 s] H=2 R=7921 S=10 W=5249 errors=0 inj_drop=58 inj_corrupt=55 inj_delay=10 inj_dup=65 inj_nak=60
+[  595.1 s] H=2 R=7971 S=10 W=5284 errors=0 inj_drop=58 inj_corrupt=56 inj_delay=11 inj_dup=65 inj_nak=61
+[  600.1 s] H=2 R=8026 S=10 W=5310 errors=0 inj_drop=60 inj_corrupt=56 inj_delay=11 inj_dup=66 inj_nak=61
+[  605.4 s] H=2 R=8104 S=10 W=5367 errors=0 inj_drop=61 inj_corrupt=57 inj_delay=11 inj_dup=66 inj_nak=63
+link lost ([Errno 32] Pipe error); waiting for the calculator
+[  610.7 s] H=2 R=8116 S=10 W=5373 errors=0 inj_drop=61 inj_corrupt=57 inj_delay=11 inj_dup=66 inj_nak=63
+[  615.7 s] H=2 R=8116 S=10 W=5373 errors=0 inj_drop=61 inj_corrupt=57 inj_delay=11 inj_dup=66 inj_nak=63
+calculator connected
+--- calculator stats ---
+t=663 ops=13359 reads=8039 writes=5320 kb=53436 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=13370 retx=203 crcerr=35 hostcrc=63 stale=39 reconn=3
+------------------------
+[  620.7 s] H=2 R=8174 S=11 W=5411 errors=0 inj_drop=62 inj_corrupt=57 inj_delay=11 inj_dup=67 inj_nak=65
+[  625.7 s] H=2 R=8249 S=11 W=5479 errors=0 inj_drop=62 inj_corrupt=58 inj_delay=11 inj_dup=68 inj_nak=65
+[  630.8 s] H=2 R=8332 S=11 W=5533 errors=0 inj_drop=62 inj_corrupt=59 inj_delay=11 inj_dup=69 inj_nak=66
+[  635.8 s] H=2 R=8400 S=11 W=5573 errors=0 inj_drop=63 inj_corrupt=59 inj_delay=11 inj_dup=69 inj_nak=66
+[  640.8 s] H=2 R=8478 S=11 W=5624 errors=0 inj_drop=63 inj_corrupt=59 inj_delay=11 inj_dup=69 inj_nak=66
+[  645.8 s] H=2 R=8533 S=11 W=5648 errors=0 inj_drop=65 inj_corrupt=59 inj_delay=11 inj_dup=69 inj_nak=66
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  651.0 s] H=2 R=8555 S=11 W=5657 errors=0 inj_drop=65 inj_corrupt=59 inj_delay=11 inj_dup=69 inj_nak=66
+calculator connected
+[  656.0 s] H=2 R=8588 S=11 W=5677 errors=0 inj_drop=65 inj_corrupt=59 inj_delay=11 inj_dup=69 inj_nak=67
+[  661.1 s] H=2 R=8656 S=11 W=5723 errors=0 inj_drop=65 inj_corrupt=61 inj_delay=11 inj_dup=72 inj_nak=68
+[  666.1 s] H=2 R=8723 S=11 W=5767 errors=0 inj_drop=66 inj_corrupt=61 inj_delay=11 inj_dup=72 inj_nak=68
+[  671.1 s] H=2 R=8788 S=11 W=5825 errors=0 inj_drop=67 inj_corrupt=61 inj_delay=11 inj_dup=72 inj_nak=68
+--- calculator stats ---
+t=723 ops=14474 reads=8704 writes=5770 kb=57896 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=14486 retx=221 crcerr=38 hostcrc=68 stale=41 reconn=4
+------------------------
+[  676.5 s] H=2 R=8860 S=12 W=5871 errors=0 inj_drop=68 inj_corrupt=62 inj_delay=11 inj_dup=72 inj_nak=69
+[  681.5 s] H=2 R=8905 S=12 W=5897 errors=0 inj_drop=69 inj_corrupt=63 inj_delay=11 inj_dup=72 inj_nak=69
+[  686.5 s] H=2 R=8987 S=12 W=5952 errors=0 inj_drop=69 inj_corrupt=65 inj_delay=11 inj_dup=72 inj_nak=69
+[  691.5 s] H=2 R=9053 S=12 W=6003 errors=0 inj_drop=70 inj_corrupt=65 inj_delay=11 inj_dup=73 inj_nak=71
+[  696.6 s] H=2 R=9108 S=12 W=6034 errors=0 inj_drop=72 inj_corrupt=65 inj_delay=11 inj_dup=73 inj_nak=72
+[  701.6 s] H=2 R=9161 S=12 W=6070 errors=0 inj_drop=72 inj_corrupt=69 inj_delay=11 inj_dup=73 inj_nak=72
+[  706.6 s] H=2 R=9229 S=12 W=6118 errors=0 inj_drop=72 inj_corrupt=71 inj_delay=11 inj_dup=74 inj_nak=72
+[  711.7 s] H=2 R=9306 S=12 W=6165 errors=0 inj_drop=73 inj_corrupt=71 inj_delay=11 inj_dup=74 inj_nak=73
+[  716.7 s] H=2 R=9375 S=12 W=6223 errors=0 inj_drop=73 inj_corrupt=71 inj_delay=11 inj_dup=74 inj_nak=73
+[  721.7 s] H=2 R=9460 S=12 W=6268 errors=0 inj_drop=73 inj_corrupt=71 inj_delay=11 inj_dup=76 inj_nak=73
+--- calculator stats ---
+t=783 ops=15663 reads=9426 writes=6237 kb=62652 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=15676 retx=243 crcerr=44 hostcrc=73 stale=44 reconn=4
+------------------------
+[  726.8 s] H=2 R=9529 S=13 W=6305 errors=0 inj_drop=74 inj_corrupt=71 inj_delay=11 inj_dup=78 inj_nak=73
+[  731.8 s] H=2 R=9597 S=13 W=6345 errors=0 inj_drop=75 inj_corrupt=71 inj_delay=11 inj_dup=78 inj_nak=74
+[  736.8 s] H=2 R=9668 S=13 W=6381 errors=0 inj_drop=76 inj_corrupt=72 inj_delay=11 inj_dup=78 inj_nak=75
+[  742.0 s] H=2 R=9736 S=13 W=6426 errors=0 inj_drop=77 inj_corrupt=72 inj_delay=11 inj_dup=78 inj_nak=75
+[  747.0 s] H=2 R=9787 S=13 W=6456 errors=0 inj_drop=79 inj_corrupt=72 inj_delay=11 inj_dup=78 inj_nak=75
+stopping: H=2 R=9859 S=13 W=6503 errors=0 inj_drop=79 inj_corrupt=72 inj_delay=11 inj_dup=81 inj_nak=75
+saved image to docs/m1/run-2h/image.img
+link lost ([Errno 19] No such device (it may have been disconnected)); waiting for the calculator
+=== start /home/ethan/code/ti84-vm/host/pagerd.py --image docs/m1/run-2h/image.img --save docs/m1/run-2h/image.img --stats-log docs/m1/run-2h/stats.txt --stop-file docs/m1/run-2h/STOP --exit-on-bye --inject drop=0.005,corrupt=0.005,delay=0.001,dup=0.005,nak=0.005
+image: 16777216 bytes, 4096 pages
+calculator connected
+[    5.0 s] R=84 W=47 errors=0 inj_drop=0 inj_corrupt=0 inj_delay=0 inj_dup=2 inj_nak=1
+[   10.0 s] R=143 W=103 errors=0 inj_drop=0 inj_corrupt=1 inj_delay=0 inj_dup=3 inj_nak=1
+[   15.1 s] R=233 W=147 errors=0 inj_drop=0 inj_corrupt=3 inj_delay=0 inj_dup=3 inj_nak=2
+[   20.1 s] R=305 W=180 errors=0 inj_drop=1 inj_corrupt=3 inj_delay=0 inj_dup=3 inj_nak=2
+--- calculator stats ---
+t=843 ops=16693 reads=10069 writes=6624 kb=66772 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=16707 retx=268 crcerr=47 hostcrc=77 stale=47 reconn=4
+------------------------
+[   25.1 s] R=365 S=1 W=236 errors=0 inj_drop=2 inj_corrupt=3 inj_delay=0 inj_dup=4 inj_nak=3
+[   30.1 s] R=441 S=1 W=265 errors=0 inj_drop=2 inj_corrupt=4 inj_delay=0 inj_dup=6 inj_nak=6
+[   35.2 s] R=503 S=1 W=320 errors=0 inj_drop=3 inj_corrupt=4 inj_delay=0 inj_dup=6 inj_nak=8
+[   40.4 s] R=574 S=1 W=381 errors=0 inj_drop=4 inj_corrupt=4 inj_delay=0 inj_dup=7 inj_nak=8
+[   45.5 s] R=622 S=1 W=416 errors=0 inj_drop=4 inj_corrupt=4 inj_delay=1 inj_dup=7 inj_nak=8
+[   50.5 s] R=708 S=1 W=462 errors=0 inj_drop=4 inj_corrupt=4 inj_delay=1 inj_dup=7 inj_nak=9
+[   56.6 s] R=766 S=1 W=508 errors=0 inj_drop=4 inj_corrupt=5 inj_delay=2 inj_dup=7 inj_nak=10
+[   62.0 s] R=821 S=1 W=545 errors=0 inj_drop=5 inj_corrupt=5 inj_delay=3 inj_dup=7 inj_nak=10
+[   67.0 s] R=872 S=1 W=575 errors=0 inj_drop=5 inj_corrupt=5 inj_delay=4 inj_dup=9 inj_nak=10
+[   72.1 s] R=940 S=1 W=617 errors=0 inj_drop=6 inj_corrupt=5 inj_delay=4 inj_dup=9 inj_nak=10
+--- calculator stats ---
+t=903 ops=17795 reads=10721 writes=7074 kb=71180 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=17810 retx=287 crcerr=47 hostcrc=84 stale=53 reconn=4
+------------------------
+[   77.1 s] R=987 S=2 W=655 errors=0 inj_drop=6 inj_corrupt=7 inj_delay=4 inj_dup=9 inj_nak=10
+[   82.1 s] R=1049 S=2 W=707 errors=0 inj_drop=6 inj_corrupt=8 inj_delay=4 inj_dup=9 inj_nak=10
+[   87.2 s] R=1116 S=2 W=748 errors=0 inj_drop=7 inj_corrupt=8 inj_delay=4 inj_dup=10 inj_nak=10
+[   92.2 s] R=1158 S=2 W=778 errors=0 inj_drop=8 inj_corrupt=8 inj_delay=5 inj_dup=11 inj_nak=10
+[   97.2 s] R=1238 S=2 W=833 errors=0 inj_drop=8 inj_corrupt=8 inj_delay=5 inj_dup=12 inj_nak=10
+[  102.2 s] R=1321 S=2 W=884 errors=0 inj_drop=8 inj_corrupt=8 inj_delay=5 inj_dup=12 inj_nak=10
+[  107.2 s] R=1386 S=2 W=931 errors=0 inj_drop=8 inj_corrupt=9 inj_delay=5 inj_dup=12 inj_nak=10
+[  112.3 s] R=1429 S=2 W=956 errors=0 inj_drop=9 inj_corrupt=10 inj_delay=6 inj_dup=13 inj_nak=10
+[  117.3 s] R=1512 S=2 W=1011 errors=0 inj_drop=9 inj_corrupt=10 inj_delay=6 inj_dup=16 inj_nak=11
+[  122.3 s] R=1595 S=2 W=1064 errors=0 inj_drop=9 inj_corrupt=11 inj_delay=6 inj_dup=17 inj_nak=12
+[  127.3 s] R=1662 S=2 W=1108 errors=0 inj_drop=10 inj_corrupt=11 inj_delay=6 inj_dup=17 inj_nak=12
+--- calculator stats ---
+t=963 ops=18998 reads=11436 writes=7562 kb=75992 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=19014 retx=302 crcerr=50 hostcrc=86 stale=57 reconn=4
+------------------------
+[  132.4 s] R=1707 S=3 W=1151 errors=0 inj_drop=12 inj_corrupt=12 inj_delay=6 inj_dup=17 inj_nak=14
+[  137.4 s] R=1771 S=3 W=1200 errors=0 inj_drop=13 inj_corrupt=12 inj_delay=6 inj_dup=18 inj_nak=15
+[  142.4 s] R=1847 S=3 W=1259 errors=0 inj_drop=13 inj_corrupt=12 inj_delay=6 inj_dup=22 inj_nak=15
+[  147.4 s] R=1929 S=3 W=1314 errors=0 inj_drop=13 inj_corrupt=12 inj_delay=6 inj_dup=22 inj_nak=15
+[  152.4 s] R=2003 S=3 W=1344 errors=0 inj_drop=14 inj_corrupt=12 inj_delay=6 inj_dup=22 inj_nak=15
+[  157.5 s] R=2071 S=3 W=1394 errors=0 inj_drop=15 inj_corrupt=13 inj_delay=6 inj_dup=22 inj_nak=15
+[  162.8 s] R=2157 S=3 W=1436 errors=0 inj_drop=16 inj_corrupt=13 inj_delay=6 inj_dup=22 inj_nak=17
+[  167.8 s] R=2214 S=3 W=1481 errors=0 inj_drop=17 inj_corrupt=13 inj_delay=6 inj_dup=22 inj_nak=17
+[  172.9 s] R=2280 S=3 W=1525 errors=0 inj_drop=18 inj_corrupt=14 inj_delay=6 inj_dup=22 inj_nak=17
+[  177.9 s] R=2340 S=3 W=1559 errors=0 inj_drop=18 inj_corrupt=14 inj_delay=7 inj_dup=22 inj_nak=17
+[  183.0 s] R=2404 S=3 W=1613 errors=0 inj_drop=19 inj_corrupt=14 inj_delay=7 inj_dup=22 inj_nak=17
+--- calculator stats ---
+t=1023 ops=20264 reads=12189 writes=8075 kb=81056 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=20281 retx=318 crcerr=52 hostcrc=92 stale=59 reconn=4
+------------------------
+[  188.0 s] R=2485 S=4 W=1672 errors=0 inj_drop=19 inj_corrupt=14 inj_delay=7 inj_dup=24 inj_nak=19
+[  193.0 s] R=2569 S=4 W=1729 errors=0 inj_drop=19 inj_corrupt=14 inj_delay=7 inj_dup=24 inj_nak=21
+[  198.0 s] R=2652 S=4 W=1780 errors=0 inj_drop=19 inj_corrupt=14 inj_delay=7 inj_dup=26 inj_nak=22
+[  203.0 s] R=2716 S=4 W=1829 errors=0 inj_drop=20 inj_corrupt=14 inj_delay=7 inj_dup=28 inj_nak=24
+[  208.1 s] R=2781 S=4 W=1872 errors=0 inj_drop=21 inj_corrupt=14 inj_delay=7 inj_dup=29 inj_nak=24
+[  213.1 s] R=2865 S=4 W=1930 errors=0 inj_drop=21 inj_corrupt=14 inj_delay=7 inj_dup=31 inj_nak=26
+[  218.1 s] R=2938 S=4 W=1967 errors=0 inj_drop=22 inj_corrupt=14 inj_delay=7 inj_dup=31 inj_nak=28
+[  223.1 s] R=3022 S=4 W=2025 errors=0 inj_drop=22 inj_corrupt=15 inj_delay=7 inj_dup=31 inj_nak=29
+[  228.2 s] R=3093 S=4 W=2063 errors=0 inj_drop=23 inj_corrupt=15 inj_delay=7 inj_dup=33 inj_nak=29
+[  233.2 s] R=3180 S=4 W=2110 errors=0 inj_drop=23 inj_corrupt=16 inj_delay=7 inj_dup=34 inj_nak=30
+[  238.2 s] R=3212 S=4 W=2129 errors=0 inj_drop=26 inj_corrupt=16 inj_delay=7 inj_dup=34 inj_nak=31
+--- calculator stats ---
+t=1083 ops=21541 reads=12965 writes=8576 kb=86164 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=21559 retx=341 crcerr=54 hostcrc=105 stale=65 reconn=4
+------------------------
+[  243.2 s] R=3258 S=5 W=2164 errors=0 inj_drop=28 inj_corrupt=16 inj_delay=7 inj_dup=35 inj_nak=32
+[  248.3 s] R=3342 S=5 W=2211 errors=0 inj_drop=28 inj_corrupt=18 inj_delay=7 inj_dup=35 inj_nak=32
+[  253.3 s] R=3402 S=5 W=2270 errors=0 inj_drop=29 inj_corrupt=19 inj_delay=7 inj_dup=36 inj_nak=33
+[  258.3 s] R=3456 S=5 W=2318 errors=0 inj_drop=29 inj_corrupt=19 inj_delay=8 inj_dup=37 inj_nak=33
+[  263.3 s] R=3533 S=5 W=2383 errors=0 inj_drop=29 inj_corrupt=19 inj_delay=8 inj_dup=38 inj_nak=34
+[  269.0 s] R=3601 S=5 W=2431 errors=0 inj_drop=29 inj_corrupt=19 inj_delay=9 inj_dup=38 inj_nak=34
+[  274.0 s] R=3655 S=5 W=2501 errors=0 inj_drop=29 inj_corrupt=20 inj_delay=9 inj_dup=38 inj_nak=34
+[  279.0 s] R=3716 S=5 W=2560 errors=0 inj_drop=29 inj_corrupt=21 inj_delay=9 inj_dup=38 inj_nak=35
+[  284.0 s] R=3774 S=5 W=2586 errors=0 inj_drop=30 inj_corrupt=23 inj_delay=9 inj_dup=38 inj_nak=35
+[  289.2 s] R=3832 S=5 W=2636 errors=0 inj_drop=30 inj_corrupt=24 inj_delay=10 inj_dup=38 inj_nak=37
+[  294.2 s] R=3886 S=5 W=2661 errors=0 inj_drop=32 inj_corrupt=24 inj_delay=10 inj_dup=38 inj_nak=37
+--- calculator stats ---
+t=1143 ops=22698 reads=13615 writes=9083 kb=90792 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=22717 retx=364 crcerr=59 hostcrc=111 stale=71 reconn=4
+------------------------
+[  299.2 s] R=3930 S=6 W=2690 errors=0 inj_drop=33 inj_corrupt=25 inj_delay=10 inj_dup=38 inj_nak=37
+[  304.3 s] R=3986 S=6 W=2735 errors=0 inj_drop=34 inj_corrupt=25 inj_delay=10 inj_dup=38 inj_nak=37
+[  309.3 s] R=4069 S=6 W=2783 errors=0 inj_drop=34 inj_corrupt=25 inj_delay=10 inj_dup=38 inj_nak=38
+[  314.3 s] R=4137 S=6 W=2829 errors=0 inj_drop=35 inj_corrupt=27 inj_delay=10 inj_dup=39 inj_nak=38
+[  319.7 s] R=4206 S=6 W=2870 errors=0 inj_drop=37 inj_corrupt=29 inj_delay=10 inj_dup=40 inj_nak=38
+[  324.8 s] R=4270 S=6 W=2909 errors=0 inj_drop=37 inj_corrupt=31 inj_delay=10 inj_dup=40 inj_nak=39
+[  330.1 s] R=4343 S=6 W=2960 errors=0 inj_drop=37 inj_corrupt=32 inj_delay=10 inj_dup=41 inj_nak=39
+[  335.1 s] R=4423 S=6 W=3021 errors=0 inj_drop=37 inj_corrupt=32 inj_delay=10 inj_dup=41 inj_nak=40
+[  340.1 s] R=4488 S=6 W=3074 errors=0 inj_drop=38 inj_corrupt=33 inj_delay=10 inj_dup=41 inj_nak=42
+[  345.1 s] R=4554 S=6 W=3123 errors=0 inj_drop=39 inj_corrupt=34 inj_delay=10 inj_dup=41 inj_nak=42
+[  350.2 s] R=4628 S=6 W=3157 errors=0 inj_drop=40 inj_corrupt=34 inj_delay=10 inj_dup=41 inj_nak=43
+--- calculator stats ---
+t=1203 ops=23920 reads=14350 writes=9570 kb=95680 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=23940 retx=387 crcerr=66 hostcrc=117 stale=73 reconn=4
+------------------------
+[  355.2 s] R=4712 S=7 W=3207 errors=0 inj_drop=40 inj_corrupt=35 inj_delay=10 inj_dup=42 inj_nak=43
+link lost ([Errno 19] No such device (it may have been disconnected)); waiting for the calculator
+[  360.3 s] R=4750 S=7 W=3227 errors=0 inj_drop=41 inj_corrupt=35 inj_delay=10 inj_dup=42 inj_nak=43
+calculator connected
+[  365.3 s] R=4819 S=7 W=3280 errors=0 inj_drop=41 inj_corrupt=35 inj_delay=10 inj_dup=42 inj_nak=43
+[  370.3 s] R=4875 S=7 W=3324 errors=0 inj_drop=42 inj_corrupt=35 inj_delay=10 inj_dup=43 inj_nak=43
+[  375.3 s] R=4959 S=7 W=3372 errors=0 inj_drop=42 inj_corrupt=35 inj_delay=10 inj_dup=44 inj_nak=43
+[  381.5 s] R=5037 S=7 W=3418 errors=0 inj_drop=42 inj_corrupt=36 inj_delay=11 inj_dup=45 inj_nak=43
+[  386.9 s] R=5095 S=7 W=3457 errors=0 inj_drop=42 inj_corrupt=38 inj_delay=11 inj_dup=45 inj_nak=44
+[  391.9 s] R=5139 S=7 W=3507 errors=0 inj_drop=43 inj_corrupt=39 inj_delay=11 inj_dup=45 inj_nak=44
+[  396.9 s] R=5208 S=7 W=3550 errors=0 inj_drop=43 inj_corrupt=40 inj_delay=11 inj_dup=46 inj_nak=44
+[  402.0 s] R=5264 S=7 W=3588 errors=0 inj_drop=44 inj_corrupt=42 inj_delay=11 inj_dup=47 inj_nak=46
+--- calculator stats ---
+t=1263 ops=25084 reads=15042 writes=10042 kb=100336 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=25105 retx=405 crcerr=69 hostcrc=121 stale=77 reconn=5
+------------------------
+[  407.0 s] R=5344 S=8 W=3647 errors=0 inj_drop=44 inj_corrupt=42 inj_delay=11 inj_dup=48 inj_nak=47
+[  412.0 s] R=5395 S=8 W=3684 errors=0 inj_drop=46 inj_corrupt=42 inj_delay=11 inj_dup=48 inj_nak=47
+[  417.3 s] R=5468 S=8 W=3730 errors=0 inj_drop=47 inj_corrupt=42 inj_delay=11 inj_dup=48 inj_nak=47
+[  422.4 s] R=5551 S=8 W=3777 errors=0 inj_drop=47 inj_corrupt=42 inj_delay=11 inj_dup=49 inj_nak=47
+[  427.4 s] R=5611 S=8 W=3819 errors=0 inj_drop=48 inj_corrupt=43 inj_delay=11 inj_dup=49 inj_nak=47
+[  432.5 s] R=5690 S=8 W=3867 errors=0 inj_drop=48 inj_corrupt=43 inj_delay=11 inj_dup=49 inj_nak=48
+[  437.5 s] R=5746 S=8 W=3904 errors=0 inj_drop=48 inj_corrupt=43 inj_delay=12 inj_dup=49 inj_nak=48
+[  442.5 s] R=5797 S=8 W=3937 errors=0 inj_drop=50 inj_corrupt=43 inj_delay=12 inj_dup=49 inj_nak=48
+[  448.9 s] R=5884 S=8 W=3989 errors=0 inj_drop=50 inj_corrupt=44 inj_delay=13 inj_dup=50 inj_nak=50
+[  454.0 s] R=5937 S=8 W=4024 errors=0 inj_drop=51 inj_corrupt=45 inj_delay=13 inj_dup=50 inj_nak=51
+[  459.0 s] R=5984 S=8 W=4066 errors=0 inj_drop=51 inj_corrupt=47 inj_delay=13 inj_dup=50 inj_nak=51
+--- calculator stats ---
+t=1323 ops=26230 reads=15731 writes=10499 kb=104920 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=26252 retx=424 crcerr=71 hostcrc=126 stale=78 reconn=5
+------------------------
+[  464.1 s] R=6063 S=9 W=4130 errors=0 inj_drop=51 inj_corrupt=48 inj_delay=13 inj_dup=50 inj_nak=53
+[  469.1 s] R=6139 S=9 W=4199 errors=0 inj_drop=51 inj_corrupt=48 inj_delay=13 inj_dup=54 inj_nak=53
+[  474.1 s] R=6198 S=9 W=4260 errors=0 inj_drop=51 inj_corrupt=50 inj_delay=13 inj_dup=55 inj_nak=53
+[  479.2 s] R=6269 S=9 W=4303 errors=0 inj_drop=52 inj_corrupt=50 inj_delay=13 inj_dup=55 inj_nak=54
+[  484.2 s] R=6355 S=9 W=4356 errors=0 inj_drop=52 inj_corrupt=51 inj_delay=13 inj_dup=56 inj_nak=55
+[  489.2 s] R=6427 S=9 W=4386 errors=0 inj_drop=53 inj_corrupt=51 inj_delay=13 inj_dup=59 inj_nak=55
+[  494.2 s] R=6472 S=9 W=4422 errors=0 inj_drop=54 inj_corrupt=52 inj_delay=13 inj_dup=59 inj_nak=55
+[  499.2 s] R=6531 S=9 W=4463 errors=0 inj_drop=55 inj_corrupt=54 inj_delay=13 inj_dup=60 inj_nak=56
+[  504.3 s] R=6576 S=9 W=4492 errors=0 inj_drop=56 inj_corrupt=55 inj_delay=13 inj_dup=61 inj_nak=57
+[  509.8 s] R=6640 S=9 W=4540 errors=0 inj_drop=56 inj_corrupt=55 inj_delay=14 inj_dup=61 inj_nak=57
+[  514.8 s] R=6700 S=9 W=4576 errors=0 inj_drop=56 inj_corrupt=55 inj_delay=15 inj_dup=61 inj_nak=59
+--- calculator stats ---
+t=1384 ops=27405 reads=16422 writes=10983 kb=109620 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=27428 retx=447 crcerr=75 hostcrc=133 stale=83 reconn=5
+------------------------
+[  519.9 s] R=6756 S=10 W=4610 errors=0 inj_drop=57 inj_corrupt=56 inj_delay=15 inj_dup=61 inj_nak=59
+[  526.3 s] R=6834 S=10 W=4661 errors=0 inj_drop=57 inj_corrupt=56 inj_delay=16 inj_dup=62 inj_nak=60
+[  531.3 s] R=6920 S=10 W=4710 errors=0 inj_drop=57 inj_corrupt=56 inj_delay=16 inj_dup=62 inj_nak=61
+[  536.3 s] R=7003 S=10 W=4767 errors=0 inj_drop=57 inj_corrupt=56 inj_delay=16 inj_dup=63 inj_nak=62
+[  541.3 s] R=7073 S=10 W=4808 errors=0 inj_drop=58 inj_corrupt=56 inj_delay=16 inj_dup=64 inj_nak=62
+[  546.3 s] R=7150 S=10 W=4873 errors=0 inj_drop=58 inj_corrupt=57 inj_delay=16 inj_dup=64 inj_nak=62
+[  551.3 s] R=7226 S=10 W=4907 errors=0 inj_drop=58 inj_corrupt=61 inj_delay=16 inj_dup=64 inj_nak=62
+[  556.4 s] R=7291 S=10 W=4950 errors=0 inj_drop=59 inj_corrupt=62 inj_delay=16 inj_dup=64 inj_nak=63
+[  561.4 s] R=7338 S=10 W=4988 errors=0 inj_drop=60 inj_corrupt=63 inj_delay=16 inj_dup=64 inj_nak=63
+[  566.6 s] R=7408 S=10 W=5030 errors=0 inj_drop=61 inj_corrupt=64 inj_delay=16 inj_dup=64 inj_nak=63
+[  571.6 s] R=7460 S=10 W=5063 errors=0 inj_drop=63 inj_corrupt=64 inj_delay=16 inj_dup=64 inj_nak=64
+--- calculator stats ---
+t=1443 ops=28587 reads=17141 writes=11446 kb=114348 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=28611 retx=468 crcerr=81 hostcrc=138 stale=85 reconn=5
+------------------------
+[  576.6 s] R=7520 S=11 W=5122 errors=0 inj_drop=63 inj_corrupt=65 inj_delay=16 inj_dup=64 inj_nak=65
+[  581.8 s] R=7589 S=11 W=5174 errors=0 inj_drop=63 inj_corrupt=66 inj_delay=16 inj_dup=65 inj_nak=66
+[  586.9 s] R=7671 S=11 W=5230 errors=0 inj_drop=63 inj_corrupt=66 inj_delay=16 inj_dup=67 inj_nak=66
+[  592.4 s] R=7731 S=11 W=5284 errors=0 inj_drop=65 inj_corrupt=66 inj_delay=16 inj_dup=68 inj_nak=66
+[  597.7 s] R=7783 S=11 W=5317 errors=0 inj_drop=65 inj_corrupt=68 inj_delay=16 inj_dup=70 inj_nak=67
+[  602.7 s] R=7821 S=11 W=5338 errors=0 inj_drop=67 inj_corrupt=69 inj_delay=16 inj_dup=70 inj_nak=67
+[  607.7 s] R=7864 S=11 W=5353 errors=0 inj_drop=70 inj_corrupt=70 inj_delay=16 inj_dup=70 inj_nak=67
+[  612.7 s] R=7936 S=11 W=5391 errors=0 inj_drop=71 inj_corrupt=70 inj_delay=16 inj_dup=71 inj_nak=67
+[  617.8 s] R=7984 S=11 W=5430 errors=0 inj_drop=71 inj_corrupt=72 inj_delay=16 inj_dup=72 inj_nak=67
+[  622.8 s] R=8044 S=11 W=5461 errors=0 inj_drop=71 inj_corrupt=73 inj_delay=17 inj_dup=72 inj_nak=67
+--- calculator stats ---
+t=1503 ops=29609 reads=17750 writes=11859 kb=118436 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=29634 retx=494 crcerr=84 hostcrc=143 stale=87 reconn=5
+------------------------
+[  627.8 s] R=8094 S=12 W=5503 errors=0 inj_drop=72 inj_corrupt=75 inj_delay=17 inj_dup=72 inj_nak=69
+[  632.8 s] R=8159 S=12 W=5552 errors=0 inj_drop=72 inj_corrupt=76 inj_delay=17 inj_dup=72 inj_nak=69
+[  637.9 s] R=8211 S=12 W=5590 errors=0 inj_drop=74 inj_corrupt=77 inj_delay=17 inj_dup=73 inj_nak=69
+[  642.9 s] R=8279 S=12 W=5637 errors=0 inj_drop=74 inj_corrupt=79 inj_delay=17 inj_dup=73 inj_nak=69
+[  647.9 s] R=8366 S=12 W=5685 errors=0 inj_drop=74 inj_corrupt=81 inj_delay=17 inj_dup=75 inj_nak=69
+[  653.2 s] R=8435 S=12 W=5738 errors=0 inj_drop=75 inj_corrupt=81 inj_delay=17 inj_dup=76 inj_nak=71
+[  658.2 s] R=8495 S=12 W=5790 errors=0 inj_drop=75 inj_corrupt=83 inj_delay=17 inj_dup=77 inj_nak=71
+[  663.3 s] R=8561 S=12 W=5833 errors=0 inj_drop=76 inj_corrupt=83 inj_delay=17 inj_dup=78 inj_nak=71
+[  668.4 s] R=8646 S=12 W=5885 errors=0 inj_drop=76 inj_corrupt=85 inj_delay=17 inj_dup=78 inj_nak=71
+[  673.4 s] R=8715 S=12 W=5927 errors=0 inj_drop=76 inj_corrupt=86 inj_delay=17 inj_dup=78 inj_nak=72
+[  678.5 s] R=8781 S=12 W=5971 errors=0 inj_drop=76 inj_corrupt=87 inj_delay=17 inj_dup=79 inj_nak=72
+--- calculator stats ---
+t=1563 ops=30852 reads=18489 writes=12363 kb=123408 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=30878 retx=515 crcerr=91 hostcrc=148 stale=91 reconn=5
+------------------------
+[  683.5 s] R=8862 S=13 W=6030 errors=0 inj_drop=76 inj_corrupt=87 inj_delay=17 inj_dup=79 inj_nak=74
+[  688.5 s] R=8937 S=13 W=6096 errors=0 inj_drop=76 inj_corrupt=87 inj_delay=17 inj_dup=79 inj_nak=75
+[  693.6 s] R=9007 S=13 W=6132 errors=0 inj_drop=77 inj_corrupt=87 inj_delay=17 inj_dup=80 inj_nak=75
+[  698.6 s] R=9074 S=13 W=6176 errors=0 inj_drop=78 inj_corrupt=88 inj_delay=17 inj_dup=81 inj_nak=75
+[  703.7 s] R=9138 S=13 W=6223 errors=0 inj_drop=79 inj_corrupt=88 inj_delay=17 inj_dup=81 inj_nak=76
+[  708.7 s] R=9189 S=13 W=6259 errors=0 inj_drop=80 inj_corrupt=89 inj_delay=17 inj_dup=81 inj_nak=77
+[  713.7 s] R=9271 S=13 W=6313 errors=0 inj_drop=80 inj_corrupt=89 inj_delay=17 inj_dup=81 inj_nak=78
+[  718.7 s] R=9323 S=13 W=6347 errors=0 inj_drop=82 inj_corrupt=89 inj_delay=17 inj_dup=81 inj_nak=79
+[  723.7 s] R=9395 S=13 W=6378 errors=0 inj_drop=83 inj_corrupt=89 inj_delay=17 inj_dup=82 inj_nak=79
+[  728.8 s] R=9475 S=13 W=6436 errors=0 inj_drop=83 inj_corrupt=89 inj_delay=17 inj_dup=83 inj_nak=79
+[  734.2 s] R=9531 S=13 W=6478 errors=0 inj_drop=85 inj_corrupt=90 inj_delay=17 inj_dup=83 inj_nak=80
+--- calculator stats ---
+t=1623 ops=32061 reads=19205 writes=12856 kb=128244 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=32088 retx=534 crcerr=93 hostcrc=154 stale=94 reconn=5
+------------------------
+[  739.2 s] R=9575 S=14 W=6523 errors=0 inj_drop=86 inj_corrupt=92 inj_delay=17 inj_dup=83 inj_nak=80
+[  744.2 s] R=9630 S=14 W=6568 errors=0 inj_drop=86 inj_corrupt=95 inj_delay=18 inj_dup=84 inj_nak=81
+[  749.3 s] R=9700 S=14 W=6606 errors=0 inj_drop=87 inj_corrupt=95 inj_delay=18 inj_dup=85 inj_nak=82
+[  754.3 s] R=9767 S=14 W=6648 errors=0 inj_drop=88 inj_corrupt=97 inj_delay=18 inj_dup=87 inj_nak=82
+[  759.3 s] R=9830 S=14 W=6699 errors=0 inj_drop=88 inj_corrupt=98 inj_delay=18 inj_dup=87 inj_nak=82
+[  764.3 s] R=9900 S=14 W=6736 errors=0 inj_drop=89 inj_corrupt=98 inj_delay=18 inj_dup=88 inj_nak=83
+[  769.3 s] R=9980 S=14 W=6796 errors=0 inj_drop=89 inj_corrupt=98 inj_delay=18 inj_dup=89 inj_nak=84
+[  774.4 s] R=10067 S=14 W=6841 errors=0 inj_drop=89 inj_corrupt=99 inj_delay=18 inj_dup=89 inj_nak=85
+[  779.4 s] R=10147 S=14 W=6897 errors=0 inj_drop=89 inj_corrupt=99 inj_delay=18 inj_dup=91 inj_nak=85
+[  784.4 s] R=10201 S=14 W=6945 errors=0 inj_drop=90 inj_corrupt=101 inj_delay=18 inj_dup=91 inj_nak=86
+[  789.4 s] R=10226 S=14 W=6969 errors=0 inj_drop=93 inj_corrupt=101 inj_delay=18 inj_dup=91 inj_nak=86
+--- calculator stats ---
+t=1683 ops=33253 reads=19903 writes=13350 kb=133012 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=33281 retx=559 crcerr=101 hostcrc=160 stale=98 reconn=5
+------------------------
+[  794.4 s] R=10307 S=15 W=7024 errors=0 inj_drop=93 inj_corrupt=102 inj_delay=18 inj_dup=92 inj_nak=86
+[  800.1 s] R=10355 S=15 W=7067 errors=0 inj_drop=94 inj_corrupt=102 inj_delay=19 inj_dup=93 inj_nak=86
+[  805.2 s] R=10420 S=15 W=7114 errors=0 inj_drop=95 inj_corrupt=102 inj_delay=19 inj_dup=93 inj_nak=87
+[  810.2 s] R=10490 S=15 W=7151 errors=0 inj_drop=96 inj_corrupt=103 inj_delay=19 inj_dup=95 inj_nak=89
+[  815.2 s] R=10565 S=15 W=7218 errors=0 inj_drop=96 inj_corrupt=103 inj_delay=19 inj_dup=96 inj_nak=89
+[  820.2 s] R=10636 S=15 W=7258 errors=0 inj_drop=97 inj_corrupt=104 inj_delay=19 inj_dup=96 inj_nak=91
+[  825.2 s] R=10715 S=15 W=7317 errors=0 inj_drop=97 inj_corrupt=105 inj_delay=19 inj_dup=98 inj_nak=92
+[  830.3 s] R=10784 S=15 W=7356 errors=0 inj_drop=98 inj_corrupt=106 inj_delay=19 inj_dup=99 inj_nak=92
+[  835.3 s] R=10852 S=15 W=7400 errors=0 inj_drop=98 inj_corrupt=107 inj_delay=19 inj_dup=102 inj_nak=93
+[  840.3 s] R=10934 S=15 W=7456 errors=0 inj_drop=98 inj_corrupt=107 inj_delay=19 inj_dup=102 inj_nak=94
+[  845.4 s] R=10996 S=15 W=7509 errors=0 inj_drop=98 inj_corrupt=108 inj_delay=19 inj_dup=102 inj_nak=95
+--- calculator stats ---
+t=1743 ops=34524 reads=20650 writes=13874 kb=138096 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=34553 retx=581 crcerr=106 hostcrc=169 stale=103 reconn=5
+------------------------
+[  850.4 s] R=11078 S=16 W=7561 errors=0 inj_drop=98 inj_corrupt=108 inj_delay=19 inj_dup=104 inj_nak=96
+[  855.4 s] R=11156 S=16 W=7623 errors=0 inj_drop=98 inj_corrupt=108 inj_delay=19 inj_dup=104 inj_nak=97
+[  860.8 s] R=11220 S=16 W=7668 errors=0 inj_drop=100 inj_corrupt=109 inj_delay=19 inj_dup=105 inj_nak=97
+[  865.8 s] R=11264 S=16 W=7696 errors=0 inj_drop=101 inj_corrupt=110 inj_delay=19 inj_dup=105 inj_nak=97
+[  870.9 s] R=11332 S=16 W=7736 errors=0 inj_drop=102 inj_corrupt=111 inj_delay=19 inj_dup=105 inj_nak=97
+[  875.9 s] R=11404 S=16 W=7773 errors=0 inj_drop=102 inj_corrupt=112 inj_delay=19 inj_dup=105 inj_nak=98
+[  881.0 s] R=11483 S=16 W=7832 errors=0 inj_drop=102 inj_corrupt=112 inj_delay=19 inj_dup=106 inj_nak=98
+[  886.0 s] R=11555 S=16 W=7869 errors=0 inj_drop=103 inj_corrupt=113 inj_delay=19 inj_dup=106 inj_nak=98
+[  891.0 s] R=11640 S=16 W=7918 errors=0 inj_drop=103 inj_corrupt=113 inj_delay=19 inj_dup=106 inj_nak=99
+[  896.0 s] R=11713 S=16 W=7948 errors=0 inj_drop=104 inj_corrupt=113 inj_delay=19 inj_dup=106 inj_nak=99
+[  901.0 s] R=11780 S=16 W=7993 errors=0 inj_drop=105 inj_corrupt=113 inj_delay=19 inj_dup=106 inj_nak=101
+--- calculator stats ---
+t=1803 ops=35763 reads=21417 writes=14346 kb=143052 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=35793 retx=599 crcerr=109 hostcrc=175 stale=105 reconn=5
+------------------------
+[  906.0 s] R=11846 S=17 W=8037 errors=0 inj_drop=105 inj_corrupt=114 inj_delay=19 inj_dup=106 inj_nak=101
+[  911.0 s] R=11906 S=17 W=8072 errors=0 inj_drop=105 inj_corrupt=115 inj_delay=20 inj_dup=107 inj_nak=102
+[  916.1 s] R=11948 S=17 W=8104 errors=0 inj_drop=107 inj_corrupt=116 inj_delay=20 inj_dup=109 inj_nak=104
+[  921.1 s] R=12021 S=17 W=8157 errors=0 inj_drop=107 inj_corrupt=116 inj_delay=20 inj_dup=109 inj_nak=104
+[  926.2 s] R=12105 S=17 W=8208 errors=0 inj_drop=107 inj_corrupt=116 inj_delay=20 inj_dup=110 inj_nak=104
+[  931.2 s] R=12179 S=17 W=8280 errors=0 inj_drop=107 inj_corrupt=116 inj_delay=20 inj_dup=111 inj_nak=106
+[  936.2 s] R=12261 S=17 W=8336 errors=0 inj_drop=107 inj_corrupt=116 inj_delay=20 inj_dup=111 inj_nak=107
+[  941.2 s] R=12329 S=17 W=8377 errors=0 inj_drop=108 inj_corrupt=116 inj_delay=20 inj_dup=112 inj_nak=108
+[  946.9 s] R=12392 S=17 W=8433 errors=0 inj_drop=108 inj_corrupt=116 inj_delay=21 inj_dup=114 inj_nak=109
+[  951.9 s] R=12459 S=17 W=8476 errors=0 inj_drop=109 inj_corrupt=116 inj_delay=21 inj_dup=116 inj_nak=110
+--- calculator stats ---
+t=1863 ops=37021 reads=22156 writes=14865 kb=148084 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=37052 retx=618 crcerr=110 hostcrc=185 stale=112 reconn=5
+------------------------
+[  956.9 s] R=12542 S=18 W=8526 errors=0 inj_drop=109 inj_corrupt=116 inj_delay=21 inj_dup=116 inj_nak=111
+[  962.0 s] R=12608 S=18 W=8573 errors=0 inj_drop=110 inj_corrupt=117 inj_delay=21 inj_dup=116 inj_nak=111
+[  967.0 s] R=12688 S=18 W=8629 errors=0 inj_drop=110 inj_corrupt=117 inj_delay=21 inj_dup=117 inj_nak=111
+[  972.4 s] R=12753 S=18 W=8673 errors=0 inj_drop=111 inj_corrupt=118 inj_delay=21 inj_dup=117 inj_nak=111
+[  977.4 s] R=12823 S=18 W=8731 errors=0 inj_drop=111 inj_corrupt=118 inj_delay=21 inj_dup=117 inj_nak=112
+[  982.5 s] R=12902 S=18 W=8791 errors=0 inj_drop=111 inj_corrupt=118 inj_delay=21 inj_dup=117 inj_nak=113
+[  987.5 s] R=12980 S=18 W=8854 errors=0 inj_drop=111 inj_corrupt=119 inj_delay=21 inj_dup=118 inj_nak=113
+stopping: R=12986 S=18 W=8855 errors=0 inj_drop=111 inj_corrupt=119 inj_delay=21 inj_dup=118 inj_nak=113
+saved image to docs/m1/run-2h/image.img
+link lost ([Errno 19] No such device (it may have been disconnected)); waiting for the calculator
+=== start /home/ethan/code/ti84-vm/host/pagerd.py --image docs/m1/run-2h/image.img --save docs/m1/run-2h/image.img --stats-log docs/m1/run-2h/stats.txt --stop-file docs/m1/run-2h/STOP --exit-on-bye --inject drop=0.005,corrupt=0.005,delay=0.001,dup=0.005,nak=0.005
+image: 16777216 bytes, 4096 pages
+calculator connected
+[    5.0 s] R=80 W=59 errors=0 inj_drop=0 inj_corrupt=0 inj_delay=0 inj_dup=1 inj_nak=2
+[   10.0 s] R=160 W=114 errors=0 inj_drop=0 inj_corrupt=0 inj_delay=0 inj_dup=2 inj_nak=2
+[   15.0 s] R=242 W=165 errors=0 inj_drop=0 inj_corrupt=0 inj_delay=0 inj_dup=4 inj_nak=2
+--- calculator stats ---
+t=1923 ops=38213 reads=22847 writes=15366 kb=152852 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=38245 retx=636 crcerr=112 hostcrc=189 stale=118 reconn=5
+------------------------
+[   20.1 s] R=324 S=1 W=219 errors=0 inj_drop=0 inj_corrupt=1 inj_delay=0 inj_dup=6 inj_nak=3
+[   25.1 s] R=400 S=1 W=283 errors=0 inj_drop=0 inj_corrupt=1 inj_delay=0 inj_dup=7 inj_nak=5
+[   30.1 s] R=459 S=1 W=321 errors=0 inj_drop=0 inj_corrupt=2 inj_delay=1 inj_dup=8 inj_nak=6
+[   35.1 s] R=543 S=1 W=368 errors=0 inj_drop=0 inj_corrupt=2 inj_delay=1 inj_dup=9 inj_nak=6
+[   40.1 s] R=611 S=1 W=407 errors=0 inj_drop=1 inj_corrupt=2 inj_delay=1 inj_dup=9 inj_nak=8
+[   45.1 s] R=679 S=1 W=447 errors=0 inj_drop=2 inj_corrupt=3 inj_delay=1 inj_dup=10 inj_nak=8
+[   50.2 s] R=756 S=1 W=508 errors=0 inj_drop=2 inj_corrupt=4 inj_delay=1 inj_dup=10 inj_nak=8
+[   55.2 s] R=830 S=1 W=576 errors=0 inj_drop=2 inj_corrupt=5 inj_delay=1 inj_dup=11 inj_nak=8
+[   60.3 s] R=895 S=1 W=621 errors=0 inj_drop=3 inj_corrupt=5 inj_delay=1 inj_dup=12 inj_nak=8
+[   65.3 s] R=929 S=1 W=649 errors=0 inj_drop=5 inj_corrupt=6 inj_delay=1 inj_dup=12 inj_nak=9
+[   71.1 s] R=997 S=1 W=701 errors=0 inj_drop=5 inj_corrupt=6 inj_delay=2 inj_dup=12 inj_nak=9
+--- calculator stats ---
+t=1983 ops=39471 reads=23585 writes=15886 kb=157884 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=39504 retx=656 crcerr=117 hostcrc=196 stale=124 reconn=5
+------------------------
+[   76.2 s] R=1081 S=2 W=755 errors=0 inj_drop=5 inj_corrupt=6 inj_delay=2 inj_dup=13 inj_nak=11
+[   81.2 s] R=1125 S=2 W=788 errors=0 inj_drop=8 inj_corrupt=6 inj_delay=2 inj_dup=13 inj_nak=12
+[   86.6 s] R=1199 S=2 W=838 errors=0 inj_drop=9 inj_corrupt=7 inj_delay=2 inj_dup=13 inj_nak=12
+[   91.7 s] R=1274 S=2 W=890 errors=0 inj_drop=9 inj_corrupt=7 inj_delay=2 inj_dup=13 inj_nak=12
+[   96.7 s] R=1356 S=2 W=947 errors=0 inj_drop=9 inj_corrupt=7 inj_delay=2 inj_dup=13 inj_nak=12
+[  101.7 s] R=1421 S=2 W=998 errors=0 inj_drop=10 inj_corrupt=8 inj_delay=2 inj_dup=14 inj_nak=13
+[  106.7 s] R=1492 S=2 W=1037 errors=0 inj_drop=11 inj_corrupt=8 inj_delay=2 inj_dup=15 inj_nak=14
+[  111.7 s] R=1554 S=2 W=1089 errors=0 inj_drop=12 inj_corrupt=8 inj_delay=2 inj_dup=16 inj_nak=15
+[  116.9 s] R=1631 S=2 W=1145 errors=0 inj_drop=12 inj_corrupt=11 inj_delay=2 inj_dup=16 inj_nak=17
+[  122.0 s] R=1680 S=2 W=1183 errors=0 inj_drop=12 inj_corrupt=11 inj_delay=3 inj_dup=16 inj_nak=17
+--- calculator stats ---
+t=2043 ops=40712 reads=24309 writes=16403 kb=162848 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=40746 retx=677 crcerr=121 hostcrc=204 stale=127 reconn=5
+------------------------
+[  127.0 s] R=1760 S=3 W=1242 errors=0 inj_drop=12 inj_corrupt=11 inj_delay=3 inj_dup=17 inj_nak=17
+[  132.1 s] R=1827 S=3 W=1288 errors=0 inj_drop=13 inj_corrupt=12 inj_delay=3 inj_dup=17 inj_nak=18
+[  137.1 s] R=1887 S=3 W=1344 errors=0 inj_drop=13 inj_corrupt=13 inj_delay=3 inj_dup=18 inj_nak=18
+[  142.1 s] R=1955 S=3 W=1384 errors=0 inj_drop=14 inj_corrupt=13 inj_delay=3 inj_dup=19 inj_nak=19
+[  147.1 s] R=2041 S=3 W=1432 errors=0 inj_drop=14 inj_corrupt=13 inj_delay=3 inj_dup=21 inj_nak=20
+[  152.1 s] R=2128 S=3 W=1477 errors=0 inj_drop=14 inj_corrupt=13 inj_delay=3 inj_dup=22 inj_nak=21
+[  157.1 s] R=2216 S=3 W=1521 errors=0 inj_drop=14 inj_corrupt=13 inj_delay=3 inj_dup=22 inj_nak=21
+[  162.2 s] R=2278 S=3 W=1573 errors=0 inj_drop=15 inj_corrupt=14 inj_delay=3 inj_dup=23 inj_nak=21
+[  167.2 s] R=2345 S=3 W=1611 errors=0 inj_drop=15 inj_corrupt=16 inj_delay=3 inj_dup=25 inj_nak=21
+[  172.2 s] R=2421 S=3 W=1674 errors=0 inj_drop=15 inj_corrupt=16 inj_delay=3 inj_dup=26 inj_nak=22
+[  177.3 s] R=2484 S=3 W=1707 errors=0 inj_drop=15 inj_corrupt=16 inj_delay=4 inj_dup=27 inj_nak=23
+--- calculator stats ---
+t=2103 ops=41994 reads=25094 writes=16900 kb=167976 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=42029 retx=693 crcerr=124 hostcrc=210 stale=134 reconn=5
+------------------------
+[  182.3 s] R=2557 S=4 W=1742 errors=0 inj_drop=16 inj_corrupt=16 inj_delay=4 inj_dup=28 inj_nak=24
+[  187.3 s] R=2628 S=4 W=1784 errors=0 inj_drop=16 inj_corrupt=18 inj_delay=4 inj_dup=31 inj_nak=25
+[  192.3 s] R=2684 S=4 W=1824 errors=0 inj_drop=16 inj_corrupt=18 inj_delay=5 inj_dup=31 inj_nak=25
+[  197.3 s] R=2776 S=4 W=1866 errors=0 inj_drop=16 inj_corrupt=19 inj_delay=5 inj_dup=35 inj_nak=26
+[  202.4 s] R=2859 S=4 W=1916 errors=0 inj_drop=16 inj_corrupt=19 inj_delay=5 inj_dup=36 inj_nak=27
+[  208.7 s] R=2943 S=4 W=1962 errors=0 inj_drop=16 inj_corrupt=20 inj_delay=6 inj_dup=36 inj_nak=27
+[  213.7 s] R=3002 S=4 W=2018 errors=0 inj_drop=16 inj_corrupt=22 inj_delay=6 inj_dup=36 inj_nak=27
+[  218.7 s] R=3078 S=4 W=2063 errors=0 inj_drop=17 inj_corrupt=22 inj_delay=6 inj_dup=36 inj_nak=27
+[  223.8 s] R=3138 S=4 W=2102 errors=0 inj_drop=18 inj_corrupt=23 inj_delay=6 inj_dup=36 inj_nak=27
+[  228.8 s] R=3215 S=4 W=2163 errors=0 inj_drop=18 inj_corrupt=23 inj_delay=6 inj_dup=36 inj_nak=28
+[  233.8 s] R=3278 S=4 W=2214 errors=0 inj_drop=18 inj_corrupt=24 inj_delay=6 inj_dup=36 inj_nak=28
+--- calculator stats ---
+t=2163 ops=43258 reads=25862 writes=17396 kb=173032 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=43294 retx=710 crcerr=129 hostcrc=215 stale=140 reconn=5
+------------------------
+[  238.8 s] R=3360 S=5 W=2268 errors=0 inj_drop=18 inj_corrupt=24 inj_delay=6 inj_dup=38 inj_nak=29
+[  243.8 s] R=3438 S=5 W=2331 errors=0 inj_drop=18 inj_corrupt=25 inj_delay=6 inj_dup=39 inj_nak=30
+[  248.8 s] R=3521 S=5 W=2386 errors=0 inj_drop=18 inj_corrupt=26 inj_delay=6 inj_dup=39 inj_nak=31
+[  254.0 s] R=3593 S=5 W=2432 errors=0 inj_drop=18 inj_corrupt=27 inj_delay=6 inj_dup=41 inj_nak=33
+[  259.0 s] R=3655 S=5 W=2482 errors=0 inj_drop=19 inj_corrupt=27 inj_delay=6 inj_dup=41 inj_nak=33
+[  264.0 s] R=3724 S=5 W=2521 errors=0 inj_drop=20 inj_corrupt=27 inj_delay=6 inj_dup=43 inj_nak=33
+[  269.1 s] R=3794 S=5 W=2557 errors=0 inj_drop=21 inj_corrupt=27 inj_delay=6 inj_dup=44 inj_nak=33
+[  274.1 s] R=3862 S=5 W=2599 errors=0 inj_drop=22 inj_corrupt=27 inj_delay=6 inj_dup=44 inj_nak=34
+[  279.1 s] R=3900 S=5 W=2636 errors=0 inj_drop=22 inj_corrupt=28 inj_delay=7 inj_dup=44 inj_nak=34
+[  284.5 s] R=3966 S=5 W=2676 errors=0 inj_drop=24 inj_corrupt=28 inj_delay=7 inj_dup=44 inj_nak=34
+[  289.5 s] R=4026 S=5 W=2718 errors=0 inj_drop=24 inj_corrupt=30 inj_delay=7 inj_dup=45 inj_nak=34
+--- calculator stats ---
+t=2223 ops=44473 reads=26585 writes=17888 kb=177892 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=44510 retx=729 crcerr=132 hostcrc=221 stale=145 reconn=5
+------------------------
+[  294.5 s] R=4065 S=6 W=2750 errors=0 inj_drop=25 inj_corrupt=30 inj_delay=8 inj_dup=46 inj_nak=34
+[  299.6 s] R=4108 S=6 W=2777 errors=0 inj_drop=26 inj_corrupt=30 inj_delay=9 inj_dup=46 inj_nak=35
+[  304.8 s] R=4157 S=6 W=2799 errors=0 inj_drop=27 inj_corrupt=30 inj_delay=10 inj_dup=46 inj_nak=35
+[  310.2 s] R=4220 S=6 W=2845 errors=0 inj_drop=29 inj_corrupt=30 inj_delay=10 inj_dup=46 inj_nak=36
+[  315.3 s] R=4270 S=6 W=2878 errors=0 inj_drop=29 inj_corrupt=30 inj_delay=11 inj_dup=47 inj_nak=36
+[  320.6 s] R=4337 S=6 W=2920 errors=0 inj_drop=30 inj_corrupt=31 inj_delay=11 inj_dup=47 inj_nak=37
+[  325.6 s] R=4396 S=6 W=2959 errors=0 inj_drop=31 inj_corrupt=31 inj_delay=11 inj_dup=48 inj_nak=37
+[  330.7 s] R=4478 S=6 W=3017 errors=0 inj_drop=31 inj_corrupt=32 inj_delay=11 inj_dup=49 inj_nak=37
+[  335.7 s] R=4513 S=6 W=3039 errors=0 inj_drop=34 inj_corrupt=32 inj_delay=11 inj_dup=50 inj_nak=37
+[  340.7 s] R=4578 S=6 W=3085 errors=0 inj_drop=35 inj_corrupt=33 inj_delay=11 inj_dup=50 inj_nak=37
+--- calculator stats ---
+t=2283 ops=45482 reads=27182 writes=18300 kb=181928 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=45520 retx=751 crcerr=134 hostcrc=225 stale=153 reconn=5
+------------------------
+[  345.8 s] R=4646 S=7 W=3154 errors=0 inj_drop=35 inj_corrupt=34 inj_delay=11 inj_dup=52 inj_nak=38
+[  350.9 s] R=4706 S=7 W=3196 errors=0 inj_drop=35 inj_corrupt=35 inj_delay=11 inj_dup=53 inj_nak=39
+[  355.9 s] R=4778 S=7 W=3236 errors=0 inj_drop=35 inj_corrupt=36 inj_delay=11 inj_dup=54 inj_nak=40
+[  360.9 s] R=4860 S=7 W=3293 errors=0 inj_drop=35 inj_corrupt=36 inj_delay=11 inj_dup=54 inj_nak=41
+[  365.9 s] R=4939 S=7 W=3353 errors=0 inj_drop=35 inj_corrupt=36 inj_delay=11 inj_dup=54 inj_nak=43
+[  371.3 s] R=4986 S=7 W=3387 errors=0 inj_drop=36 inj_corrupt=38 inj_delay=11 inj_dup=54 inj_nak=44
+[  376.3 s] R=5068 S=7 W=3428 errors=0 inj_drop=36 inj_corrupt=39 inj_delay=11 inj_dup=54 inj_nak=44
+[  381.3 s] R=5145 S=7 W=3460 errors=0 inj_drop=37 inj_corrupt=39 inj_delay=11 inj_dup=55 inj_nak=47
+[  386.3 s] R=5200 S=7 W=3491 errors=0 inj_drop=38 inj_corrupt=40 inj_delay=11 inj_dup=56 inj_nak=49
+[  391.4 s] R=5269 S=7 W=3537 errors=0 inj_drop=39 inj_corrupt=41 inj_delay=11 inj_dup=57 inj_nak=50
+[  396.4 s] R=5316 S=7 W=3579 errors=0 inj_drop=40 inj_corrupt=42 inj_delay=11 inj_dup=57 inj_nak=50
+--- calculator stats ---
+t=2343 ops=46654 reads=27893 writes=18761 kb=186616 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=46693 retx=776 crcerr=136 hostcrc=236 stale=154 reconn=5
+------------------------
+[  401.4 s] R=5391 S=8 W=3639 errors=0 inj_drop=40 inj_corrupt=42 inj_delay=11 inj_dup=57 inj_nak=50
+[  406.5 s] R=5458 S=8 W=3676 errors=0 inj_drop=41 inj_corrupt=42 inj_delay=11 inj_dup=57 inj_nak=50
+[  411.5 s] R=5541 S=8 W=3723 errors=0 inj_drop=41 inj_corrupt=42 inj_delay=11 inj_dup=58 inj_nak=50
+[  416.5 s] R=5626 S=8 W=3776 errors=0 inj_drop=41 inj_corrupt=44 inj_delay=11 inj_dup=58 inj_nak=52
+[  421.6 s] R=5710 S=8 W=3828 errors=0 inj_drop=41 inj_corrupt=44 inj_delay=11 inj_dup=58 inj_nak=52
+[  426.6 s] R=5757 S=8 W=3872 errors=0 inj_drop=43 inj_corrupt=44 inj_delay=11 inj_dup=59 inj_nak=52
+[  431.6 s] R=5843 S=8 W=3921 errors=0 inj_drop=43 inj_corrupt=45 inj_delay=11 inj_dup=59 inj_nak=52
+[  436.7 s] R=5881 S=8 W=3944 errors=0 inj_drop=46 inj_corrupt=45 inj_delay=11 inj_dup=59 inj_nak=52
+[  441.7 s] R=5930 S=8 W=3964 errors=0 inj_drop=47 inj_corrupt=46 inj_delay=12 inj_dup=59 inj_nak=52
+[  446.8 s] R=5999 S=8 W=4010 errors=0 inj_drop=47 inj_corrupt=49 inj_delay=12 inj_dup=61 inj_nak=53
+[  452.1 s] R=6055 S=8 W=4046 errors=0 inj_drop=48 inj_corrupt=49 inj_delay=13 inj_dup=61 inj_nak=53
+--- calculator stats ---
+t=2403 ops=47807 reads=28607 writes=19200 kb=191228 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=47847 retx=797 crcerr=142 hostcrc=240 stale=158 reconn=5
+------------------------
+[  457.1 s] R=6115 S=9 W=4086 errors=0 inj_drop=49 inj_corrupt=49 inj_delay=13 inj_dup=63 inj_nak=54
+[  462.2 s] R=6179 S=9 W=4127 errors=0 inj_drop=50 inj_corrupt=49 inj_delay=13 inj_dup=63 inj_nak=54
+[  467.2 s] R=6245 S=9 W=4157 errors=0 inj_drop=50 inj_corrupt=50 inj_delay=13 inj_dup=63 inj_nak=54
+[  472.2 s] R=6322 S=9 W=4204 errors=0 inj_drop=50 inj_corrupt=50 inj_delay=13 inj_dup=63 inj_nak=54
+[  477.2 s] R=6384 S=9 W=4255 errors=0 inj_drop=51 inj_corrupt=50 inj_delay=13 inj_dup=64 inj_nak=54
+[  482.3 s] R=6446 S=9 W=4308 errors=0 inj_drop=51 inj_corrupt=51 inj_delay=13 inj_dup=65 inj_nak=54
+[  487.3 s] R=6498 S=9 W=4346 errors=0 inj_drop=52 inj_corrupt=52 inj_delay=13 inj_dup=65 inj_nak=54
+[  492.4 s] R=6580 S=9 W=4405 errors=0 inj_drop=52 inj_corrupt=54 inj_delay=13 inj_dup=66 inj_nak=54
+[  497.4 s] R=6648 S=9 W=4451 errors=0 inj_drop=53 inj_corrupt=55 inj_delay=13 inj_dup=66 inj_nak=55
+[  502.4 s] R=6715 S=9 W=4499 errors=0 inj_drop=54 inj_corrupt=55 inj_delay=13 inj_dup=66 inj_nak=55
+[  507.4 s] R=6765 S=9 W=4540 errors=0 inj_drop=54 inj_corrupt=57 inj_delay=13 inj_dup=66 inj_nak=57
+--- calculator stats ---
+t=2463 ops=49016 reads=29320 writes=19696 kb=196064 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=49057 retx=814 crcerr=145 hostcrc=243 stale=160 reconn=5
+------------------------
+[  512.4 s] R=6834 S=10 W=4583 errors=0 inj_drop=55 inj_corrupt=57 inj_delay=13 inj_dup=66 inj_nak=57
+[  517.5 s] R=6903 S=10 W=4624 errors=0 inj_drop=56 inj_corrupt=58 inj_delay=13 inj_dup=66 inj_nak=57
+[  522.7 s] R=6963 S=10 W=4655 errors=0 inj_drop=57 inj_corrupt=59 inj_delay=13 inj_dup=66 inj_nak=58
+[  527.7 s] R=7039 S=10 W=4709 errors=0 inj_drop=57 inj_corrupt=59 inj_delay=13 inj_dup=66 inj_nak=60
+[  532.8 s] R=7100 S=10 W=4747 errors=0 inj_drop=58 inj_corrupt=59 inj_delay=13 inj_dup=67 inj_nak=60
+[  537.8 s] R=7163 S=10 W=4800 errors=0 inj_drop=58 inj_corrupt=60 inj_delay=13 inj_dup=69 inj_nak=62
+[  542.8 s] R=7227 S=10 W=4848 errors=0 inj_drop=59 inj_corrupt=60 inj_delay=13 inj_dup=71 inj_nak=62
+[  547.8 s] R=7298 S=10 W=4888 errors=0 inj_drop=60 inj_corrupt=60 inj_delay=13 inj_dup=74 inj_nak=63
+[  552.8 s] R=7365 S=10 W=4938 errors=0 inj_drop=60 inj_corrupt=61 inj_delay=13 inj_dup=74 inj_nak=64
+[  557.9 s] R=7434 S=10 W=4983 errors=0 inj_drop=61 inj_corrupt=62 inj_delay=13 inj_dup=75 inj_nak=65
+[  562.9 s] R=7504 S=10 W=5022 errors=0 inj_drop=62 inj_corrupt=62 inj_delay=13 inj_dup=75 inj_nak=65
+--- calculator stats ---
+t=2523 ops=50206 reads=30033 writes=20173 kb=200824 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=50248 retx=836 crcerr=147 hostcrc=251 stale=165 reconn=5
+------------------------
+[  567.9 s] R=7564 S=11 W=5079 errors=0 inj_drop=63 inj_corrupt=62 inj_delay=13 inj_dup=77 inj_nak=65
+[  572.9 s] R=7633 S=11 W=5125 errors=0 inj_drop=63 inj_corrupt=63 inj_delay=13 inj_dup=77 inj_nak=65
+[  578.1 s] R=7711 S=11 W=5179 errors=0 inj_drop=63 inj_corrupt=64 inj_delay=13 inj_dup=77 inj_nak=67
+[  583.2 s] R=7776 S=11 W=5215 errors=0 inj_drop=64 inj_corrupt=65 inj_delay=13 inj_dup=78 inj_nak=68
+[  588.3 s] R=7859 S=11 W=5267 errors=0 inj_drop=64 inj_corrupt=65 inj_delay=13 inj_dup=79 inj_nak=68
+[  593.3 s] R=7886 S=11 W=5297 errors=0 inj_drop=66 inj_corrupt=66 inj_delay=13 inj_dup=80 inj_nak=68
+[  598.7 s] R=7934 S=11 W=5334 errors=0 inj_drop=68 inj_corrupt=67 inj_delay=13 inj_dup=81 inj_nak=69
+[  603.7 s] R=8021 S=11 W=5365 errors=0 inj_drop=68 inj_corrupt=67 inj_delay=13 inj_dup=84 inj_nak=70
+[  608.7 s] R=8091 S=11 W=5406 errors=0 inj_drop=69 inj_corrupt=68 inj_delay=13 inj_dup=86 inj_nak=70
+[  613.7 s] R=8154 S=11 W=5459 errors=0 inj_drop=69 inj_corrupt=69 inj_delay=13 inj_dup=86 inj_nak=70
+[  618.7 s] R=8221 S=11 W=5485 errors=0 inj_drop=69 inj_corrupt=70 inj_delay=14 inj_dup=86 inj_nak=71
+--- calculator stats ---
+t=2583 ops=51342 reads=30730 writes=20612 kb=205368 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=51385 retx=857 crcerr=150 hostcrc=257 stale=175 reconn=5
+------------------------
+[  623.8 s] R=8273 S=12 W=5529 errors=0 inj_drop=69 inj_corrupt=70 inj_delay=15 inj_dup=86 inj_nak=71
+[  628.8 s] R=8357 S=12 W=5578 errors=0 inj_drop=69 inj_corrupt=71 inj_delay=15 inj_dup=87 inj_nak=71
+[  634.1 s] R=8411 S=12 W=5625 errors=0 inj_drop=71 inj_corrupt=71 inj_delay=15 inj_dup=87 inj_nak=73
+[  639.4 s] R=8477 S=12 W=5665 errors=0 inj_drop=73 inj_corrupt=71 inj_delay=15 inj_dup=87 inj_nak=73
+[  644.4 s] R=8554 S=12 W=5714 errors=0 inj_drop=73 inj_corrupt=71 inj_delay=15 inj_dup=87 inj_nak=73
+[  649.5 s] R=8623 S=12 W=5760 errors=0 inj_drop=73 inj_corrupt=72 inj_delay=15 inj_dup=87 inj_nak=74
+[  654.5 s] R=8677 S=12 W=5804 errors=0 inj_drop=73 inj_corrupt=72 inj_delay=16 inj_dup=87 inj_nak=74
+[  659.5 s] R=8743 S=12 W=5849 errors=0 inj_drop=73 inj_corrupt=73 inj_delay=16 inj_dup=88 inj_nak=75
+[  664.5 s] R=8810 S=12 W=5888 errors=0 inj_drop=73 inj_corrupt=74 inj_delay=16 inj_dup=88 inj_nak=75
+[  669.5 s] R=8880 S=12 W=5929 errors=0 inj_drop=74 inj_corrupt=75 inj_delay=16 inj_dup=88 inj_nak=76
+--- calculator stats ---
+t=2643 ops=52515 reads=31435 writes=21080 kb=210060 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=52559 retx=875 crcerr=152 hostcrc=262 stale=177 reconn=5
+------------------------
+[  674.5 s] R=8947 S=13 W=5972 errors=0 inj_drop=75 inj_corrupt=75 inj_delay=16 inj_dup=90 inj_nak=76
+[  679.5 s] R=9039 S=13 W=6016 errors=0 inj_drop=75 inj_corrupt=77 inj_delay=16 inj_dup=91 inj_nak=77
+[  684.5 s] R=9120 S=13 W=6078 errors=0 inj_drop=75 inj_corrupt=77 inj_delay=16 inj_dup=92 inj_nak=80
+[  689.5 s] R=9180 S=13 W=6134 errors=0 inj_drop=75 inj_corrupt=78 inj_delay=16 inj_dup=92 inj_nak=80
+[  694.6 s] R=9269 S=13 W=6177 errors=0 inj_drop=75 inj_corrupt=78 inj_delay=16 inj_dup=92 inj_nak=81
+[  700.8 s] R=9323 S=13 W=6235 errors=0 inj_drop=76 inj_corrupt=78 inj_delay=17 inj_dup=92 inj_nak=81
+[  705.8 s] R=9387 S=13 W=6285 errors=0 inj_drop=77 inj_corrupt=78 inj_delay=17 inj_dup=94 inj_nak=81
+[  710.9 s] R=9456 S=13 W=6333 errors=0 inj_drop=78 inj_corrupt=79 inj_delay=17 inj_dup=95 inj_nak=84
+[  715.9 s] R=9512 S=13 W=6362 errors=0 inj_drop=78 inj_corrupt=81 inj_delay=17 inj_dup=95 inj_nak=84
+[  720.9 s] R=9595 S=13 W=6407 errors=0 inj_drop=78 inj_corrupt=81 inj_delay=17 inj_dup=95 inj_nak=84
+[  725.9 s] R=9676 S=13 W=6461 errors=0 inj_drop=78 inj_corrupt=81 inj_delay=17 inj_dup=96 inj_nak=84
+--- calculator stats ---
+t=2703 ops=53802 reads=32208 writes=21594 kb=215208 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=53847 retx=893 crcerr=155 hostcrc=270 stale=179 reconn=5
+------------------------
+[  730.9 s] R=9760 S=14 W=6510 errors=0 inj_drop=78 inj_corrupt=81 inj_delay=17 inj_dup=98 inj_nak=84
+[  736.0 s] R=9850 S=14 W=6556 errors=0 inj_drop=78 inj_corrupt=82 inj_delay=17 inj_dup=98 inj_nak=84
+[  741.0 s] R=9916 S=14 W=6607 errors=0 inj_drop=79 inj_corrupt=83 inj_delay=17 inj_dup=98 inj_nak=85
+[  746.8 s] R=9985 S=14 W=6660 errors=0 inj_drop=79 inj_corrupt=83 inj_delay=18 inj_dup=100 inj_nak=85
+[  751.8 s] R=10057 S=14 W=6693 errors=0 inj_drop=79 inj_corrupt=84 inj_delay=18 inj_dup=101 inj_nak=85
+[  756.9 s] R=10122 S=14 W=6740 errors=0 inj_drop=79 inj_corrupt=85 inj_delay=18 inj_dup=103 inj_nak=85
+[  761.9 s] R=10167 S=14 W=6766 errors=0 inj_drop=79 inj_corrupt=86 inj_delay=19 inj_dup=104 inj_nak=86
+[  767.2 s] R=10245 S=14 W=6809 errors=0 inj_drop=80 inj_corrupt=87 inj_delay=19 inj_dup=105 inj_nak=87
+[  772.2 s] R=10326 S=14 W=6867 errors=0 inj_drop=80 inj_corrupt=87 inj_delay=19 inj_dup=106 inj_nak=87
+[  777.3 s] R=10401 S=14 W=6902 errors=0 inj_drop=81 inj_corrupt=87 inj_delay=19 inj_dup=106 inj_nak=89
+[  782.3 s] R=10457 S=14 W=6944 errors=0 inj_drop=83 inj_corrupt=87 inj_delay=19 inj_dup=107 inj_nak=89
+--- calculator stats ---
+t=2763 ops=54997 reads=32944 writes=22053 kb=219988 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=55043 retx=911 crcerr=158 hostcrc=275 stale=186 reconn=5
+------------------------
+[  787.3 s] R=10512 S=15 W=6982 errors=0 inj_drop=84 inj_corrupt=88 inj_delay=19 inj_dup=109 inj_nak=89
+[  792.4 s] R=10581 S=15 W=7023 errors=0 inj_drop=85 inj_corrupt=89 inj_delay=19 inj_dup=109 inj_nak=90
+[  797.4 s] R=10648 S=15 W=7065 errors=0 inj_drop=85 inj_corrupt=90 inj_delay=19 inj_dup=110 inj_nak=91
+[  802.4 s] R=10716 S=15 W=7107 errors=0 inj_drop=85 inj_corrupt=91 inj_delay=19 inj_dup=110 inj_nak=91
+[  807.4 s] R=10791 S=15 W=7172 errors=0 inj_drop=85 inj_corrupt=91 inj_delay=19 inj_dup=110 inj_nak=93
+[  812.4 s] R=10864 S=15 W=7203 errors=0 inj_drop=86 inj_corrupt=92 inj_delay=19 inj_dup=110 inj_nak=93
+[  817.5 s] R=10940 S=15 W=7252 errors=0 inj_drop=86 inj_corrupt=92 inj_delay=19 inj_dup=110 inj_nak=93
+link lost ([Errno 19] No such device (it may have been disconnected)); waiting for the calculator
+calculator connected
+[  822.5 s] R=10963 S=15 W=7264 errors=0 inj_drop=86 inj_corrupt=92 inj_delay=19 inj_dup=111 inj_nak=93
+[  827.6 s] R=11032 S=15 W=7311 errors=0 inj_drop=86 inj_corrupt=93 inj_delay=19 inj_dup=111 inj_nak=95
+[  832.9 s] R=11079 S=15 W=7349 errors=0 inj_drop=88 inj_corrupt=95 inj_delay=19 inj_dup=111 inj_nak=95
+[  838.1 s] R=11148 S=15 W=7398 errors=0 inj_drop=88 inj_corrupt=96 inj_delay=19 inj_dup=112 inj_nak=95
+--- calculator stats ---
+t=2823 ops=56127 reads=33627 writes=22500 kb=224508 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=56174 retx=932 crcerr=162 hostcrc=281 stale=188 reconn=6
+------------------------
+[  843.1 s] R=11210 S=16 W=7440 errors=0 inj_drop=89 inj_corrupt=97 inj_delay=19 inj_dup=113 inj_nak=96
+[  848.1 s] R=11276 S=16 W=7482 errors=0 inj_drop=90 inj_corrupt=97 inj_delay=19 inj_dup=114 inj_nak=96
+[  853.1 s] R=11328 S=16 W=7511 errors=0 inj_drop=92 inj_corrupt=97 inj_delay=19 inj_dup=115 inj_nak=96
+[  858.2 s] R=11373 S=16 W=7531 errors=0 inj_drop=93 inj_corrupt=97 inj_delay=20 inj_dup=115 inj_nak=96
+[  863.2 s] R=11437 S=16 W=7582 errors=0 inj_drop=94 inj_corrupt=98 inj_delay=20 inj_dup=116 inj_nak=97
+[  868.2 s] R=11509 S=16 W=7656 errors=0 inj_drop=94 inj_corrupt=98 inj_delay=20 inj_dup=116 inj_nak=98
+[  873.3 s] R=11583 S=16 W=7691 errors=0 inj_drop=94 inj_corrupt=100 inj_delay=20 inj_dup=117 inj_nak=98
+[  878.3 s] R=11649 S=16 W=7736 errors=0 inj_drop=95 inj_corrupt=100 inj_delay=20 inj_dup=119 inj_nak=98
+[  883.3 s] R=11732 S=16 W=7790 errors=0 inj_drop=95 inj_corrupt=102 inj_delay=20 inj_dup=119 inj_nak=98
+[  888.3 s] R=11822 S=16 W=7830 errors=0 inj_drop=95 inj_corrupt=103 inj_delay=20 inj_dup=120 inj_nak=99
+--- calculator stats ---
+t=2883 ops=57316 reads=34354 writes=22962 kb=229264 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=57364 retx=952 crcerr=168 hostcrc=285 stale=195 reconn=6
+------------------------
+[  893.4 s] R=11893 S=17 W=7867 errors=0 inj_drop=95 inj_corrupt=104 inj_delay=20 inj_dup=121 inj_nak=99
+[  898.4 s] R=11954 S=17 W=7925 errors=0 inj_drop=95 inj_corrupt=105 inj_delay=20 inj_dup=122 inj_nak=101
+[  903.5 s] R=12035 S=17 W=7984 errors=0 inj_drop=95 inj_corrupt=105 inj_delay=20 inj_dup=123 inj_nak=101
+[  908.5 s] R=12110 S=17 W=8050 errors=0 inj_drop=95 inj_corrupt=106 inj_delay=20 inj_dup=125 inj_nak=101
+[  913.6 s] R=12148 S=17 W=8084 errors=0 inj_drop=96 inj_corrupt=106 inj_delay=21 inj_dup=125 inj_nak=101
+[  919.0 s] R=12210 S=17 W=8116 errors=0 inj_drop=97 inj_corrupt=107 inj_delay=21 inj_dup=125 inj_nak=102
+[  924.0 s] R=12275 S=17 W=8162 errors=0 inj_drop=98 inj_corrupt=107 inj_delay=21 inj_dup=125 inj_nak=103
+[  929.0 s] R=12326 S=17 W=8196 errors=0 inj_drop=99 inj_corrupt=108 inj_delay=21 inj_dup=126 inj_nak=103
+[  934.1 s] R=12388 S=17 W=8235 errors=0 inj_drop=100 inj_corrupt=109 inj_delay=21 inj_dup=126 inj_nak=103
+[  939.1 s] R=12470 S=17 W=8278 errors=0 inj_drop=100 inj_corrupt=111 inj_delay=21 inj_dup=129 inj_nak=104
+[  944.1 s] R=12540 S=17 W=8317 errors=0 inj_drop=100 inj_corrupt=112 inj_delay=21 inj_dup=129 inj_nak=104
+stopping: R=12568 S=17 W=8332 errors=0 inj_drop=101 inj_corrupt=112 inj_delay=21 inj_dup=130 inj_nak=104
+saved image to docs/m1/run-2h/image.img
+link lost ([Errno 19] No such device (it may have been disconnected)); waiting for the calculator
+=== start /home/ethan/code/ti84-vm/host/pagerd.py --image docs/m1/run-2h/image.img --save docs/m1/run-2h/image.img --stats-log docs/m1/run-2h/stats.txt --stop-file docs/m1/run-2h/STOP --exit-on-bye --inject drop=0.005,corrupt=0.005,delay=0.001,dup=0.005,nak=0.005
+image: 16777216 bytes, 4096 pages
+calculator connected
+--- calculator stats ---
+t=2945 ops=58454 reads=35031 writes=23423 kb=233816 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=58503 retx=975 crcerr=171 hostcrc=290 stale=200 reconn=6
+------------------------
+[    5.0 s] R=78 S=1 W=61 errors=0 inj_drop=0 inj_corrupt=0 inj_delay=0 inj_dup=1 inj_nak=1
+[   10.1 s] R=165 S=1 W=107 errors=0 inj_drop=0 inj_corrupt=0 inj_delay=0 inj_dup=1 inj_nak=1
+[   15.1 s] R=249 S=1 W=160 errors=0 inj_drop=0 inj_corrupt=1 inj_delay=0 inj_dup=3 inj_nak=1
+[   20.1 s] R=313 S=1 W=211 errors=0 inj_drop=0 inj_corrupt=2 inj_delay=0 inj_dup=3 inj_nak=2
+[   25.6 s] R=367 S=1 W=241 errors=0 inj_drop=1 inj_corrupt=4 inj_delay=0 inj_dup=4 inj_nak=2
+[   30.6 s] R=408 S=1 W=273 errors=0 inj_drop=3 inj_corrupt=4 inj_delay=0 inj_dup=5 inj_nak=3
+[   35.7 s] R=494 S=1 W=322 errors=0 inj_drop=3 inj_corrupt=4 inj_delay=0 inj_dup=5 inj_nak=4
+[   40.7 s] R=543 S=1 W=341 errors=0 inj_drop=4 inj_corrupt=4 inj_delay=1 inj_dup=5 inj_nak=6
+[   45.7 s] R=629 S=1 W=388 errors=0 inj_drop=4 inj_corrupt=4 inj_delay=1 inj_dup=7 inj_nak=6
+[   50.8 s] R=701 S=1 W=427 errors=0 inj_drop=4 inj_corrupt=6 inj_delay=1 inj_dup=9 inj_nak=6
+--- calculator stats ---
+t=3005 ops=59650 reads=35771 writes=23879 kb=238600 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=59700 retx=992 crcerr=173 hostcrc=295 stale=204 reconn=6
+------------------------
+[   55.8 s] R=763 S=2 W=477 errors=0 inj_drop=5 inj_corrupt=6 inj_delay=1 inj_dup=10 inj_nak=6
+[   60.8 s] R=842 S=2 W=537 errors=0 inj_drop=5 inj_corrupt=6 inj_delay=1 inj_dup=10 inj_nak=7
+[   65.8 s] R=910 S=2 W=579 errors=0 inj_drop=6 inj_corrupt=7 inj_delay=1 inj_dup=10 inj_nak=7
+[   70.8 s] R=974 S=2 W=629 errors=0 inj_drop=6 inj_corrupt=8 inj_delay=1 inj_dup=10 inj_nak=8
+[   75.8 s] R=1032 S=2 W=664 errors=0 inj_drop=6 inj_corrupt=8 inj_delay=2 inj_dup=10 inj_nak=8
+[   80.9 s] R=1089 S=2 W=704 errors=0 inj_drop=6 inj_corrupt=8 inj_delay=3 inj_dup=10 inj_nak=9
+[   85.9 s] R=1173 S=2 W=757 errors=0 inj_drop=6 inj_corrupt=9 inj_delay=3 inj_dup=10 inj_nak=9
+[   91.3 s] R=1236 S=2 W=784 errors=0 inj_drop=8 inj_corrupt=9 inj_delay=3 inj_dup=12 inj_nak=9
+[   96.3 s] R=1316 S=2 W=843 errors=0 inj_drop=8 inj_corrupt=9 inj_delay=3 inj_dup=12 inj_nak=11
+[  101.3 s] R=1403 S=2 W=887 errors=0 inj_drop=8 inj_corrupt=9 inj_delay=3 inj_dup=13 inj_nak=11
+[  106.4 s] R=1474 S=2 W=926 errors=0 inj_drop=9 inj_corrupt=10 inj_delay=3 inj_dup=13 inj_nak=11
+--- calculator stats ---
+t=3065 ops=60884 reads=36530 writes=24354 kb=243536 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=60935 retx=1008 crcerr=176 hostcrc=300 stale=206 reconn=6
+------------------------
+[  111.4 s] R=1528 S=3 W=954 errors=0 inj_drop=9 inj_corrupt=12 inj_delay=3 inj_dup=13 inj_nak=11
+[  116.4 s] R=1599 S=3 W=993 errors=0 inj_drop=9 inj_corrupt=13 inj_delay=3 inj_dup=13 inj_nak=11
+[  121.5 s] R=1678 S=3 W=1053 errors=0 inj_drop=9 inj_corrupt=13 inj_delay=3 inj_dup=14 inj_nak=12
+[  126.8 s] R=1756 S=3 W=1109 errors=0 inj_drop=9 inj_corrupt=15 inj_delay=3 inj_dup=14 inj_nak=12
+[  131.8 s] R=1805 S=3 W=1144 errors=0 inj_drop=9 inj_corrupt=16 inj_delay=4 inj_dup=15 inj_nak=13
+[  136.8 s] R=1871 S=3 W=1191 errors=0 inj_drop=10 inj_corrupt=17 inj_delay=4 inj_dup=17 inj_nak=14
+[  141.8 s] R=1942 S=3 W=1227 errors=0 inj_drop=11 inj_corrupt=17 inj_delay=4 inj_dup=17 inj_nak=14
+[  146.9 s] R=2031 S=3 W=1274 errors=0 inj_drop=11 inj_corrupt=17 inj_delay=4 inj_dup=17 inj_nak=16
+[  152.0 s] R=2083 S=3 W=1312 errors=0 inj_drop=11 inj_corrupt=19 inj_delay=4 inj_dup=17 inj_nak=16
+[  157.3 s] R=2156 S=3 W=1374 errors=0 inj_drop=12 inj_corrupt=20 inj_delay=4 inj_dup=17 inj_nak=16
+[  162.4 s] R=2232 S=3 W=1423 errors=0 inj_drop=12 inj_corrupt=21 inj_delay=4 inj_dup=20 inj_nak=16
+--- calculator stats ---
+t=3125 ops=62091 reads=37258 writes=24833 kb=248364 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=62143 retx=1028 crcerr=181 hostcrc=305 stale=210 reconn=6
+------------------------
+[  167.5 s] R=2297 S=4 W=1471 errors=0 inj_drop=12 inj_corrupt=23 inj_delay=4 inj_dup=21 inj_nak=16
+[  172.7 s] R=2367 S=4 W=1522 errors=0 inj_drop=12 inj_corrupt=24 inj_delay=4 inj_dup=22 inj_nak=16
+[  177.7 s] R=2425 S=4 W=1581 errors=0 inj_drop=13 inj_corrupt=24 inj_delay=4 inj_dup=24 inj_nak=16
+[  182.8 s] R=2508 S=4 W=1636 errors=0 inj_drop=13 inj_corrupt=24 inj_delay=4 inj_dup=24 inj_nak=17
+[  188.1 s] R=2567 S=4 W=1667 errors=0 inj_drop=15 inj_corrupt=25 inj_delay=4 inj_dup=24 inj_nak=17
+[  193.1 s] R=2615 S=4 W=1705 errors=0 inj_drop=17 inj_corrupt=25 inj_delay=4 inj_dup=24 inj_nak=17
+[  198.1 s] R=2677 S=4 W=1755 errors=0 inj_drop=18 inj_corrupt=25 inj_delay=4 inj_dup=24 inj_nak=17
+[  203.1 s] R=2720 S=4 W=1786 errors=0 inj_drop=19 inj_corrupt=25 inj_delay=5 inj_dup=24 inj_nak=18
+[  208.1 s] R=2770 S=4 W=1823 errors=0 inj_drop=20 inj_corrupt=26 inj_delay=5 inj_dup=24 inj_nak=19
+[  213.1 s] R=2856 S=4 W=1871 errors=0 inj_drop=20 inj_corrupt=26 inj_delay=5 inj_dup=26 inj_nak=19
+[  218.2 s] R=2922 S=4 W=1913 errors=0 inj_drop=21 inj_corrupt=26 inj_delay=5 inj_dup=27 inj_nak=19
+--- calculator stats ---
+t=3185 ops=63262 reads=37939 writes=25323 kb=253048 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=63315 retx=1045 crcerr=183 hostcrc=308 stale=215 reconn=6
+------------------------
+[  223.2 s] R=2982 S=5 W=1969 errors=0 inj_drop=21 inj_corrupt=28 inj_delay=5 inj_dup=28 inj_nak=19
+[  228.5 s] R=3018 S=5 W=2008 errors=0 inj_drop=24 inj_corrupt=29 inj_delay=5 inj_dup=28 inj_nak=20
+[  233.9 s] R=3082 S=5 W=2050 errors=0 inj_drop=24 inj_corrupt=29 inj_delay=6 inj_dup=29 inj_nak=21
+[  238.9 s] R=3164 S=5 W=2105 errors=0 inj_drop=24 inj_corrupt=30 inj_delay=6 inj_dup=29 inj_nak=21
+[  244.4 s] R=3214 S=5 W=2137 errors=0 inj_drop=25 inj_corrupt=30 inj_delay=7 inj_dup=30 inj_nak=21
+[  249.4 s] R=3281 S=5 W=2177 errors=0 inj_drop=25 inj_corrupt=31 inj_delay=7 inj_dup=30 inj_nak=21
+[  254.4 s] R=3331 S=5 W=2214 errors=0 inj_drop=27 inj_corrupt=31 inj_delay=7 inj_dup=30 inj_nak=21
+[  259.4 s] R=3417 S=5 W=2264 errors=0 inj_drop=27 inj_corrupt=33 inj_delay=7 inj_dup=30 inj_nak=22
+[  264.5 s] R=3491 S=5 W=2315 errors=0 inj_drop=27 inj_corrupt=35 inj_delay=7 inj_dup=30 inj_nak=22
+[  269.5 s] R=3571 S=5 W=2361 errors=0 inj_drop=27 inj_corrupt=36 inj_delay=7 inj_dup=30 inj_nak=24
+--- calculator stats ---
+t=3245 ops=64380 reads=38607 writes=25773 kb=257520 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=64434 retx=1072 crcerr=190 hostcrc=315 stale=219 reconn=6
+------------------------
+[  274.5 s] R=3619 S=6 W=2382 errors=0 inj_drop=27 inj_corrupt=37 inj_delay=8 inj_dup=30 inj_nak=26
+[  279.5 s] R=3672 S=6 W=2411 errors=0 inj_drop=29 inj_corrupt=37 inj_delay=8 inj_dup=31 inj_nak=26
+[  284.7 s] R=3720 S=6 W=2438 errors=0 inj_drop=29 inj_corrupt=38 inj_delay=9 inj_dup=31 inj_nak=27
+[  289.8 s] R=3788 S=6 W=2480 errors=0 inj_drop=30 inj_corrupt=38 inj_delay=9 inj_dup=31 inj_nak=29
+[  294.8 s] R=3846 S=6 W=2517 errors=0 inj_drop=30 inj_corrupt=38 inj_delay=10 inj_dup=32 inj_nak=29
+[  299.9 s] R=3922 S=6 W=2566 errors=0 inj_drop=31 inj_corrupt=38 inj_delay=10 inj_dup=32 inj_nak=29
+[  304.9 s] R=3980 S=6 W=2607 errors=0 inj_drop=32 inj_corrupt=38 inj_delay=10 inj_dup=33 inj_nak=29
+[  310.1 s] R=4046 S=6 W=2644 errors=0 inj_drop=34 inj_corrupt=38 inj_delay=10 inj_dup=33 inj_nak=31
+[  315.1 s] R=4117 S=6 W=2698 errors=0 inj_drop=34 inj_corrupt=38 inj_delay=10 inj_dup=33 inj_nak=32
+[  320.1 s] R=4184 S=6 W=2741 errors=0 inj_drop=35 inj_corrupt=38 inj_delay=10 inj_dup=33 inj_nak=32
+[  325.2 s] R=4241 S=6 W=2779 errors=0 inj_drop=35 inj_corrupt=38 inj_delay=11 inj_dup=34 inj_nak=32
+--- calculator stats ---
+t=3305 ops=65445 reads=39249 writes=26196 kb=261780 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=65500 retx=1092 crcerr=190 hostcrc=321 stale=225 reconn=6
+------------------------
+[  330.2 s] R=4291 S=7 W=2815 errors=0 inj_drop=37 inj_corrupt=38 inj_delay=11 inj_dup=34 inj_nak=32
+[  335.2 s] R=4352 S=7 W=2844 errors=0 inj_drop=37 inj_corrupt=38 inj_delay=12 inj_dup=36 inj_nak=32
+[  340.2 s] R=4413 S=7 W=2901 errors=0 inj_drop=38 inj_corrupt=38 inj_delay=12 inj_dup=38 inj_nak=32
+[  345.4 s] R=4487 S=7 W=2954 errors=0 inj_drop=39 inj_corrupt=38 inj_delay=12 inj_dup=38 inj_nak=33
+[  350.4 s] R=4558 S=7 W=3012 errors=0 inj_drop=39 inj_corrupt=38 inj_delay=12 inj_dup=38 inj_nak=34
+[  355.4 s] R=4641 S=7 W=3066 errors=0 inj_drop=39 inj_corrupt=39 inj_delay=12 inj_dup=39 inj_nak=35
+[  360.7 s] R=4720 S=7 W=3118 errors=0 inj_drop=39 inj_corrupt=40 inj_delay=12 inj_dup=39 inj_nak=36
+[  365.7 s] R=4800 S=7 W=3159 errors=0 inj_drop=39 inj_corrupt=40 inj_delay=12 inj_dup=40 inj_nak=36
+[  370.8 s] R=4869 S=7 W=3202 errors=0 inj_drop=40 inj_corrupt=41 inj_delay=12 inj_dup=41 inj_nak=37
+[  375.8 s] R=4959 S=7 W=3245 errors=0 inj_drop=40 inj_corrupt=41 inj_delay=12 inj_dup=43 inj_nak=37
+[  381.1 s] R=5007 S=7 W=3275 errors=0 inj_drop=41 inj_corrupt=43 inj_delay=12 inj_dup=43 inj_nak=37
+--- calculator stats ---
+t=3365 ops=66687 reads=40018 writes=26669 kb=266748 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=66743 retx=1107 crcerr=192 hostcrc=326 stale=232 reconn=6
+------------------------
+[  386.1 s] R=5086 S=8 W=3318 errors=0 inj_drop=41 inj_corrupt=45 inj_delay=12 inj_dup=43 inj_nak=37
+[  391.1 s] R=5139 S=8 W=3353 errors=0 inj_drop=42 inj_corrupt=46 inj_delay=12 inj_dup=43 inj_nak=38
+[  396.4 s] R=5210 S=8 W=3419 errors=0 inj_drop=42 inj_corrupt=47 inj_delay=12 inj_dup=43 inj_nak=38
+[  401.4 s] R=5272 S=8 W=3461 errors=0 inj_drop=42 inj_corrupt=48 inj_delay=12 inj_dup=44 inj_nak=39
+[  406.5 s] R=5312 S=8 W=3472 errors=0 inj_drop=42 inj_corrupt=49 inj_delay=14 inj_dup=44 inj_nak=39
+[  411.5 s] R=5397 S=8 W=3519 errors=0 inj_drop=42 inj_corrupt=49 inj_delay=14 inj_dup=45 inj_nak=39
+[  416.5 s] R=5464 S=8 W=3565 errors=0 inj_drop=43 inj_corrupt=52 inj_delay=14 inj_dup=47 inj_nak=39
+[  421.5 s] R=5517 S=8 W=3609 errors=0 inj_drop=43 inj_corrupt=52 inj_delay=15 inj_dup=47 inj_nak=39
+[  426.5 s] R=5568 S=8 W=3646 errors=0 inj_drop=43 inj_corrupt=54 inj_delay=15 inj_dup=48 inj_nak=39
+[  431.6 s] R=5619 S=8 W=3681 errors=0 inj_drop=45 inj_corrupt=54 inj_delay=15 inj_dup=48 inj_nak=39
+[  436.6 s] R=5700 S=8 W=3740 errors=0 inj_drop=45 inj_corrupt=55 inj_delay=15 inj_dup=48 inj_nak=40
+--- calculator stats ---
+t=3425 ops=67815 reads=40688 writes=27127 kb=271260 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=67872 retx=1129 crcerr=199 hostcrc=329 stale=238 reconn=6
+------------------------
+[  441.6 s] R=5785 S=9 W=3788 errors=0 inj_drop=45 inj_corrupt=55 inj_delay=15 inj_dup=50 inj_nak=41
+[  446.6 s] R=5870 S=9 W=3837 errors=0 inj_drop=45 inj_corrupt=55 inj_delay=15 inj_dup=51 inj_nak=41
+[  451.6 s] R=5950 S=9 W=3895 errors=0 inj_drop=45 inj_corrupt=55 inj_delay=15 inj_dup=51 inj_nak=42
+[  457.1 s] R=6028 S=9 W=3959 errors=0 inj_drop=46 inj_corrupt=55 inj_delay=15 inj_dup=52 inj_nak=44
+[  462.1 s] R=6098 S=9 W=4018 errors=0 inj_drop=46 inj_corrupt=55 inj_delay=15 inj_dup=53 inj_nak=45
+[  467.1 s] R=6159 S=9 W=4071 errors=0 inj_drop=47 inj_corrupt=55 inj_delay=15 inj_dup=54 inj_nak=45
+[  472.3 s] R=6238 S=9 W=4117 errors=0 inj_drop=48 inj_corrupt=56 inj_delay=15 inj_dup=55 inj_nak=45
+[  477.3 s] R=6309 S=9 W=4173 errors=0 inj_drop=48 inj_corrupt=56 inj_delay=15 inj_dup=56 inj_nak=45
+[  482.4 s] R=6354 S=9 W=4203 errors=0 inj_drop=49 inj_corrupt=56 inj_delay=16 inj_dup=56 inj_nak=45
+[  487.5 s] R=6424 S=9 W=4243 errors=0 inj_drop=49 inj_corrupt=58 inj_delay=16 inj_dup=56 inj_nak=45
+--- calculator stats ---
+t=3485 ops=69087 reads=41435 writes=27652 kb=276348 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=69145 retx=1146 crcerr=201 hostcrc=336 stale=243 reconn=6
+------------------------
+[  492.5 s] R=6473 S=10 W=4285 errors=0 inj_drop=51 inj_corrupt=58 inj_delay=16 inj_dup=56 inj_nak=47
+[  497.8 s] R=6541 S=10 W=4319 errors=0 inj_drop=53 inj_corrupt=59 inj_delay=16 inj_dup=56 inj_nak=47
+[  502.9 s] R=6601 S=10 W=4360 errors=0 inj_drop=54 inj_corrupt=59 inj_delay=16 inj_dup=58 inj_nak=48
+[  507.9 s] R=6661 S=10 W=4417 errors=0 inj_drop=55 inj_corrupt=61 inj_delay=16 inj_dup=60 inj_nak=48
+[  513.4 s] R=6730 S=10 W=4454 errors=0 inj_drop=55 inj_corrupt=61 inj_delay=17 inj_dup=60 inj_nak=48
+[  518.8 s] R=6804 S=10 W=4500 errors=0 inj_drop=56 inj_corrupt=62 inj_delay=17 inj_dup=62 inj_nak=48
+[  524.1 s] R=6851 S=10 W=4538 errors=0 inj_drop=59 inj_corrupt=62 inj_delay=17 inj_dup=62 inj_nak=50
+[  529.1 s] R=6913 S=10 W=4577 errors=0 inj_drop=60 inj_corrupt=62 inj_delay=17 inj_dup=62 inj_nak=52
+[  534.1 s] R=6999 S=10 W=4630 errors=0 inj_drop=60 inj_corrupt=63 inj_delay=17 inj_dup=63 inj_nak=54
+[  539.1 s] R=7085 S=10 W=4678 errors=0 inj_drop=60 inj_corrupt=63 inj_delay=17 inj_dup=64 inj_nak=54
+[  544.2 s] R=7155 S=10 W=4717 errors=0 inj_drop=61 inj_corrupt=63 inj_delay=17 inj_dup=64 inj_nak=55
+--- calculator stats ---
+t=3545 ops=70266 reads=42153 writes=28113 kb=281064 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=70325 retx=1170 crcerr=206 hostcrc=344 stale=249 reconn=6
+------------------------
+[  549.2 s] R=7235 S=11 W=4772 errors=0 inj_drop=61 inj_corrupt=63 inj_delay=17 inj_dup=65 inj_nak=55
+[  554.3 s] R=7320 S=11 W=4830 errors=0 inj_drop=61 inj_corrupt=64 inj_delay=17 inj_dup=65 inj_nak=58
+[  559.3 s] R=7393 S=11 W=4867 errors=0 inj_drop=62 inj_corrupt=64 inj_delay=17 inj_dup=66 inj_nak=59
+[  564.3 s] R=7447 S=11 W=4897 errors=0 inj_drop=64 inj_corrupt=64 inj_delay=17 inj_dup=66 inj_nak=59
+[  569.4 s] R=7517 S=11 W=4939 errors=0 inj_drop=65 inj_corrupt=64 inj_delay=17 inj_dup=67 inj_nak=59
+[  574.4 s] R=7604 S=11 W=4989 errors=0 inj_drop=65 inj_corrupt=65 inj_delay=17 inj_dup=68 inj_nak=60
+[  579.5 s] R=7663 S=11 W=5024 errors=0 inj_drop=65 inj_corrupt=66 inj_delay=18 inj_dup=68 inj_nak=61
+[  584.5 s] R=7716 S=11 W=5051 errors=0 inj_drop=67 inj_corrupt=68 inj_delay=18 inj_dup=68 inj_nak=62
+[  589.5 s] R=7796 S=11 W=5109 errors=0 inj_drop=67 inj_corrupt=70 inj_delay=18 inj_dup=69 inj_nak=62
+[  594.5 s] R=7857 S=11 W=5162 errors=0 inj_drop=68 inj_corrupt=70 inj_delay=18 inj_dup=69 inj_nak=62
+[  599.6 s] R=7937 S=11 W=5220 errors=0 inj_drop=68 inj_corrupt=70 inj_delay=18 inj_dup=69 inj_nak=64
+--- calculator stats ---
+t=3605 ops=71497 reads=42900 writes=28597 kb=285988 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=71557 retx=1195 crcerr=213 hostcrc=353 stale=252 reconn=6
+------------------------
+[  604.6 s] R=8009 S=12 W=5257 errors=0 inj_drop=69 inj_corrupt=70 inj_delay=18 inj_dup=69 inj_nak=64
+[  609.7 s] R=8085 S=12 W=5308 errors=0 inj_drop=69 inj_corrupt=72 inj_delay=18 inj_dup=71 inj_nak=64
+[  614.7 s] R=8150 S=12 W=5341 errors=0 inj_drop=69 inj_corrupt=73 inj_delay=18 inj_dup=71 inj_nak=66
+[  619.7 s] R=8234 S=12 W=5396 errors=0 inj_drop=69 inj_corrupt=73 inj_delay=18 inj_dup=71 inj_nak=67
+[  624.8 s] R=8302 S=12 W=5442 errors=0 inj_drop=70 inj_corrupt=73 inj_delay=18 inj_dup=71 inj_nak=68
+[  629.8 s] R=8385 S=12 W=5503 errors=0 inj_drop=70 inj_corrupt=74 inj_delay=18 inj_dup=72 inj_nak=70
+[  634.8 s] R=8473 S=12 W=5547 errors=0 inj_drop=70 inj_corrupt=74 inj_delay=18 inj_dup=73 inj_nak=70
+[  639.8 s] R=8536 S=12 W=5596 errors=0 inj_drop=71 inj_corrupt=74 inj_delay=18 inj_dup=73 inj_nak=70
+[  644.8 s] R=8611 S=12 W=5645 errors=0 inj_drop=71 inj_corrupt=74 inj_delay=18 inj_dup=74 inj_nak=70
+[  649.9 s] R=8675 S=12 W=5680 errors=0 inj_drop=72 inj_corrupt=75 inj_delay=18 inj_dup=76 inj_nak=71
+[  654.9 s] R=8723 S=12 W=5717 errors=0 inj_drop=73 inj_corrupt=76 inj_delay=18 inj_dup=76 inj_nak=71
+--- calculator stats ---
+t=3665 ops=72766 reads=43680 writes=29086 kb=291064 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=72827 retx=1213 crcerr=216 hostcrc=360 stale=256 reconn=6
+------------------------
+[  660.0 s] R=8780 S=13 W=5755 errors=0 inj_drop=73 inj_corrupt=76 inj_delay=19 inj_dup=77 inj_nak=71
+[  665.2 s] R=8810 S=13 W=5791 errors=0 inj_drop=75 inj_corrupt=76 inj_delay=20 inj_dup=77 inj_nak=71
+[  670.2 s] R=8866 S=13 W=5840 errors=0 inj_drop=76 inj_corrupt=76 inj_delay=20 inj_dup=78 inj_nak=72
+[  675.6 s] R=8953 S=13 W=5893 errors=0 inj_drop=77 inj_corrupt=77 inj_delay=20 inj_dup=80 inj_nak=75
+[  680.7 s] R=9018 S=13 W=5926 errors=0 inj_drop=78 inj_corrupt=77 inj_delay=20 inj_dup=81 inj_nak=77
+[  685.8 s] R=9067 S=13 W=5974 errors=0 inj_drop=79 inj_corrupt=78 inj_delay=20 inj_dup=82 inj_nak=78
+[  690.9 s] R=9135 S=13 W=6019 errors=0 inj_drop=79 inj_corrupt=80 inj_delay=20 inj_dup=83 inj_nak=79
+[  695.9 s] R=9223 S=13 W=6069 errors=0 inj_drop=79 inj_corrupt=81 inj_delay=20 inj_dup=83 inj_nak=79
+[  700.9 s] R=9287 S=13 W=6118 errors=0 inj_drop=79 inj_corrupt=82 inj_delay=20 inj_dup=83 inj_nak=79
+[  706.3 s] R=9358 S=13 W=6175 errors=0 inj_drop=79 inj_corrupt=83 inj_delay=20 inj_dup=83 inj_nak=79
+[  711.6 s] R=9426 S=13 W=6211 errors=0 inj_drop=80 inj_corrupt=83 inj_delay=20 inj_dup=84 inj_nak=79
+--- calculator stats ---
+t=3725 ops=73916 reads=44354 writes=29562 kb=295664 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=73978 retx=1236 crcerr=219 hostcrc=368 stale=261 reconn=6
+------------------------
+[  716.6 s] R=9492 S=14 W=6238 errors=0 inj_drop=81 inj_corrupt=84 inj_delay=20 inj_dup=84 inj_nak=79
+[  721.6 s] R=9580 S=14 W=6285 errors=0 inj_drop=81 inj_corrupt=84 inj_delay=20 inj_dup=86 inj_nak=81
+[  726.9 s] R=9652 S=14 W=6333 errors=0 inj_drop=81 inj_corrupt=85 inj_delay=20 inj_dup=87 inj_nak=82
+[  731.9 s] R=9719 S=14 W=6381 errors=0 inj_drop=82 inj_corrupt=86 inj_delay=20 inj_dup=88 inj_nak=83
+[  736.9 s] R=9802 S=14 W=6439 errors=0 inj_drop=82 inj_corrupt=88 inj_delay=20 inj_dup=89 inj_nak=84
+[  742.0 s] R=9885 S=14 W=6495 errors=0 inj_drop=82 inj_corrupt=89 inj_delay=20 inj_dup=89 inj_nak=84
+[  747.0 s] R=9955 S=14 W=6541 errors=0 inj_drop=83 inj_corrupt=90 inj_delay=20 inj_dup=90 inj_nak=87
+[  752.1 s] R=10039 S=14 W=6598 errors=0 inj_drop=83 inj_corrupt=91 inj_delay=20 inj_dup=90 inj_nak=88
+[  757.1 s] R=10120 S=14 W=6661 errors=0 inj_drop=83 inj_corrupt=91 inj_delay=20 inj_dup=90 inj_nak=89
+[  762.1 s] R=10207 S=14 W=6708 errors=0 inj_drop=83 inj_corrupt=91 inj_delay=20 inj_dup=93 inj_nak=91
+--- calculator stats ---
+t=3785 ops=75290 reads=45186 writes=30104 kb=301160 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=75353 retx=1260 crcerr=227 hostcrc=380 stale=264 reconn=6
+------------------------
+[  767.3 s] R=10278 S=15 W=6769 errors=0 inj_drop=84 inj_corrupt=92 inj_delay=20 inj_dup=93 inj_nak=91
+[  772.3 s] R=10328 S=15 W=6813 errors=0 inj_drop=85 inj_corrupt=92 inj_delay=20 inj_dup=93 inj_nak=91
+[  777.3 s] R=10409 S=15 W=6870 errors=0 inj_drop=85 inj_corrupt=92 inj_delay=20 inj_dup=93 inj_nak=91
+[  782.4 s] R=10489 S=15 W=6932 errors=0 inj_drop=85 inj_corrupt=93 inj_delay=20 inj_dup=94 inj_nak=91
+[  787.4 s] R=10552 S=15 W=6963 errors=0 inj_drop=85 inj_corrupt=93 inj_delay=21 inj_dup=95 inj_nak=91
+[  792.5 s] R=10591 S=15 W=7001 errors=0 inj_drop=86 inj_corrupt=93 inj_delay=22 inj_dup=96 inj_nak=91
+[  797.5 s] R=10675 S=15 W=7053 errors=0 inj_drop=86 inj_corrupt=93 inj_delay=22 inj_dup=96 inj_nak=91
+[  802.5 s] R=10740 S=15 W=7095 errors=0 inj_drop=87 inj_corrupt=94 inj_delay=22 inj_dup=96 inj_nak=91
+[  807.8 s] R=10804 S=15 W=7130 errors=0 inj_drop=89 inj_corrupt=94 inj_delay=22 inj_dup=97 inj_nak=91
+[  813.3 s] R=10872 S=15 W=7195 errors=0 inj_drop=90 inj_corrupt=94 inj_delay=22 inj_dup=98 inj_nak=92
+[  818.3 s] R=10949 S=15 W=7246 errors=0 inj_drop=90 inj_corrupt=94 inj_delay=22 inj_dup=98 inj_nak=93
+--- calculator stats ---
+t=3845 ops=76518 reads=45906 writes=30612 kb=306072 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=76582 retx=1274 crcerr=230 hostcrc=382 stale=269 reconn=6
+------------------------
+[  823.3 s] R=11039 S=16 W=7291 errors=0 inj_drop=90 inj_corrupt=97 inj_delay=22 inj_dup=98 inj_nak=94
+[  828.6 s] R=11110 S=16 W=7342 errors=0 inj_drop=91 inj_corrupt=97 inj_delay=22 inj_dup=98 inj_nak=94
+[  833.7 s] R=11202 S=16 W=7379 errors=0 inj_drop=91 inj_corrupt=98 inj_delay=22 inj_dup=99 inj_nak=94
+[  839.0 s] R=11274 S=16 W=7430 errors=0 inj_drop=92 inj_corrupt=98 inj_delay=22 inj_dup=100 inj_nak=97
+[  844.1 s] R=11304 S=16 W=7461 errors=0 inj_drop=92 inj_corrupt=98 inj_delay=24 inj_dup=101 inj_nak=98
+[  849.1 s] R=11370 S=16 W=7502 errors=0 inj_drop=93 inj_corrupt=98 inj_delay=24 inj_dup=101 inj_nak=98
+[  854.1 s] R=11425 S=16 W=7547 errors=0 inj_drop=93 inj_corrupt=98 inj_delay=25 inj_dup=101 inj_nak=98
+[  859.1 s] R=11490 S=16 W=7598 errors=0 inj_drop=93 inj_corrupt=100 inj_delay=25 inj_dup=102 inj_nak=99
+[  864.2 s] R=11559 S=16 W=7642 errors=0 inj_drop=93 inj_corrupt=101 inj_delay=25 inj_dup=102 inj_nak=100
+[  869.7 s] R=11613 S=16 W=7672 errors=0 inj_drop=95 inj_corrupt=103 inj_delay=25 inj_dup=102 inj_nak=101
+[  874.7 s] R=11670 S=16 W=7717 errors=0 inj_drop=96 inj_corrupt=103 inj_delay=25 inj_dup=103 inj_nak=101
+--- calculator stats ---
+t=3905 ops=77648 reads=46578 writes=31070 kb=310592 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=77713 retx=1299 crcerr=235 hostcrc=390 stale=272 reconn=6
+------------------------
+--- calculator stats ---
+t=3905 ops=77648 reads=46578 writes=31070 kb=310592 bad_pages=0 failed_ops=0 first_bad=16777215:0 requests=77714 retx=1299 crcerr=235 hostcrc=390 stale=272 reconn=6
+window_vpn=2048 versions=7C8B707C757D787784817C816D8A7C6D62717A8D6C71696C6B8C6A7B73887873697979738C6E6C797B706E7D728C78897F6C7B747D7A67817D736F81797475695C838179727A857586868E7D8D848677687F7F7076907E7279737F6D7885828683718180757B7B687A73806C85737471787C7968756F858769897C7B85657173807070897C7C75787B7B727076707F738D6B7C828A76716F77708780826C7188786B89766B81726B72757077676A9C71798773707B838E726A856D738881746F738A6E768C8A907A797B8E7D727E8686767E7C7A86817A6B7A7D7C788773736F826B73738887707B827679807562806774707A8C7E826C7A7974818778868574
+------------------------
+bye: B=1 R=11689 S=18 W=7734 errors=0 inj_drop=96 inj_corrupt=103 inj_delay=25 inj_dup=103 inj_nak=101
+saved image to docs/m1/run-2h/image.img
+link lost ([Errno 19] No such device (it may have been disconnected)); waiting for the calculator

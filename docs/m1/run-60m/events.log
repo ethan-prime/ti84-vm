@@ -1,0 +1,9 @@
+17:21:56 deploy: sent: LNKSTRES / running
+17:21:56 pagerd started (pid 4556), running 120.0 min
+17:35:25 restart: pagerd stopped (rc 0); down for 9.6 s
+17:42:04 detach: rc 0 
+17:53:31 restart: pagerd stopped (rc 0); down for 8.4 s
+18:08:37 detach: rc 0 
+18:10:57 restart: pagerd stopped (rc 0); down for 3.0 s
+18:26:18 stopped stress.py 4429; pagerd is 5990
+18:26:18 STOP touched (60 min early stop)

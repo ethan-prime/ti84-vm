@@ -1,0 +1,12 @@
+model L12 d768 ff3072 vocab 50257 kv 256 w8 g64 a64
+layout ws D52C00+56368 frames D60830+20432 D3EFBE+2992
+step 0 tok 1026 next 11 hash 6024D4B7 sec 967
+step 1 tok 318 next 257 hash 5748A4EF sec 969
+step 2 tok 257 next 845 hash 926E86DF sec 973
+step 3 tok 3872 next 326 hash BDD5AB6F sec 976
+step 4 tok 26208 next 6292 hash 1CD6898F sec 978
+step 5 tok 6292 next 326 hash F6712B4F sec 983
+step 6 tok 326 next 262 hash 1D6117DF sec 956
+link requests 228160 retx 0 crcerr 0 stale 0 reconn 1 usb_restarts 0
+link diag schedfail tx 0 rx 0 err 0 badstat tx 0/0 rx 0/0 gaveup 0 stuck op - vpn 0 rx 000000 cap 0
+vm frames 4 faults 227790 wb 360 in 911160 KB out 1440 KB stall 4720 s

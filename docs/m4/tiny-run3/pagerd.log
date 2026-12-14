@@ -1,0 +1,564 @@
+image: 7585792 bytes, 1852 pages
+calculator connected
+--- calculator stats ---
+model L2 d128 ff512 vocab 50257 kv 256 w8 g64 a64
+------------------------
+[    5.0 s] H=2 R=136 S=1 W=8 errors=0
+[   10.0 s] H=2 R=295 S=1 W=8 errors=0
+[   15.0 s] H=2 R=456 S=1 W=8 errors=0
+[   20.0 s] H=2 R=616 S=1 W=8 errors=0
+[   25.0 s] H=2 R=773 S=1 W=8 errors=0
+[   30.1 s] H=2 R=930 S=1 W=8 errors=0
+[   35.1 s] H=2 R=1086 S=1 W=8 errors=0
+[   40.1 s] H=2 R=1243 S=1 W=8 errors=0
+[   45.1 s] H=2 R=1401 S=1 W=8 errors=0
+[   50.1 s] H=2 R=1562 S=1 W=8 errors=0
+[   55.2 s] H=2 R=1727 S=1 W=8 errors=0
+--- calculator stats ---
+step 0 tok 1026 next 373 hash 146DA8F8 sec 62
+------------------------
+[   60.2 s] H=2 R=1878 S=2 W=12 errors=0
+[   65.2 s] H=2 R=2028 S=2 W=16 errors=0
+[   70.2 s] H=2 R=2188 S=2 W=16 errors=0
+[   75.3 s] H=2 R=2339 S=2 W=16 errors=0
+[   80.3 s] H=2 R=2492 S=2 W=16 errors=0
+[   85.3 s] H=2 R=2657 S=2 W=16 errors=0
+[   90.3 s] H=2 R=2821 S=2 W=16 errors=0
+[   95.4 s] H=2 R=2986 S=2 W=16 errors=0
+[  100.4 s] H=2 R=3151 S=2 W=16 errors=0
+[  105.4 s] H=2 R=3310 S=2 W=16 errors=0
+[  110.4 s] H=2 R=3463 S=2 W=16 errors=0
+[  115.4 s] H=2 R=3627 S=2 W=16 errors=0
+--- calculator stats ---
+step 1 tok 318 next 257 hash F318C515 sec 63
+------------------------
+[  120.4 s] H=2 R=3767 S=3 W=24 errors=0
+[  125.5 s] H=2 R=3932 S=3 W=24 errors=0
+[  130.5 s] H=2 R=4097 S=3 W=24 errors=0
+[  135.5 s] H=2 R=4260 S=3 W=24 errors=0
+[  140.5 s] H=2 R=4414 S=3 W=24 errors=0
+[  145.5 s] H=2 R=4573 S=3 W=24 errors=0
+[  150.5 s] H=2 R=4739 S=3 W=24 errors=0
+[  155.5 s] H=2 R=4905 S=3 W=24 errors=0
+[  160.5 s] H=2 R=5070 S=3 W=24 errors=0
+[  165.5 s] H=2 R=5233 S=3 W=24 errors=0
+[  170.6 s] H=2 R=5390 S=3 W=24 errors=0
+--- calculator stats ---
+step 2 tok 257 next 22427 hash 789D2787 sec 62
+------------------------
+[  175.6 s] H=2 R=5529 S=4 W=28 errors=0
+[  180.6 s] H=2 R=5681 S=4 W=32 errors=0
+[  185.6 s] H=2 R=5847 S=4 W=32 errors=0
+[  190.7 s] H=2 R=6013 S=4 W=32 errors=0
+[  195.7 s] H=2 R=6178 S=4 W=32 errors=0
+[  200.7 s] H=2 R=6338 S=4 W=32 errors=0
+[  205.7 s] H=2 R=6490 S=4 W=32 errors=0
+[  210.7 s] H=2 R=6648 S=4 W=32 errors=0
+[  215.7 s] H=2 R=6806 S=4 W=32 errors=0
+[  220.7 s] H=2 R=6965 S=4 W=32 errors=0
+[  225.7 s] H=2 R=7124 S=4 W=32 errors=0
+--- calculator stats ---
+step 3 tok 3872 next 13 hash 9878C817 sec 62
+------------------------
+[  230.7 s] H=2 R=7282 S=5 W=32 errors=0
+[  235.8 s] H=2 R=7411 S=5 W=40 errors=0
+[  240.8 s] H=2 R=7573 S=5 W=40 errors=0
+[  245.8 s] H=2 R=7739 S=5 W=40 errors=0
+[  250.8 s] H=2 R=7904 S=5 W=40 errors=0
+[  255.8 s] H=2 R=8069 S=5 W=40 errors=0
+[  260.8 s] H=2 R=8227 S=5 W=40 errors=0
+[  265.9 s] H=2 R=8385 S=5 W=40 errors=0
+[  270.9 s] H=2 R=8539 S=5 W=40 errors=0
+[  275.9 s] H=2 R=8703 S=5 W=40 errors=0
+[  280.9 s] H=2 R=8867 S=5 W=40 errors=0
+[  286.0 s] H=2 R=9033 S=5 W=40 errors=0
+[  291.2 s] H=2 R=9090 S=5 W=40 errors=0
+[  296.2 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[  301.2 s] H=2 R=9090 S=5 W=40 errors=0
+[  306.2 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  311.2 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  316.2 s] H=2 R=9090 S=5 W=40 errors=0
+[  321.2 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[  326.2 s] H=2 R=9090 S=5 W=40 errors=0
+[  331.2 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  336.2 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  341.2 s] H=2 R=9090 S=5 W=40 errors=0
+[  346.2 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  351.2 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  356.2 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  361.2 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  366.2 s] H=2 R=9090 S=5 W=40 errors=0
+[  371.2 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  376.2 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  381.2 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  386.2 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  391.2 s] H=2 R=9090 S=5 W=40 errors=0
+[  396.2 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  401.2 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  406.2 s] H=2 R=9090 S=5 W=40 errors=0
+[  411.2 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[  416.2 s] H=2 R=9090 S=5 W=40 errors=0
+[  421.2 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  426.2 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  431.2 s] H=2 R=9090 S=5 W=40 errors=0
+[  436.2 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[  441.2 s] H=2 R=9090 S=5 W=40 errors=0
+[  446.2 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  451.2 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  456.2 s] H=2 R=9090 S=5 W=40 errors=0
+[  461.2 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[  466.2 s] H=2 R=9090 S=5 W=40 errors=0
+[  471.2 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  476.2 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  481.2 s] H=2 R=9090 S=5 W=40 errors=0
+[  486.2 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  491.2 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  496.2 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  501.2 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  506.2 s] H=2 R=9090 S=5 W=40 errors=0
+[  511.2 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  516.3 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  521.3 s] H=2 R=9090 S=5 W=40 errors=0
+[  526.3 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[  531.3 s] H=2 R=9090 S=5 W=40 errors=0
+[  536.3 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  541.3 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  546.3 s] H=2 R=9090 S=5 W=40 errors=0
+[  551.3 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[  556.3 s] H=2 R=9090 S=5 W=40 errors=0
+[  561.3 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  566.3 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  571.3 s] H=2 R=9090 S=5 W=40 errors=0
+[  576.3 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  581.3 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  586.3 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  591.3 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  596.3 s] H=2 R=9090 S=5 W=40 errors=0
+[  601.3 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  606.3 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  611.3 s] H=2 R=9090 S=5 W=40 errors=0
+[  616.3 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[  621.3 s] H=2 R=9090 S=5 W=40 errors=0
+[  626.3 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  631.3 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  636.3 s] H=2 R=9090 S=5 W=40 errors=0
+[  641.3 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[  646.3 s] H=2 R=9090 S=5 W=40 errors=0
+[  651.3 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  656.3 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  661.3 s] H=2 R=9090 S=5 W=40 errors=0
+[  666.3 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[  671.3 s] H=2 R=9090 S=5 W=40 errors=0
+[  676.3 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  681.3 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  686.3 s] H=2 R=9090 S=5 W=40 errors=0
+[  691.3 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  696.3 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  701.3 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  706.3 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  711.3 s] H=2 R=9090 S=5 W=40 errors=0
+[  716.3 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  721.3 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  726.3 s] H=2 R=9090 S=5 W=40 errors=0
+[  731.3 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[  736.3 s] H=2 R=9090 S=5 W=40 errors=0
+[  741.3 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  746.3 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  751.3 s] H=2 R=9090 S=5 W=40 errors=0
+[  756.3 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[  761.4 s] H=2 R=9090 S=5 W=40 errors=0
+[  766.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  771.4 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  776.4 s] H=2 R=9090 S=5 W=40 errors=0
+[  781.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[  786.4 s] H=2 R=9090 S=5 W=40 errors=0
+[  791.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  796.4 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  801.4 s] H=2 R=9090 S=5 W=40 errors=0
+[  806.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  811.4 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  816.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  821.4 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  826.4 s] H=2 R=9090 S=5 W=40 errors=0
+[  831.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  836.4 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  841.4 s] H=2 R=9090 S=5 W=40 errors=0
+[  846.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[  851.4 s] H=2 R=9090 S=5 W=40 errors=0
+[  856.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  861.4 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  866.4 s] H=2 R=9090 S=5 W=40 errors=0
+[  871.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[  876.4 s] H=2 R=9090 S=5 W=40 errors=0
+[  881.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  886.4 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  891.4 s] H=2 R=9090 S=5 W=40 errors=0
+[  896.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  901.4 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  906.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  911.4 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  916.4 s] H=2 R=9090 S=5 W=40 errors=0
+[  921.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  926.4 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  931.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  936.4 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  941.4 s] H=2 R=9090 S=5 W=40 errors=0
+[  946.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  951.4 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  956.4 s] H=2 R=9090 S=5 W=40 errors=0
+[  961.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[  966.4 s] H=2 R=9090 S=5 W=40 errors=0
+[  971.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[  976.4 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[  981.4 s] H=2 R=9090 S=5 W=40 errors=0
+[  986.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[  991.4 s] H=2 R=9090 S=5 W=40 errors=0
+[  996.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1001.4 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1006.4 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1011.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1016.4 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1021.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1026.4 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1031.4 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1036.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1041.4 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1046.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1051.4 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1056.4 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1061.4 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1066.4 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1071.5 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1076.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[ 1081.5 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1086.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1091.5 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1096.5 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1101.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[ 1106.5 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1111.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1116.5 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1121.5 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1126.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1131.5 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1136.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1141.5 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1146.5 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1151.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1156.5 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1161.5 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1166.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[ 1171.5 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1176.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1181.5 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1186.5 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1191.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[ 1196.5 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1201.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1206.5 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1211.5 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1216.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1221.5 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1226.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1231.5 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1236.5 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1241.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1246.5 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1251.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1256.5 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1261.5 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1266.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1271.5 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1276.5 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1281.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[ 1286.5 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1291.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1296.5 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1301.5 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1306.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[ 1311.5 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1316.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1321.5 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1326.5 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1331.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1336.5 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1341.5 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1346.5 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1351.5 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1356.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1361.6 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1366.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1371.6 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1376.6 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1381.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1386.6 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1391.6 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1396.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[ 1401.6 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1406.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1411.6 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1416.6 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1421.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[ 1426.6 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1431.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1436.6 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1441.6 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1446.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1451.6 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1456.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1461.6 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1466.6 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1471.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1476.6 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1481.6 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1486.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[ 1491.6 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1496.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1501.6 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1506.6 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1511.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[ 1516.6 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1521.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1526.6 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1531.6 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1536.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+[ 1541.6 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1546.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1551.6 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1556.6 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1561.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1566.6 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1571.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1576.6 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1581.6 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1586.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1591.6 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1596.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1601.6 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1606.6 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1611.6 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+[ 1616.7 s] H=2 R=9090 S=5 W=40 errors=0
+calculator connected
+[ 1621.7 s] H=2 R=9090 S=5 W=40 errors=0
+[ 1626.7 s] H=2 R=9090 S=5 W=40 errors=0
+link lost ([Errno 5] Input/Output Error); waiting for the calculator
+calculator connected
+--- calculator stats ---
+step 4 tok 26208 next 1705 hash BF667EA3 sec 62
+------------------------
+[ 1631.8 s] H=2 R=9090 S=6 W=40 errors=0
+--- calculator stats ---
+link requests 9137 retx 1052 crcerr 0 stale 0 reconn 106 usb_restarts 105
+------------------------
+--- calculator stats ---
+vm frames 5 faults 9090 wb 40 in 36360 KB out 160 KB stall 182 s
+------------------------
+bye: B=1 H=2 R=9090 S=8 W=40 errors=0
+link lost ([Errno 19] No such device (it may have been disconnected)); waiting for the calculator

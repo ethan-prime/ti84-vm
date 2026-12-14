@@ -1,0 +1,22 @@
+model L2 d128 ff512 vocab 50257 kv 256 w8 g64 a64
+layout batch 3 frames D65800+0 D3A064+23363 (free RAM 32303)
+prompt ids 505 734 530 734 530 734 530 734 sec 1
+batch pos 0-2 sec 8
+batch pos 3-5 sec 10
+batch pos 6-7 sec 52
+step 7 tok 734 next 393 hash 3764412E sec 52
+pass 1 pos 8 drafted 0 kept 0 sec 50
+step 8 tok 393 next 4150 hash BB989AA0 sec 50
+pass 2 pos 9 drafted 0 kept 0 sec 49
+step 9 tok 4150 next 1244 hash A3F1F013 sec 49
+pass 3 pos 10 drafted 0 kept 0 sec 49
+step 10 tok 1244 next 423 hash BFA832BE sec 49
+pass 4 pos 11 drafted 0 kept 0 sec 49
+step 11 tok 423 next 587 hash 63B2D9D6 sec 49
+pass 5 pos 12 drafted 0 kept 0 sec 50
+step 12 tok 587 next 3181 hash 241F9327 sec 50
+generated 6 tokens in 5 passes, 321 s
+link requests 12136 retx 1 crcerr 0 stale 0 reconn 1 usb_restarts 0
+link diag schedfail tx 0 rx 0 err 0 badstat tx 0/0 rx 0/0 gaveup 0 stuck op - vpn 0 rx 000000 cap 0
+vm frames 5 faults 1906 wb 64 in 48208 KB out 256 KB stall 50 s
+vm prefetch 10147 hits 863 waits 1096; start: drain 0 s, send 1 s; link send 5 s reply 259 s check 1 s

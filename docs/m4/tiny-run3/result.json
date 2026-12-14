@@ -1,0 +1,22 @@
+{
+  "ok": false,
+  "steps": 13,
+  "steps_reported": 5,
+  "prompt": "It is a truth universally",
+  "gen": 8,
+  "weights": "models/tiny/weights.npz",
+  "cfg": "w8g64",
+  "sec_per_step": [
+    62,
+    63,
+    62,
+    62,
+    62
+  ],
+  "wall_s": 1632,
+  "pagerd_rc": 0,
+  "vm": [
+    "vm frames 5 faults 9090 wb 40 in 36360 KB out 160 KB stall 182 s"
+  ],
+  "text": " news.\u201d\n\n\u201cIf"
+}

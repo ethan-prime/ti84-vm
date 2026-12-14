@@ -1,0 +1,211 @@
+image: 7585792 bytes, 1852 pages
+calculator connected
+--- calculator stats ---
+model L2 d128 ff512 vocab 50257 kv 256 w8 g64 a64
+------------------------
+--- calculator stats ---
+layout ws D52C00+56368 frames D60830+20432 D3EFBE+2992
+------------------------
+[    5.0 s] H=2 R=137 S=2 W=8 errors=0
+[   10.0 s] H=2 R=291 S=2 W=8 errors=0
+[   15.0 s] H=2 R=443 S=2 W=8 errors=0
+[   20.0 s] H=2 R=603 S=2 W=8 errors=0
+[   25.1 s] H=2 R=766 S=2 W=8 errors=0
+[   30.1 s] H=2 R=928 S=2 W=8 errors=0
+[   35.1 s] H=2 R=1089 S=2 W=8 errors=0
+[   40.1 s] H=2 R=1249 S=2 W=8 errors=0
+[   45.1 s] H=2 R=1400 S=2 W=8 errors=0
+[   50.1 s] H=2 R=1554 S=2 W=8 errors=0
+[   55.1 s] H=2 R=1713 S=2 W=8 errors=0
+--- calculator stats ---
+step 0 tok 1026 next 373 hash 146DA8F8 sec 64
+------------------------
+[   60.2 s] H=2 R=1872 S=3 W=8 errors=0
+[   65.2 s] H=2 R=2014 S=3 W=16 errors=0
+[   70.3 s] H=2 R=2176 S=3 W=16 errors=0
+[   75.3 s] H=2 R=2333 S=3 W=16 errors=0
+[   80.3 s] H=2 R=2490 S=3 W=16 errors=0
+[   85.3 s] H=2 R=2652 S=3 W=16 errors=0
+[   90.3 s] H=2 R=2814 S=3 W=16 errors=0
+[   95.3 s] H=2 R=2977 S=3 W=16 errors=0
+[  100.3 s] H=2 R=3137 S=3 W=16 errors=0
+[  105.4 s] H=2 R=3295 S=3 W=16 errors=0
+[  110.4 s] H=2 R=3446 S=3 W=16 errors=0
+[  115.4 s] H=2 R=3608 S=3 W=16 errors=0
+--- calculator stats ---
+step 1 tok 318 next 257 hash F318C515 sec 64
+------------------------
+[  120.5 s] H=2 R=3759 S=4 W=20 errors=0
+[  125.5 s] H=2 R=3908 S=4 W=24 errors=0
+[  130.5 s] H=2 R=4069 S=4 W=24 errors=0
+[  135.5 s] H=2 R=4229 S=4 W=24 errors=0
+[  140.6 s] H=2 R=4381 S=4 W=24 errors=0
+[  145.6 s] H=2 R=4542 S=4 W=24 errors=0
+[  150.6 s] H=2 R=4705 S=4 W=24 errors=0
+[  155.7 s] H=2 R=4868 S=4 W=24 errors=0
+[  160.7 s] H=2 R=5026 S=4 W=24 errors=0
+[  165.7 s] H=2 R=5186 S=4 W=24 errors=0
+[  170.7 s] H=2 R=5341 S=4 W=24 errors=0
+[  175.7 s] H=2 R=5493 S=4 W=24 errors=0
+--- calculator stats ---
+step 2 tok 257 next 22427 hash 789D2787 sec 64
+------------------------
+[  180.7 s] H=2 R=5631 S=5 W=32 errors=0
+[  185.8 s] H=2 R=5787 S=5 W=32 errors=0
+[  190.8 s] H=2 R=5949 S=5 W=32 errors=0
+[  195.8 s] H=2 R=6110 S=5 W=32 errors=0
+[  200.8 s] H=2 R=6269 S=5 W=32 errors=0
+[  205.8 s] H=2 R=6419 S=5 W=32 errors=0
+[  210.8 s] H=2 R=6578 S=5 W=32 errors=0
+[  215.9 s] H=2 R=6740 S=5 W=32 errors=0
+[  220.9 s] H=2 R=6902 S=5 W=32 errors=0
+[  225.9 s] H=2 R=7064 S=5 W=32 errors=0
+[  230.9 s] H=2 R=7223 S=5 W=32 errors=0
+--- calculator stats ---
+step 3 tok 3872 next 13 hash 9878C817 sec 64
+------------------------
+[  235.9 s] H=2 R=7375 S=6 W=32 errors=0
+[  240.9 s] H=2 R=7500 S=6 W=40 errors=0
+[  246.0 s] H=2 R=7661 S=6 W=40 errors=0
+[  251.0 s] H=2 R=7823 S=6 W=40 errors=0
+[  256.0 s] H=2 R=7984 S=6 W=40 errors=0
+[  261.0 s] H=2 R=8144 S=6 W=40 errors=0
+[  266.0 s] H=2 R=8301 S=6 W=40 errors=0
+[  271.0 s] H=2 R=8453 S=6 W=40 errors=0
+[  276.0 s] H=2 R=8614 S=6 W=40 errors=0
+[  281.1 s] H=2 R=8776 S=6 W=40 errors=0
+[  286.1 s] H=2 R=8939 S=6 W=40 errors=0
+[  291.1 s] H=2 R=9100 S=6 W=40 errors=0
+--- calculator stats ---
+step 4 tok 26208 next 1705 hash BF667EA3 sec 65
+------------------------
+[  296.1 s] H=2 R=9247 S=7 W=44 errors=0
+[  301.1 s] H=2 R=9375 S=7 W=48 errors=0
+[  306.1 s] H=2 R=9534 S=7 W=48 errors=0
+[  311.2 s] H=2 R=9696 S=7 W=48 errors=0
+[  316.2 s] H=2 R=9858 S=7 W=48 errors=0
+[  321.2 s] H=2 R=10020 S=7 W=48 errors=0
+[  326.2 s] H=2 R=10179 S=7 W=48 errors=0
+[  331.2 s] H=2 R=10334 S=7 W=48 errors=0
+[  336.2 s] H=2 R=10489 S=7 W=48 errors=0
+[  341.2 s] H=2 R=10651 S=7 W=48 errors=0
+[  346.3 s] H=2 R=10813 S=7 W=48 errors=0
+[  351.3 s] H=2 R=10976 S=7 W=48 errors=0
+--- calculator stats ---
+step 5 tok 1705 next 13 hash 839EE07A sec 64
+------------------------
+[  356.3 s] H=2 R=11119 S=8 W=52 errors=0
+[  361.3 s] H=2 R=11259 S=8 W=56 errors=0
+[  366.3 s] H=2 R=11407 S=8 W=56 errors=0
+[  371.4 s] H=2 R=11568 S=8 W=56 errors=0
+[  376.4 s] H=2 R=11730 S=8 W=56 errors=0
+[  381.4 s] H=2 R=11892 S=8 W=56 errors=0
+[  386.4 s] H=2 R=12053 S=8 W=56 errors=0
+[  391.4 s] H=2 R=12212 S=8 W=56 errors=0
+[  396.4 s] H=2 R=12362 S=8 W=56 errors=0
+[  401.4 s] H=2 R=12519 S=8 W=56 errors=0
+[  406.4 s] H=2 R=12681 S=8 W=56 errors=0
+[  411.4 s] H=2 R=12843 S=8 W=56 errors=0
+--- calculator stats ---
+step 6 tok 13 next 447 hash 9FCCF7BE sec 65
+------------------------
+[  416.4 s] H=2 R=12987 S=9 W=60 errors=0
+[  421.5 s] H=2 R=13129 S=9 W=64 errors=0
+[  426.5 s] H=2 R=13285 S=9 W=64 errors=0
+[  431.5 s] H=2 R=13433 S=9 W=64 errors=0
+[  436.5 s] H=2 R=13595 S=9 W=64 errors=0
+[  441.5 s] H=2 R=13758 S=9 W=64 errors=0
+[  446.6 s] H=2 R=13921 S=9 W=64 errors=0
+[  451.6 s] H=2 R=14083 S=9 W=64 errors=0
+[  456.6 s] H=2 R=14244 S=9 W=64 errors=0
+[  461.6 s] H=2 R=14393 S=9 W=64 errors=0
+[  466.6 s] H=2 R=14547 S=9 W=64 errors=0
+[  471.6 s] H=2 R=14708 S=9 W=64 errors=0
+--- calculator stats ---
+step 7 tok 447 next 251 hash 4A549F9C sec 64
+------------------------
+[  476.6 s] H=2 R=14835 S=10 W=72 errors=0
+[  481.6 s] H=2 R=14985 S=10 W=72 errors=0
+[  486.7 s] H=2 R=15142 S=10 W=72 errors=0
+[  491.7 s] H=2 R=15300 S=10 W=72 errors=0
+[  496.7 s] H=2 R=15457 S=10 W=72 errors=0
+[  501.7 s] H=2 R=15615 S=10 W=72 errors=0
+[  506.7 s] H=2 R=15773 S=10 W=72 errors=0
+[  511.8 s] H=2 R=15930 S=10 W=72 errors=0
+[  516.8 s] H=2 R=16088 S=10 W=72 errors=0
+[  521.8 s] H=2 R=16245 S=10 W=72 errors=0
+[  526.8 s] H=2 R=16402 S=10 W=72 errors=0
+[  531.9 s] H=2 R=16560 S=10 W=72 errors=0
+--- calculator stats ---
+step 8 tok 251 next 198 hash 4A2E65D6 sec 65
+------------------------
+[  536.9 s] H=2 R=16682 S=11 W=80 errors=0
+[  541.9 s] H=2 R=16833 S=11 W=80 errors=0
+[  546.9 s] H=2 R=16989 S=11 W=80 errors=0
+[  551.9 s] H=2 R=17146 S=11 W=80 errors=0
+[  556.9 s] H=2 R=17302 S=11 W=80 errors=0
+[  561.9 s] H=2 R=17458 S=11 W=80 errors=0
+[  566.9 s] H=2 R=17616 S=11 W=80 errors=0
+[  572.0 s] H=2 R=17774 S=11 W=80 errors=0
+[  577.0 s] H=2 R=17930 S=11 W=80 errors=0
+[  582.0 s] H=2 R=18086 S=11 W=80 errors=0
+[  587.0 s] H=2 R=18243 S=11 W=80 errors=0
+[  592.0 s] H=2 R=18400 S=11 W=80 errors=0
+--- calculator stats ---
+step 9 tok 198 next 198 hash 1071C01A sec 64
+------------------------
+[  597.1 s] H=2 R=18522 S=12 W=88 errors=0
+[  602.1 s] H=2 R=18674 S=12 W=88 errors=0
+[  607.1 s] H=2 R=18831 S=12 W=88 errors=0
+[  612.1 s] H=2 R=18989 S=12 W=88 errors=0
+[  617.2 s] H=2 R=19147 S=12 W=88 errors=0
+[  622.2 s] H=2 R=19305 S=12 W=88 errors=0
+[  627.2 s] H=2 R=19463 S=12 W=88 errors=0
+[  632.2 s] H=2 R=19621 S=12 W=88 errors=0
+[  637.3 s] H=2 R=19779 S=12 W=88 errors=0
+[  642.3 s] H=2 R=19938 S=12 W=88 errors=0
+[  647.3 s] H=2 R=20096 S=12 W=88 errors=0
+[  652.3 s] H=2 R=20254 S=12 W=88 errors=0
+--- calculator stats ---
+step 10 tok 198 next 447 hash 8046E0F2 sec 65
+------------------------
+[  657.3 s] H=2 R=20372 S=13 W=96 errors=0
+[  662.4 s] H=2 R=20524 S=13 W=96 errors=0
+[  667.4 s] H=2 R=20682 S=13 W=96 errors=0
+[  672.4 s] H=2 R=20839 S=13 W=96 errors=0
+[  677.4 s] H=2 R=21000 S=13 W=96 errors=0
+[  682.4 s] H=2 R=21161 S=13 W=96 errors=0
+[  687.4 s] H=2 R=21320 S=13 W=96 errors=0
+[  692.4 s] H=2 R=21478 S=13 W=96 errors=0
+[  697.4 s] H=2 R=21635 S=13 W=96 errors=0
+[  702.4 s] H=2 R=21794 S=13 W=96 errors=0
+[  707.5 s] H=2 R=21953 S=13 W=96 errors=0
+--- calculator stats ---
+step 11 tok 447 next 250 hash D5B99A24 sec 65
+------------------------
+[  712.5 s] H=2 R=22110 S=14 W=96 errors=0
+[  717.7 s] H=2 R=22226 S=14 W=104 errors=0
+[  722.7 s] H=2 R=22384 S=14 W=104 errors=0
+[  727.7 s] H=2 R=22544 S=14 W=104 errors=0
+[  732.7 s] H=2 R=22704 S=14 W=104 errors=0
+[  737.8 s] H=2 R=22864 S=14 W=104 errors=0
+[  742.8 s] H=2 R=23024 S=14 W=104 errors=0
+[  747.8 s] H=2 R=23181 S=14 W=104 errors=0
+[  752.8 s] H=2 R=23339 S=14 W=104 errors=0
+[  757.8 s] H=2 R=23500 S=14 W=104 errors=0
+[  762.8 s] H=2 R=23661 S=14 W=104 errors=0
+[  767.9 s] H=2 R=23824 S=14 W=104 errors=0
+--- calculator stats ---
+step 12 tok 250 next 1532 hash 5F218FB8 sec 65
+------------------------
+--- calculator stats ---
+link requests 24072 retx 1 crcerr 0 stale 0 reconn 1 usb_restarts 0
+------------------------
+--- calculator stats ---
+link diag schedfail tx 0 rx 0 err 0 badstat tx 0/0 rx 0/0 gaveup 0 stuck op - vpn 0 rx 000000 cap 0
+------------------------
+--- calculator stats ---
+vm frames 4 faults 23952 wb 104 in 95808 KB out 416 KB stall 501 s
+------------------------
+bye: B=1 H=2 R=23952 S=18 W=104 errors=0
+link lost ([Errno 19] No such device (it may have been disconnected)); waiting for the calculator

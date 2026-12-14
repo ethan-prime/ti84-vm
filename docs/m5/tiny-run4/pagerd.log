@@ -1,0 +1,124 @@
+image: 9695232 bytes, 2367 pages
+calculator connected
+--- calculator stats ---
+model L2 d128 ff512 vocab 50257 kv 256 w8 g64 a64
+------------------------
+--- calculator stats ---
+layout batch 3 frames D65800+0 D3A064+23363 (free RAM 32303)
+------------------------
+--- calculator stats ---
+prompt ids 1026 318 257 3872 26208 sec 2
+------------------------
+[    5.0 s] H=2 R=143 S=3 W=4 errors=0
+--- calculator stats ---
+batch pos 0-2 sec 8
+------------------------
+[   10.2 s] H=2 R=238 S=4 W=8 errors=0
+[   15.2 s] H=2 R=345 S=4 W=16 errors=0
+[   20.2 s] H=2 R=537 S=4 W=16 errors=0
+[   25.2 s] H=2 R=754 S=4 W=16 errors=0
+[   30.2 s] H=2 R=972 S=4 W=16 errors=0
+[   35.2 s] H=2 R=1189 S=4 W=16 errors=0
+[   40.3 s] H=2 R=1407 S=4 W=16 errors=0
+[   45.3 s] H=2 R=1624 S=4 W=16 errors=0
+[   50.3 s] H=2 R=1841 S=4 W=16 errors=0
+[   55.3 s] H=2 R=2058 S=4 W=16 errors=0
+--- calculator stats ---
+batch pos 3-4 sec 52
+------------------------
+--- calculator stats ---
+step 4 tok 26208 next 1705 hash BF667EA3 sec 52
+------------------------
+[   60.3 s] H=2 R=2247 S=6 W=20 errors=0
+[   65.3 s] H=2 R=2436 S=6 W=24 errors=0
+[   70.3 s] H=2 R=2655 S=6 W=24 errors=0
+[   75.4 s] H=2 R=2874 S=6 W=24 errors=0
+[   80.4 s] H=2 R=3092 S=6 W=24 errors=0
+[   85.4 s] H=2 R=3311 S=6 W=24 errors=0
+[   90.4 s] H=2 R=3529 S=6 W=24 errors=0
+[   95.4 s] H=2 R=3748 S=6 W=24 errors=0
+[  100.4 s] H=2 R=3967 S=6 W=24 errors=0
+--- calculator stats ---
+pass 1 pos 5 drafted 0 kept 0 sec 49
+------------------------
+--- calculator stats ---
+step 5 tok 1705 next 13 hash 839EE07A sec 49
+------------------------
+[  105.4 s] H=2 R=4167 S=8 W=27 errors=0
+[  110.5 s] H=2 R=4342 S=8 W=32 errors=0
+[  115.5 s] H=2 R=4560 S=8 W=32 errors=0
+[  120.5 s] H=2 R=4778 S=8 W=32 errors=0
+[  125.5 s] H=2 R=4995 S=8 W=32 errors=0
+[  130.5 s] H=2 R=5212 S=8 W=32 errors=0
+[  135.5 s] H=2 R=5429 S=8 W=32 errors=0
+[  140.5 s] H=2 R=5646 S=8 W=32 errors=0
+[  145.5 s] H=2 R=5862 S=8 W=32 errors=0
+[  150.5 s] H=2 R=6079 S=8 W=32 errors=0
+--- calculator stats ---
+pass 2 pos 6 drafted 0 kept 0 sec 50
+------------------------
+--- calculator stats ---
+step 6 tok 13 next 447 hash 9FCCF7BE sec 50
+------------------------
+[  155.5 s] H=2 R=6232 S=10 W=40 errors=0
+[  160.6 s] H=2 R=6452 S=10 W=40 errors=0
+[  165.6 s] H=2 R=6671 S=10 W=40 errors=0
+[  170.6 s] H=2 R=6890 S=10 W=40 errors=0
+[  175.6 s] H=2 R=7109 S=10 W=40 errors=0
+[  180.6 s] H=2 R=7328 S=10 W=40 errors=0
+[  185.6 s] H=2 R=7547 S=10 W=40 errors=0
+[  190.6 s] H=2 R=7766 S=10 W=40 errors=0
+[  195.6 s] H=2 R=7985 S=10 W=40 errors=0
+--- calculator stats ---
+pass 3 pos 7 drafted 0 kept 0 sec 49
+------------------------
+--- calculator stats ---
+step 7 tok 447 next 251 hash 4A549F9C sec 49
+------------------------
+[  200.7 s] H=2 R=8146 S=12 W=48 errors=0
+[  205.7 s] H=2 R=8354 S=12 W=48 errors=0
+[  210.7 s] H=2 R=8571 S=12 W=48 errors=0
+[  215.7 s] H=2 R=8788 S=12 W=48 errors=0
+[  220.7 s] H=2 R=9006 S=12 W=48 errors=0
+[  225.8 s] H=2 R=9224 S=12 W=48 errors=0
+[  230.8 s] H=2 R=9441 S=12 W=48 errors=0
+[  235.8 s] H=2 R=9657 S=12 W=48 errors=0
+[  240.8 s] H=2 R=9872 S=12 W=48 errors=0
+--- calculator stats ---
+pass 4 pos 8 drafted 0 kept 0 sec 50
+------------------------
+--- calculator stats ---
+step 8 tok 251 next 198 hash 4A2E65D6 sec 50
+------------------------
+[  245.8 s] H=2 R=10062 S=14 W=52 errors=0
+[  250.8 s] H=2 R=10246 S=14 W=56 errors=0
+[  255.9 s] H=2 R=10459 S=14 W=56 errors=0
+[  260.9 s] H=2 R=10675 S=14 W=56 errors=0
+[  265.9 s] H=2 R=10891 S=14 W=56 errors=0
+[  270.9 s] H=2 R=11107 S=14 W=56 errors=0
+[  275.9 s] H=2 R=11323 S=14 W=56 errors=0
+[  280.9 s] H=2 R=11540 S=14 W=56 errors=0
+[  285.9 s] H=2 R=11757 S=14 W=56 errors=0
+--- calculator stats ---
+pass 5 pos 9 drafted 0 kept 0 sec 50
+------------------------
+--- calculator stats ---
+step 9 tok 198 next 198 hash 1071C01A sec 50
+------------------------
+--- calculator stats ---
+generated 6 tokens in 5 passes, 310 s
+------------------------
+--- calculator stats ---
+link requests 12025 retx 1 crcerr 0 stale 0 reconn 1 usb_restarts 0
+------------------------
+--- calculator stats ---
+link diag schedfail tx 0 rx 0 err 0 badstat tx 0/0 rx 0/0 gaveup 0 stuck op - vpn 0 rx 000000 cap 0
+------------------------
+--- calculator stats ---
+vm frames 5 faults 1895 wb 56 in 47800 KB out 224 KB stall 50 s
+------------------------
+--- calculator stats ---
+vm prefetch 10056 hits 790 waits 971; start: drain 0 s, send 1 s; link send 5 s reply 254 s check 1 s
+------------------------
+bye: B=1 H=2 R=11951 S=21 W=56 errors=0
+link lost ([Errno 19] No such device (it may have been disconnected)); waiting for the calculator

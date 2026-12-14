@@ -1,0 +1,8 @@
+model L2 d128 ff512 vocab 50257 kv 256 w8 g64 a64
+step 0 tok 1026 next 373 hash 5AB6A4FC sec 85
+step 1 tok 318 next 257 hash C379E6BC sec 85
+step 2 tok 257 next 22427 hash 9C9E187E sec 85
+step 3 tok 3872 next 13 hash BE9DE4F0 sec 85
+step 4 tok 26208 next 1573 hash BFE771D9 sec 85
+link requests 9022 retx 2332 crcerr 0 stale 0 reconn 35 usb_restarts 33
+vm frames 7 faults 8975 wb 40 in 35900 KB out 160 KB stall 178 s

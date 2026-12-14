@@ -1,0 +1,246 @@
+image: 9695232 bytes, 2367 pages
+calculator connected
+--- calculator stats ---
+model L2 d128 ff512 vocab 50257 kv 256 w8 g64 a64
+------------------------
+--- calculator stats ---
+layout batch 3 frames D65800+0 D39E6C+23867 (free RAM 32811)
+------------------------
+--- calculator stats ---
+prompt ids 1026 318 257 3872 26208 sec 1
+------------------------
+[    5.3 s] H=2 R=143 S=3 W=4 errors=0
+--- calculator stats ---
+batch pos 0-2 sec 9
+------------------------
+[   10.3 s] H=2 R=236 S=4 W=8 errors=0
+[   15.3 s] H=2 R=330 S=4 W=16 errors=0
+[   20.4 s] H=2 R=498 S=4 W=16 errors=0
+[   25.4 s] H=2 R=692 S=4 W=16 errors=0
+[   30.4 s] H=2 R=886 S=4 W=16 errors=0
+[   35.4 s] H=2 R=1079 S=4 W=16 errors=0
+[   40.4 s] H=2 R=1272 S=4 W=16 errors=0
+[   45.4 s] H=2 R=1465 S=4 W=16 errors=0
+[   50.4 s] H=2 R=1658 S=4 W=16 errors=0
+[   55.5 s] H=2 R=1852 S=4 W=16 errors=0
+[   60.5 s] H=2 R=2046 S=4 W=16 errors=0
+--- calculator stats ---
+batch pos 3-4 sec 58
+------------------------
+--- calculator stats ---
+step 4 tok 26208 next 1705 hash BF667EA3 sec 58
+------------------------
+[   65.5 s] H=2 R=2221 S=6 W=20 errors=0
+[   70.5 s] H=2 R=2385 S=6 W=24 errors=0
+[   75.5 s] H=2 R=2580 S=6 W=24 errors=0
+[   80.5 s] H=2 R=2775 S=6 W=24 errors=0
+[   85.5 s] H=2 R=2969 S=6 W=24 errors=0
+[   90.6 s] H=2 R=3164 S=6 W=24 errors=0
+[   95.6 s] H=2 R=3359 S=6 W=24 errors=0
+[  100.6 s] H=2 R=3553 S=6 W=24 errors=0
+[  105.6 s] H=2 R=3748 S=6 W=24 errors=0
+[  110.6 s] H=2 R=3942 S=6 W=24 errors=0
+[  115.6 s] H=2 R=4136 S=6 W=24 errors=0
+--- calculator stats ---
+pass 1 pos 5 drafted 0 kept 0 sec 54
+------------------------
+--- calculator stats ---
+step 5 tok 1705 next 13 hash 839EE07A sec 54
+------------------------
+[  120.6 s] H=2 R=4279 S=8 W=32 errors=0
+[  125.7 s] H=2 R=4473 S=8 W=32 errors=0
+[  130.7 s] H=2 R=4666 S=8 W=32 errors=0
+[  135.7 s] H=2 R=4860 S=8 W=32 errors=0
+[  140.7 s] H=2 R=5054 S=8 W=32 errors=0
+[  145.7 s] H=2 R=5247 S=8 W=32 errors=0
+[  150.7 s] H=2 R=5440 S=8 W=32 errors=0
+[  155.8 s] H=2 R=5634 S=8 W=32 errors=0
+[  160.8 s] H=2 R=5827 S=8 W=32 errors=0
+[  165.8 s] H=2 R=6021 S=8 W=32 errors=0
+--- calculator stats ---
+pass 2 pos 6 drafted 0 kept 0 sec 55
+------------------------
+--- calculator stats ---
+step 6 tok 13 next 447 hash 9FCCF7BE sec 55
+------------------------
+[  171.0 s] H=2 R=6183 S=10 W=36 errors=0
+[  176.0 s] H=2 R=6364 S=10 W=40 errors=0
+[  181.0 s] H=2 R=6558 S=10 W=40 errors=0
+[  186.1 s] H=2 R=6754 S=10 W=40 errors=0
+[  191.1 s] H=2 R=6949 S=10 W=40 errors=0
+[  196.1 s] H=2 R=7143 S=10 W=40 errors=0
+[  201.1 s] H=2 R=7338 S=10 W=40 errors=0
+[  206.1 s] H=2 R=7532 S=10 W=40 errors=0
+[  211.1 s] H=2 R=7727 S=10 W=40 errors=0
+[  216.2 s] H=2 R=7922 S=10 W=40 errors=0
+--- calculator stats ---
+pass 3 pos 7 drafted 0 kept 0 sec 55
+------------------------
+--- calculator stats ---
+step 7 tok 447 next 251 hash 4A549F9C sec 55
+------------------------
+[  221.2 s] H=2 R=8094 S=12 W=44 errors=0
+[  226.2 s] H=2 R=8253 S=12 W=48 errors=0
+[  231.2 s] H=2 R=8448 S=12 W=48 errors=0
+[  236.2 s] H=2 R=8643 S=12 W=48 errors=0
+[  241.2 s] H=2 R=8836 S=12 W=48 errors=0
+[  246.2 s] H=2 R=9031 S=12 W=48 errors=0
+[  251.2 s] H=2 R=9227 S=12 W=48 errors=0
+[  256.3 s] H=2 R=9420 S=12 W=48 errors=0
+[  261.3 s] H=2 R=9614 S=12 W=48 errors=0
+[  266.3 s] H=2 R=9807 S=12 W=48 errors=0
+--- calculator stats ---
+pass 4 pos 8 drafted 0 kept 0 sec 55
+------------------------
+--- calculator stats ---
+step 8 tok 251 next 198 hash 4A2E65D6 sec 55
+------------------------
+[  271.3 s] H=2 R=10001 S=14 W=48 errors=0
+[  276.3 s] H=2 R=10139 S=14 W=56 errors=0
+[  281.4 s] H=2 R=10333 S=14 W=56 errors=0
+[  286.4 s] H=2 R=10526 S=14 W=56 errors=0
+[  291.4 s] H=2 R=10720 S=14 W=56 errors=0
+[  296.4 s] H=2 R=10914 S=14 W=56 errors=0
+[  301.4 s] H=2 R=11108 S=14 W=56 errors=0
+[  306.5 s] H=2 R=11303 S=14 W=56 errors=0
+[  311.5 s] H=2 R=11494 S=14 W=56 errors=0
+[  316.5 s] H=2 R=11685 S=14 W=56 errors=0
+[  321.5 s] H=2 R=11879 S=14 W=56 errors=0
+--- calculator stats ---
+pass 5 pos 9 drafted 0 kept 0 sec 56
+------------------------
+--- calculator stats ---
+step 9 tok 198 next 198 hash 1071C01A sec 56
+------------------------
+[  326.9 s] H=2 R=12042 S=16 W=60 errors=0
+[  331.9 s] H=2 R=12225 S=16 W=64 errors=0
+[  336.9 s] H=2 R=12420 S=16 W=64 errors=0
+[  341.9 s] H=2 R=12615 S=16 W=64 errors=0
+[  346.9 s] H=2 R=12810 S=16 W=64 errors=0
+[  352.0 s] H=2 R=13005 S=16 W=64 errors=0
+[  357.0 s] H=2 R=13200 S=16 W=64 errors=0
+[  362.0 s] H=2 R=13394 S=16 W=64 errors=0
+[  367.0 s] H=2 R=13589 S=16 W=64 errors=0
+[  372.0 s] H=2 R=13785 S=16 W=64 errors=0
+--- calculator stats ---
+pass 6 pos 10 drafted 0 kept 0 sec 55
+------------------------
+--- calculator stats ---
+step 10 tok 198 next 447 hash 8046E0F2 sec 55
+------------------------
+[  377.0 s] H=2 R=13953 S=18 W=68 errors=0
+[  382.0 s] H=2 R=14108 S=18 W=72 errors=0
+[  387.0 s] H=2 R=14302 S=18 W=72 errors=0
+[  392.1 s] H=2 R=14496 S=18 W=72 errors=0
+[  397.1 s] H=2 R=14689 S=18 W=72 errors=0
+[  402.1 s] H=2 R=14883 S=18 W=72 errors=0
+[  407.1 s] H=2 R=15077 S=18 W=72 errors=0
+[  412.1 s] H=2 R=15270 S=18 W=72 errors=0
+[  417.1 s] H=2 R=15464 S=18 W=72 errors=0
+[  422.1 s] H=2 R=15658 S=18 W=72 errors=0
+[  427.1 s] H=2 R=15851 S=18 W=72 errors=0
+--- calculator stats ---
+pass 7 pos 11 drafted 0 kept 0 sec 55
+------------------------
+--- calculator stats ---
+step 11 tok 447 next 250 hash D5B99A24 sec 55
+------------------------
+[  432.1 s] H=2 R=15981 S=20 W=80 errors=0
+[  437.1 s] H=2 R=16175 S=20 W=80 errors=0
+[  442.2 s] H=2 R=16370 S=20 W=80 errors=0
+[  447.2 s] H=2 R=16565 S=20 W=80 errors=0
+[  452.2 s] H=2 R=16761 S=20 W=80 errors=0
+[  457.2 s] H=2 R=16956 S=20 W=80 errors=0
+[  462.2 s] H=2 R=17152 S=20 W=80 errors=0
+[  467.2 s] H=2 R=17349 S=20 W=80 errors=0
+[  472.3 s] H=2 R=17544 S=20 W=80 errors=0
+[  477.3 s] H=2 R=17738 S=20 W=80 errors=0
+--- calculator stats ---
+pass 8 pos 12 drafted 0 kept 0 sec 55
+------------------------
+--- calculator stats ---
+step 12 tok 250 next 1532 hash 5F218FB8 sec 55
+------------------------
+[  482.3 s] H=2 R=17895 S=22 W=84 errors=0
+[  487.3 s] H=2 R=18059 S=22 W=88 errors=0
+[  492.3 s] H=2 R=18256 S=22 W=88 errors=0
+[  497.3 s] H=2 R=18450 S=22 W=88 errors=0
+[  502.3 s] H=2 R=18643 S=22 W=88 errors=0
+[  507.4 s] H=2 R=18835 S=22 W=88 errors=0
+[  512.4 s] H=2 R=19024 S=22 W=88 errors=0
+[  517.4 s] H=2 R=19214 S=22 W=88 errors=0
+[  522.4 s] H=2 R=19407 S=22 W=88 errors=0
+[  527.4 s] H=2 R=19605 S=22 W=88 errors=0
+--- calculator stats ---
+pass 9 pos 13 drafted 0 kept 0 sec 55
+------------------------
+--- calculator stats ---
+step 13 tok 1532 next 11 hash 1016DF3D sec 55
+------------------------
+[  532.6 s] H=2 R=19788 S=24 W=88 errors=0
+[  537.7 s] H=2 R=19933 S=24 W=96 errors=0
+[  542.7 s] H=2 R=20124 S=24 W=96 errors=0
+[  547.7 s] H=2 R=20312 S=24 W=96 errors=0
+[  552.7 s] H=2 R=20506 S=24 W=96 errors=0
+[  557.7 s] H=2 R=20703 S=24 W=96 errors=0
+[  562.7 s] H=2 R=20900 S=24 W=96 errors=0
+[  567.7 s] H=2 R=21093 S=24 W=96 errors=0
+[  572.7 s] H=2 R=21284 S=24 W=96 errors=0
+[  577.8 s] H=2 R=21470 S=24 W=96 errors=0
+[  582.8 s] H=2 R=21665 S=24 W=96 errors=0
+--- calculator stats ---
+pass 10 pos 14 drafted 0 kept 0 sec 55
+------------------------
+--- calculator stats ---
+step 14 tok 11 next 447 hash 47EA512F sec 55
+------------------------
+[  587.9 s] H=2 R=21808 S=26 W=100 errors=0
+[  592.9 s] H=2 R=21993 S=26 W=104 errors=0
+[  597.9 s] H=2 R=22188 S=26 W=104 errors=0
+[  602.9 s] H=2 R=22383 S=26 W=104 errors=0
+[  607.9 s] H=2 R=22571 S=26 W=104 errors=0
+[  612.9 s] H=2 R=22765 S=26 W=104 errors=0
+[  618.0 s] H=2 R=22966 S=26 W=104 errors=0
+[  623.0 s] H=2 R=23161 S=26 W=104 errors=0
+[  628.0 s] H=2 R=23356 S=26 W=104 errors=0
+[  633.0 s] H=2 R=23552 S=26 W=104 errors=0
+--- calculator stats ---
+pass 11 pos 15 drafted 0 kept 0 sec 56
+------------------------
+--- calculator stats ---
+step 15 tok 447 next 251 hash 5DA2BB72 sec 56
+------------------------
+[  638.0 s] H=2 R=23711 S=28 W=108 errors=0
+[  643.0 s] H=2 R=23856 S=28 W=112 errors=0
+[  648.0 s] H=2 R=24054 S=28 W=112 errors=0
+[  653.0 s] H=2 R=24250 S=28 W=112 errors=0
+[  658.1 s] H=2 R=24443 S=28 W=112 errors=0
+[  663.1 s] H=2 R=24637 S=28 W=112 errors=0
+[  668.1 s] H=2 R=24830 S=28 W=112 errors=0
+[  673.1 s] H=2 R=25017 S=28 W=112 errors=0
+[  678.1 s] H=2 R=25214 S=28 W=112 errors=0
+[  683.2 s] H=2 R=25415 S=28 W=112 errors=0
+[  688.2 s] H=2 R=25609 S=28 W=112 errors=0
+--- calculator stats ---
+pass 12 pos 16 drafted 0 kept 0 sec 56
+------------------------
+--- calculator stats ---
+step 16 tok 251 next 531 hash AF57F143 sec 56
+------------------------
+--- calculator stats ---
+generated 13 tokens in 12 passes, 733 s
+------------------------
+--- calculator stats ---
+link requests 25767 retx 1 crcerr 0 stale 0 reconn 1 usb_restarts 0
+------------------------
+--- calculator stats ---
+link diag schedfail tx 0 rx 0 err 0 badstat tx 0/0 rx 0/0 gaveup 0 stuck op - vpn 0 rx 000000 cap 0
+------------------------
+--- calculator stats ---
+vm frames 5 faults 3940 wb 112 in 102488 KB out 448 KB stall 126 s
+------------------------
+--- calculator stats ---
+vm prefetch 21683 hits 10 waits 18556; in poll 64 s, prefetch 95 s; link send 11 s reply 617 s check 3 s
+------------------------
+bye: B=1 H=2 R=25623 S=35 W=112 errors=0
+link lost ([Errno 19] No such device (it may have been disconnected)); waiting for the calculator
