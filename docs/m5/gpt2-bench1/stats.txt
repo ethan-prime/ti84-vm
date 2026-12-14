@@ -1,0 +1,75 @@
+model L12 d768 ff3072 vocab 50257 kv 256 w8 g64 a64
+layout batch 3 frames D65800+0 D3A064+23363 (free RAM 32303)
+prompt ids 464 3616 286 1204 318 284 sec 1
+batch pos 0-2 sec 874
+batch pos 3-5 sec 1105
+step 5 tok 284 next 2107 hash 5F1500BF sec 1105
+pass 1 pos 6 drafted 0 kept 0 sec 740
+step 6 tok 2107 next 287 hash 19C0C66F sec 740
+pass 2 pos 7 drafted 0 kept 0 sec 742
+step 7 tok 287 next 257 hash E75EB39F sec 742
+pass 3 pos 8 drafted 0 kept 0 sec 745
+step 8 tok 257 next 1181 hash B5023B4F sec 745
+pass 4 pos 9 drafted 0 kept 0 sec 747
+step 9 tok 1181 next 286 hash 3F827E3F sec 747
+pass 5 pos 10 drafted 0 kept 0 sec 754
+step 10 tok 286 next 6937 hash 063646EF sec 754
+pass 6 pos 11 drafted 0 kept 0 sec 765
+step 11 tok 6937 next 1487 hash 64E1D68F sec 765
+pass 7 pos 12 drafted 0 kept 0 sec 768
+step 12 tok 1487 next 13 hash D9C9065F sec 768
+pass 8 pos 13 drafted 0 kept 0 sec 771
+step 13 tok 13 next 632 hash 09EB0EDF sec 771
+pass 9 pos 14 drafted 0 kept 0 sec 772
+step 14 tok 632 next 318 hash F9E3538F sec 772
+pass 10 pos 15 drafted 0 kept 0 sec 776
+step 15 tok 318 next 407 hash 4B3BC85F sec 776
+pass 11 pos 16 drafted 0 kept 0 sec 781
+step 16 tok 407 next 257 hash 0132B04F sec 781
+pass 12 pos 17 drafted 0 kept 0 sec 784
+step 17 tok 257 next 2300 hash 59A15BFF sec 784
+pass 13 pos 18 drafted 0 kept 0 sec 786
+step 18 tok 2300 next 286 hash 924D4CDB sec 786
+pass 14 pos 19 drafted 0 kept 0 sec 789
+step 19 tok 286 next 1771 hash BE1A22BF sec 789
+pass 15 pos 20 drafted 0 kept 0 sec 791
+step 20 tok 1771 next 345 hash 0CAB1AEF sec 791
+pass 16 pos 21 drafted 0 kept 0 sec 797
+step 21 tok 345 next 2107 hash 37577DBF sec 797
+pass 17 pos 22 drafted 0 kept 0 sec 800
+step 22 tok 2107 next 287 hash 28D0C83F sec 800
+pass 18 pos 23 drafted 2 kept 2 sec 1455
+step 23 tok 287 next 257 hash 19844F2F sec 1455
+step 24 tok 257 next 1181 hash 2B5CD30F sec 1455
+step 25 tok 1181 next 286 hash 305234EF sec 1455
+pass 19 pos 26 drafted 2 kept 0 sec 1488
+step 26 tok 286 next 29079 hash 01E7C33F sec 1488
+pass 20 pos 27 drafted 0 kept 0 sec 818
+step 27 tok 29079 next 1487 hash 3F69B7EF sec 818
+pass 21 pos 28 drafted 0 kept 0 sec 821
+step 28 tok 1487 next 393 hash 9114493F sec 821
+pass 22 pos 29 drafted 0 kept 0 sec 823
+step 29 tok 393 next 407 hash 64A44AFF sec 823
+pass 23 pos 30 drafted 0 kept 0 sec 824
+step 30 tok 407 next 13 hash 00147447 sec 824
+pass 24 pos 31 drafted 0 kept 0 sec 828
+step 31 tok 13 next 632 hash 14705B7F sec 828
+pass 25 pos 32 drafted 2 kept 1 sec 1548
+step 32 tok 632 next 318 hash 299DB3E7 sec 1548
+step 33 tok 318 next 257 hash 046E2A1F sec 1548
+pass 26 pos 34 drafted 0 kept 0 sec 839
+step 34 tok 257 next 2300 hash 1EDA1517 sec 839
+pass 27 pos 35 drafted 2 kept 2 sec 1576
+step 35 tok 2300 next 286 hash D190890F sec 1576
+step 36 tok 286 next 1771 hash BB17C29F sec 1576
+step 37 tok 1771 next 345 hash 76236C6F sec 1576
+pass 28 pos 38 drafted 2 kept 2 sec 1605
+step 38 tok 345 next 2107 hash E6EB4BFF sec 1605
+step 39 tok 2107 next 287 hash A12C295F sec 1605
+step 40 tok 287 next 257 hash 725CAFBF sec 1605
+time limit reached
+generated 36 tokens in 28 passes, 27714 s
+link requests 1066817 retx 296 crcerr 0 stale 276 reconn 1 usb_restarts 0
+link diag schedfail tx 0 rx 0 err 0 badstat tx 0/0 rx 8/80 gaveup 0 stuck op - vpn 0 rx 000000 cap 0
+vm frames 5 faults 169351 wb 2042 in 64504 KB out 8168 KB stall 7060 s
+vm prefetch 895352 hits 3469 waits 647765; start: drain 9 s, send 131 s; link send 524 s reply 19918 s check 163 s

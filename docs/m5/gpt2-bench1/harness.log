@@ -1,0 +1,41 @@
+image 133.2 MB, prompt [464, 3616, 286, 1204, 318, 284]
+sent: GPT2 / running
+calculator BPE: [464, 3616, 286, 1204, 318, 284] == tiktoken
+pos   5 tok   284 ->  2107 hash 5F1500BF  ok
+pos   6 tok  2107 ->   287 hash 19C0C66F  ok
+pos   7 tok   287 ->   257 hash E75EB39F  ok
+pos   8 tok   257 ->  1181 hash B5023B4F  ok
+pos   9 tok  1181 ->   286 hash 3F827E3F  ok
+pos  10 tok   286 ->  6937 hash 063646EF  ok
+pos  11 tok  6937 ->  1487 hash 64E1D68F  ok
+pos  12 tok  1487 ->    13 hash D9C9065F  ok
+pos  13 tok    13 ->   632 hash 09EB0EDF  ok
+pos  14 tok   632 ->   318 hash F9E3538F  ok
+pos  15 tok   318 ->   407 hash 4B3BC85F  ok
+pos  16 tok   407 ->   257 hash 0132B04F  ok
+pos  17 tok   257 ->  2300 hash 59A15BFF  ok
+pos  18 tok  2300 ->   286 hash 924D4CDB  ok
+pos  19 tok   286 ->  1771 hash BE1A22BF  ok
+pos  20 tok  1771 ->   345 hash 0CAB1AEF  ok
+pos  21 tok   345 ->  2107 hash 37577DBF  ok
+pos  22 tok  2107 ->   287 hash 28D0C83F  ok
+pos  23 tok   287 ->   257 hash 19844F2F  ok
+pos  24 tok   257 ->  1181 hash 2B5CD30F  ok
+pos  25 tok  1181 ->   286 hash 305234EF  ok
+pos  26 tok   286 -> 29079 hash 01E7C33F  ok
+pos  27 tok 29079 ->  1487 hash 3F69B7EF  ok
+pos  28 tok  1487 ->   393 hash 9114493F  ok
+pos  29 tok   393 ->   407 hash 64A44AFF  ok
+pos  30 tok   407 ->    13 hash 00147447  ok
+pos  31 tok    13 ->   632 hash 14705B7F  ok
+pos  32 tok   632 ->   318 hash 299DB3E7  ok
+pos  33 tok   318 ->   257 hash 046E2A1F  ok
+pos  34 tok   257 ->  2300 hash 1EDA1517  ok
+pos  35 tok  2300 ->   286 hash D190890F  ok
+pos  36 tok   286 ->  1771 hash BB17C29F  ok
+pos  37 tok  1771 ->   345 hash 76236C6F  ok
+pos  38 tok   345 ->  2107 hash E6EB4BFF  ok
+pos  39 tok  2107 ->   287 hash A12C295F  ok
+pos  40 tok   287 ->   257 hash 725CAFBF  ok
+text: ' live in a state of constant change. It is not a matter of whether you live in a state of perpetual change or not. It is a matter of whether you live in a'
+CALC PARITY OK {"sec_per_step": [1105, 740, 742, 745, 747, 754, 765, 768, 771, 772, 776, 781, 784, 786, 789, 791, 797, 800, 1455, 1455, 1455, 1488, 818, 821, 823, 824, 828, 1548, 1548, 839, 1576, 1576, 1576, 1605, 1605, 1605], "vm": ["vm frames 5 faults 169351 wb 2042 in 64504 KB out 8168 KB stall 7060 s", "vm prefetch 895352 hits 3469 waits 647765; start: drain 9 s, send 131 s; link send 524 s reply 19918 s check 163 s"]}
